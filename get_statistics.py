@@ -9,6 +9,7 @@ from shapely import wkt
 REVIEWS_PATH = "./data/Airline_Reviews_Combined.xlsx"
 ROUTES_PATH = "./data/europe_air_routes.csv"
 
+
 def reviews_flights_over_years():
     df = pd.read_excel(REVIEWS_PATH, engine='openpyxl')
     df['Year'] = df['Date Flown'].str.extract(r'(\d{4})')
@@ -63,7 +64,28 @@ def vizualize_airports():
     plt.savefig("data_statistics/lotniska_na_mapie.png")
     plt.show()
 
+
+def save_summary_statistics():
+    routes_df = pd.read_csv(ROUTES_PATH)
+    number_of_routes = len(routes_df)
+
+    avg_route_duration = round(routes_df['common_duration'].dropna().mean(), 2)
+    airports_df = pd.read_csv("./data/airports_information.csv")
+    number_of_airports = airports_df['location'].nunique()
+
+    summary = {
+        "Liczba rozważanych połączeń lotniczych": [number_of_routes],
+        "Średni czas trwania połączenia lotniczego (minuty)": [avg_route_duration],
+        "Liczba rozważanych lotnisk": [number_of_airports]
+    }
+
+    summary_df = pd.DataFrame(summary)
+    os.makedirs("data_statistics", exist_ok=True)
+    summary_df.to_csv("data_statistics/zbiorcze_statystyki_loty_lotniska.csv", index=False)
+
+
 if __name__ == "__main__":
     reviews_flights_over_years()
     last_flight_on_routes()
     vizualize_airports()
+    save_summary_statistics()
