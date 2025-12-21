@@ -1,0 +1,496 @@
+Airline,Rekomendacja_percent,Liczba_recenzji
+airblue,100.0,2.0
+Volotea,100.0,20.0
+Zambia Airways,100.0,1.0
+Vistara,100.0,3.0
+VivaAerobÃºs,100.0,2.0
+Air Burkina,100.0,1.0
+Air Costa,100.0,1.0
+Virgin Atlantic,100.0,2.0
+VietJet Air,100.0,2.0
+Tara Air,100.0,2.0
+Tame LÃ­nea AÃ©rea Del Ecuador,100.0,2.0
+Tajik Air,100.0,2.0
+Thomas Cook Airlines Belgium,100.0,2.0
+Air Iceland Connect,100.0,1.0
+Air Djibouti,100.0,1.0
+Ukraine International,100.0,2.0
+Uganda Airlines,100.0,3.0
+TransAsia Airways,100.0,2.0
+Tropic Air Belize,100.0,1.0
+Air KBZ,100.0,4.0
+Air Bagan,100.0,6.0
+Air Pegasus,100.0,1.0
+Air Rarotonga,100.0,1.0
+Shaheen Air,100.0,1.0
+Shandong Airlines,100.0,1.0
+Azul Airlines,100.0,2.0
+Avianca Ecuador,100.0,2.0
+BH Air,100.0,2.0
+Badr Airlines,100.0,1.0
+Avianca Brazil,100.0,2.0
+Santa Barbara Airlines,100.0,2.0
+Biman Bangladesh Airlines,100.0,2.0
+Star Peru,100.0,2.0
+Sol Lineas AÃ©reas,100.0,2.0
+Small Planet Airlines,100.0,2.0
+Spring Airlines,100.0,2.0
+Skymark Airlines,100.0,5.0
+Auric Air,100.0,1.0
+Atlasglobal,100.0,2.0
+Atlantic Airways,100.0,7.0
+Arkia Israeli Airlines,100.0,2.0
+American Airlines,100.0,1.0
+Andes LÃ­neas AÃ©reas,100.0,2.0
+StarFlyer,100.0,1.0
+SunExpress,100.0,2.0
+TAROM Romanian,100.0,2.0
+TACV Cabo Verde Airlines,100.0,2.0
+TACA Airlines,100.0,2.0
+Swiss Intl Air Lines,100.0,2.0
+Sun-Air,100.0,2.0
+Air Vanuatu,100.0,2.0
+Alliance Air,100.0,1.0
+TUS Airways,100.0,1.0
+Boliviana de Aviacion,100.0,2.0
+SAS Scandinavian,100.0,2.0
+SATA International,100.0,2.0
+Blu-express,100.0,2.0
+Safarilink,100.0,2.0
+Bassaka Air,100.0,4.0
+Beijing Capital Airlines,100.0,1.0
+Go First,100.0,1.0
+FlyGabon,100.0,1.0
+Freebird Airlines,100.0,2.0
+Henan Airlines,100.0,1.0
+Lubeck Air,100.0,2.0
+MIAT Mongolian Airlines,100.0,2.0
+Malmo Aviation,100.0,2.0
+Mandarin Airlines,100.0,1.0
+Mango Airlines,100.0,2.0
+HK Express,100.0,2.0
+Helvetic Airways,100.0,2.0
+Horizon Air,100.0,2.0
+Libyan Airlines,100.0,3.0
+Yangon Airways,100.0,2.0
+Yemenia,100.0,3.0
+WOW air,100.0,1.0
+WestJet Airlines,100.0,2.0
+Lao Skyway,100.0,2.0
+LC PerÃº,100.0,2.0
+LAM Mozambique,100.0,2.0
+LAN Colombia,100.0,2.0
+Danish Air Transport,100.0,2.0
+Felix Airways,100.0,1.0
+Nauru Airlines,100.0,1.0
+Myanmar National Airlines,100.0,5.0
+Okay Airways,100.0,1.0
+Novoair,100.0,1.0
+Novair,100.0,1.0
+Nordwind Airlines,100.0,2.0
+Nordic Regional Airlines,100.0,1.0
+Eastar Jet,100.0,2.0
+Easyfly,100.0,1.0
+Nile Air,100.0,1.0
+Darwin Airline,100.0,2.0
+Dragonair,100.0,1.0
+Druk Air,100.0,8.0
+Eritrean Airlines,100.0,2.0
+Europe Airpost,100.0,1.0
+Far Eastern Air Transport,100.0,2.0
+Central Mountain Air,100.0,2.0
+Passion Air,100.0,1.0
+Precision Air,100.0,2.0
+Coastal Aviation,100.0,1.0
+Orient Thai Airlines,100.0,2.0
+Omni Air International,100.0,2.0
+Pakistan Intl Airlines,100.0,2.0
+Passaredo,100.0,2.0
+Ravn Alaska,100.0,4.0
+Qantas Airways,100.0,3.0
+Royal Brunei Airlines,100.0,6.0
+Rhein-Neckar Air,100.0,1.0
+Regent Airways,100.0,1.0
+Buraq Air,100.0,2.0
+Carpatair,100.0,1.0
+Cambodia Angkor Air,100.0,2.0
+Cathay Pacific,100.0,2.0
+Berjaya Air,100.0,5.0
+Aero VIP,100.0,3.0
+Aerotalia,100.0,2.0
+Kan Air,100.0,1.0
+Kish Airlines,100.0,2.0
+Yeti Airlines,100.0,1.0
+Juneyao Air,100.0,2.0
+Island Air,100.0,2.0
+Greater Bay Airlines,100.0,1.0
+Iran Aseman Airlines,100.0,2.0
+IndiGo,100.0,2.0
+Gol Transportes AÃ©reos,100.0,2.0
+Golden Myanmar Airlines,100.0,1.0
+Manta Air,100.0,1.0
+Grand Cru Airlines,100.0,1.0
+Middle East Airlines,100.0,2.0
+Moldavian Airlines,100.0,1.0
+Mann Yadanarpon Airlines,100.0,1.0
+Air Koryo,88.88888888888889,9.0
+Garuda Indonesia,85.71428571428571,14.0
+Myanmar Airways,83.33333333333334,6.0
+Air Astana,83.33333333333334,6.0
+Utair Aviation,83.33333333333334,6.0
+BA CityFlyer,82.35294117647058,17.0
+VLM Airlines,81.81818181818183,11.0
+Comair,81.81818181818183,11.0
+Vietnam Airlines,80.0,5.0
+Titan Airways,80.0,20.0
+Air New Zealand,80.0,5.0
+Mahan Air,80.0,5.0
+Dniproavia,80.0,5.0
+Rossiya Airlines,78.57142857142857,14.0
+Lao Airlines,75.0,4.0
+Airlink,75.0,4.0
+Korean Air,75.0,4.0
+China Eastern Airlines,75.0,8.0
+Air Nostrum,75.0,16.0
+Binter Canarias,75.0,24.0
+British Airways,73.33333333333333,30.0
+Uzbekistan Airways,71.42857142857143,7.0
+Afriqiyah Airways,70.58823529411765,17.0
+Estonian Air,70.58823529411765,17.0
+Germanwings,70.58823529411765,17.0
+Malaysia Airlines,70.0,10.0
+Iran Air,70.0,10.0
+Air Busan,66.66666666666666,3.0
+Aircalin,66.66666666666666,6.0
+Solomon Airlines,66.66666666666666,3.0
+Thai Smile Airways,66.66666666666666,3.0
+Openskies,66.66666666666666,3.0
+China Airlines,66.66666666666666,12.0
+Emirates,66.66666666666666,3.0
+Qatar Airways,66.66666666666666,3.0
+Safi Airways,66.66666666666666,3.0
+Bangkok Airways,66.66666666666666,24.0
+Blue1,66.66666666666666,15.0
+Singapore Airlines,66.66666666666666,6.0
+Privilege Style,66.66666666666666,9.0
+Caribbean Airlines,66.66666666666666,3.0
+Iraqi Airways,66.66666666666666,3.0
+Ellinair,66.66666666666666,12.0
+Montenegro Airlines,62.5,8.0
+Air Panama,62.5,8.0
+Thai Airways,62.5,8.0
+Belavia,61.53846153846154,26.0
+Cobalt,61.53846153846154,13.0
+NIKI,61.111111111111114,18.0
+Surinam Airways,60.0,5.0
+Air Botswana,60.0,5.0
+XL Airways France,60.0,5.0
+LAN Airlines,60.0,10.0
+HOP!,60.0,10.0
+Asiana Airlines,60.0,5.0
+Rwandair,60.0,20.0
+Olympic Air,58.333333333333336,12.0
+Hainan Airlines,57.14285714285714,7.0
+Tianjin Airlines,57.14285714285714,7.0
+Air Corsica,57.14285714285714,7.0
+Icelandair,55.55555555555556,9.0
+Thomas Cook Airlines Scandinavia,55.55555555555556,9.0
+Air Mauritius,55.55555555555556,9.0
+Monarch Airlines,55.00000000000001,20.0
+Germania Airline,53.333333333333336,15.0
+Norwegian,52.63157894736842,19.0
+Air Cairo,50.0,10.0
+Air Canada,50.0,2.0
+ANA All Nippon Airways,50.0,2.0
+Ural Airlines,50.0,6.0
+Air Caraibes,50.0,14.0
+Air Antilles,50.0,2.0
+Air Italy,50.0,8.0
+US-Bangla Airlines,50.0,2.0
+Air Malawi,50.0,2.0
+flybe,50.0,4.0
+SkyWork Airlines,50.0,2.0
+Air Macau,50.0,2.0
+Air Mediterranee,50.0,4.0
+Buddha Air,50.0,6.0
+Bluebird Airways,50.0,6.0
+SA Express,50.0,2.0
+S7 Siberia Airlines,50.0,4.0
+SCAT Airlines,50.0,2.0
+SkyUp Airlines,50.0,2.0
+Shanghai Airlines,50.0,4.0
+SkyWest Airlines,50.0,2.0
+TAG Airlines,50.0,4.0
+AirSWIFT,50.0,4.0
+AirAsia X,50.0,2.0
+Air Zimbabwe,50.0,2.0
+Somon Air,50.0,2.0
+Conviasa,50.0,2.0
+China Southern Airlines,50.0,8.0
+Petroleum Air Services,50.0,4.0
+Nepal Airlines,50.0,2.0
+Ernest Airlines,50.0,2.0
+Nordica,50.0,4.0
+Nordavia,50.0,2.0
+Cayman Airways,50.0,2.0
+Meridiana,50.0,8.0
+Mokulele Airlines,50.0,2.0
+Fiji Airways,50.0,2.0
+Loch Lomond Seaplanes,50.0,2.0
+LAN Peru,50.0,2.0
+Jazz,50.0,2.0
+InterSky,50.0,2.0
+KM Malta Airlines,50.0,4.0
+Africa World Airlines,50.0,4.0
+Aerocaribbean,50.0,2.0
+Aegean Airlines,50.0,14.0
+TUIfly,47.05882352941176,17.0
+Wamos Air,46.15384615384615,13.0
+Iberia,45.45454545454545,11.0
+Air Algerie,45.45454545454545,11.0
+TUI Airways,45.0,20.0
+Jet2.com,45.0,20.0
+Thomson Airways,45.0,20.0
+Thomas Cook Airlines,43.75,16.0
+Air France,43.75,16.0
+Turkmenistan Airlines,43.75,16.0
+Canaryfly,42.857142857142854,7.0
+TAM Airlines,42.857142857142854,14.0
+Aigle Azur,42.857142857142854,7.0
+Karthago Airlines,42.857142857142854,7.0
+Hi Fly,42.857142857142854,7.0
+Cyprus Airways,42.857142857142854,7.0
+Air Niugini,42.857142857142854,7.0
+Loganair,42.10526315789473,19.0
+CityJet,42.10526315789473,19.0
+Air Namibia,41.66666666666667,12.0
+Iberia Express,41.17647058823529,17.0
+Jin Air,40.0,5.0
+El Al Israel Airlines,40.0,5.0
+Buta Airways,40.0,5.0
+Citilink,40.0,5.0
+Corsair,40.0,10.0
+NAM Air,40.0,5.0
+flydubai,40.0,5.0
+Air Greenland,40.0,5.0
+euroAtlantic Airways,40.0,5.0
+SriLankan Airlines,40.0,5.0
+Air Tahiti Nui,40.0,5.0
+Jetairfly,40.0,15.0
+Royal Jordanian Airlines,40.0,5.0
+Aer Lingus,40.0,10.0
+Finnair,37.5,16.0
+LIAT,37.5,8.0
+Kenya Airways,37.5,8.0
+Gulf Air,37.5,8.0
+EVA Air,37.5,8.0
+Oman Air,36.36363636363637,11.0
+KLM Royal Dutch Airlines,35.714285714285715,14.0
+Shenzhen Airlines,35.714285714285715,14.0
+Malawian Airlines,33.33333333333333,3.0
+Nok Air,33.33333333333333,6.0
+Egyptair,33.33333333333333,6.0
+Jetstar Pacific,33.33333333333333,3.0
+LOT Polish Airlines,33.33333333333333,9.0
+Jetblue Airways,33.33333333333333,3.0
+South African Airways,33.33333333333333,3.0
+Cebu Pacific,33.33333333333333,12.0
+Sansa Airlines,33.33333333333333,3.0
+Sichuan Airlines,33.33333333333333,3.0
+AB Aviation,33.33333333333333,3.0
+Thai AirAsia,33.33333333333333,3.0
+Tigerair Taiwan,33.33333333333333,3.0
+Air Montenegro,33.33333333333333,3.0
+AirAsia,33.33333333333333,3.0
+Austrian Airlines,33.33333333333333,12.0
+SyrianAir,33.33333333333333,3.0
+Bamboo Airways,33.33333333333333,12.0
+Wideroe,30.76923076923077,13.0
+Fly540.com,30.0,10.0
+Azerbaijan Airlines,30.0,10.0
+Air China,30.0,10.0
+CSA Czech Airlines,29.411764705882355,17.0
+Adria Airways,29.411764705882355,17.0
+Cathay Pacific Airways,28.57142857142857,7.0
+Aerolineas Argentinas,28.57142857142857,7.0
+Aeromexico,28.57142857142857,7.0
+Kuwait Airways,28.57142857142857,7.0
+Ethiopian Airlines,28.57142857142857,7.0
+Martinair,28.57142857142857,7.0
+Air Serbia,28.57142857142857,14.0
+SmartWings,28.57142857142857,14.0
+Arkefly,27.77777777777778,18.0
+Luxair,27.77777777777778,18.0
+Etihad Airways,27.27272727272727,11.0
+Air Madagascar,27.27272727272727,11.0
+ITA Airways,27.27272727272727,11.0
+Brussels Airlines,26.666666666666668,30.0
+Air Moldova,26.666666666666668,15.0
+TAME,25.0,4.0
+SilkAir,25.0,4.0
+Super Air Jet,25.0,4.0
+Sky Airline,25.0,4.0
+Air Austral,25.0,12.0
+Transaero Airlines,25.0,8.0
+flybondi,25.0,4.0
+VivaColombia,25.0,4.0
+Arik Air,25.0,8.0
+Aurigny Air,25.0,16.0
+Evelop Airlines,25.0,4.0
+Nouvelair,25.0,16.0
+Aeroflot Russian Airlines,25.0,12.0
+Joon,25.0,4.0
+Winair,25.0,4.0
+Firefly,25.0,4.0
+Primera Air,25.0,4.0
+Pacific Airlines,25.0,4.0
+Xiamen Airlines,25.0,8.0
+Sky Express Airlines,23.076923076923077,13.0
+Turkish Airlines,23.076923076923077,13.0
+Ryanair,22.22222222222222,18.0
+TAP Portugal,22.22222222222222,9.0
+Thai Lion Air,22.22222222222222,9.0
+Royal Air Maroc,22.22222222222222,9.0
+Lion Air,22.22222222222222,9.0
+Air Dolomiti,21.428571428571427,14.0
+Blue Islands,21.052631578947366,19.0
+Tailwind Airlines,20.0,5.0
+AJet,20.0,5.0
+airBaltic,20.0,15.0
+Air Seychelles,20.0,5.0
+Eastern Airways,20.0,20.0
+SmartLynx Airlines,18.75,16.0
+Pegasus Airlines,17.647058823529413,17.0
+easyJet,17.647058823529413,17.0
+LATAM Airlines,16.666666666666664,6.0
+bmi Regional,15.789473684210526,19.0
+Air Memphis,15.384615384615385,13.0
+Tunisair,15.384615384615385,13.0
+Laudamotion,15.0,20.0
+Air Tanzania,14.285714285714285,7.0
+Onur Air,14.285714285714285,14.0
+Vueling Airlines,14.285714285714285,14.0
+Eurowings,13.333333333333334,15.0
+Transavia,13.333333333333334,15.0
+Jet Airways,12.5,8.0
+Condor Airlines,12.5,8.0
+Croatia Airlines,12.5,16.0
+Discover Airlines,11.11111111111111,9.0
+Air Berlin,11.11111111111111,9.0
+Air Malta,11.11111111111111,18.0
+Lufthansa,10.0,10.0
+Corendon Airlines,10.0,20.0
+Saudi Arabian Airlines,9.090909090909092,11.0
+Pobeda Airlines,9.090909090909092,11.0
+Norse Atlantic Airways,9.090909090909092,11.0
+Bulgaria Air,8.333333333333332,24.0
+PLAY,8.333333333333332,12.0
+Georgian Airways,7.6923076923076925,13.0
+Edelweiss Air,7.6923076923076925,13.0
+Air Europa,7.142857142857142,14.0
+Wizz Air,6.25,16.0
+Blue Air,5.263157894736842,19.0
+Phuket Air,5.263157894736842,19.0
+NextJet,0.0,1.0
+Peach Aviation,0.0,2.0
+Pan Pacific Airlines,0.0,1.0
+Delta Air Lines,0.0,1.0
+Cubana Airlines,0.0,8.0
+PAL Express,0.0,3.0
+CemAir,0.0,1.0
+Jetstar Japan,0.0,3.0
+Jetstar Asia,0.0,2.0
+Intercaribbean Airways,0.0,1.0
+Insel Air,0.0,6.0
+Kam Air,0.0,1.0
+Kulula,0.0,1.0
+World2Fly,0.0,5.0
+Aerosur,0.0,2.0
+Aeromar,0.0,1.0
+ATA Airlines,0.0,1.0
+Jetstar Airways,0.0,1.0
+ZIPAIR,0.0,1.0
+Wings Air,0.0,6.0
+Wingo,0.0,8.0
+EWA Air,0.0,1.0
+Eastern Airlines,0.0,2.0
+Nature Air,0.0,6.0
+Mauritania Airlines,0.0,1.0
+Flynas,0.0,6.0
+FLYONE,0.0,10.0
+Malindo Air,0.0,1.0
+FlySafair,0.0,1.0
+Level,0.0,2.0
+La Compagnie,0.0,1.0
+JetSmart,0.0,5.0
+Israir Airlines,0.0,3.0
+Jazeera Airways,0.0,4.0
+Jeju Air,0.0,3.0
+Interjet,0.0,2.0
+HiSky,0.0,14.0
+Hong Kong Airlines,0.0,1.0
+Iberojet,0.0,1.0
+QantasLink,0.0,1.0
+Porter Airlines,0.0,1.0
+Red Wings Airlines,0.0,1.0
+Copa Airlines,0.0,4.0
+China United Airlines,0.0,1.0
+Peruvian Airlines,0.0,7.0
+Philippine Airlines,0.0,2.0
+Silver Airways,0.0,1.0
+Smartavia,0.0,1.0
+Skytrans Airlines,0.0,1.0
+SpiceJet,0.0,2.0
+Spirit Airlines,0.0,1.0
+Sriwijaya Air,0.0,8.0
+AnadoluJet,0.0,9.0
+American Eagle,0.0,1.0
+Cape Air,0.0,1.0
+SATA Air Azores,0.0,9.0
+BoraJet,0.0,1.0
+Bhutan Airlines,0.0,1.0
+Blue Panorama Airlines,0.0,11.0
+Cambodia Bayon Airlines,0.0,1.0
+Cambodia Airways,0.0,2.0
+Camair-Co,0.0,1.0
+Salam Air,0.0,4.0
+Avior Airlines,0.0,1.0
+Avianca,0.0,5.0
+Seaborne Airlines,0.0,1.0
+Scoot,0.0,3.0
+Batik Air,0.0,6.0
+Bahamasair,0.0,4.0
+Azur Air Germany,0.0,2.0
+SereneAir,0.0,4.0
+Air Transat,0.0,1.0
+T'Way Air,0.0,1.0
+TAAG Angola Airlines,0.0,5.0
+Arajet,0.0,2.0
+Armenian Airlines,0.0,1.0
+Amaszonas,0.0,6.0
+Skybus,0.0,1.0
+Air Senegal,0.0,2.0
+Alliance Airlines,0.0,1.0
+Alitalia,0.0,7.0
+Airnorth,0.0,1.0
+Tigerair,0.0,1.0
+AirAsia Philippines,0.0,1.0
+AirAsia Zest,0.0,6.0
+Akasa Air,0.0,1.0
+TUIfly Nordic,0.0,1.0
+US Airways,0.0,2.0
+TransNusa,0.0,3.0
+Air Arabia,0.0,5.0
+Air Canada rouge,0.0,1.0
+Ultra Air,0.0,1.0
+Air Cote d'Ivoire,0.0,1.0
+Air India,0.0,4.0
+Air Juan,0.0,9.0
+V Air,0.0,2.0
+Voyage Air,0.0,1.0
+Viva Air,0.0,3.0
+Volaris,0.0,1.0
+Virgin America,0.0,1.0
+ASKY Airlines,0.0,1.0
+fastjet,0.0,5.0
+flyadeal,0.0,1.0
