@@ -9,16 +9,13 @@ import matplotlib.pyplot as plt
 import pandas as pd
 from shapely import wkt
 
-from tass.config import INTERIM_DATA_DIR, RAW_DATA_DIR, REPORTS_DIR
+from tass.config import FIGURES_DIR, INTERIM_DATA_DIR, RAW_DATA_DIR, REPORTS_DIR
 
 # Input
 REVIEWS_PATH = RAW_DATA_DIR / "a-z-airline-reviews" / "Airline_Reviews_Combined.xlsx"
 ROUTES_PATH = RAW_DATA_DIR / "european-airlines-routes" / "europe_air_routes.csv"
 AIRPORTS_INFORMATION = INTERIM_DATA_DIR / "airports_information.csv"
 EU_AIR_ROUTES = RAW_DATA_DIR / "european-airlines-routes" / "europe_air_routes.csv"
-# Output
-PLOTS_DIR = REPORTS_DIR / "figures"
-AIRPORTS_INFORMATION = INTERIM_DATA_DIR / "airports_information.csv"
 
 
 def connect_datasets_routes_airports(routes_path: Path = EU_AIR_ROUTES, output_path: Path = AIRPORTS_INFORMATION):
@@ -56,8 +53,8 @@ def reviews_flights_over_years():
     plt.ylabel("Liczba lotów")
     plt.title("Ilość lotów z wystawionych recencji na przestrzeni lat")
     plt.tight_layout()
-    PLOTS_DIR.mkdir(parents=True, exist_ok=True)
-    plt.savefig(PLOTS_DIR / "wykres_recenzje_loty_lata.png")
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    plt.savefig(FIGURES_DIR / "wykres_recenzje_loty_lata.png")
     plt.show()
 
 
@@ -72,8 +69,8 @@ def last_flight_on_routes():
     plt.ylabel("Liczba połączeń lotniczych")
     plt.title("Lata w których odbędą się ostatnie loty w zbiorze z połączeniami lotniczymi")
     plt.tight_layout()
-    PLOTS_DIR.mkdir(parents=True, exist_ok=True)
-    plt.savefig(PLOTS_DIR / "wykres_lata_ostatnich_lotow.png")
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    plt.savefig(FIGURES_DIR / "wykres_lata_ostatnich_lotow.png")
     plt.show()
 
 
@@ -95,8 +92,8 @@ def vizualize_airports():
     ax.scatter(lons, lats, color="blue", s=10, transform=ccrs.PlateCarree(), label="Lotniska")
     plt.title("Mapa rozważanych lotnisk")
     plt.tight_layout()
-    PLOTS_DIR.mkdir(parents=True, exist_ok=True)
-    plt.savefig(PLOTS_DIR / "lotniska_na_mapie.png")
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    plt.savefig(FIGURES_DIR / "lotniska_na_mapie.png")
     plt.show()
 
 

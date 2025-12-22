@@ -20,10 +20,12 @@ dependencies = [
     "datasets>=4.4.2",
     "geopandas>=1.1.1",
     "loguru>=0.7.3",
+    "neo4j>=6.0.3",
     "openpyxl>=3.1.5",
     "pandas>=2.3.3",
     "pandas-stubs~=2.3.3",
     "pip",
+    "pytest>=9.0.2",
     "python-dotenv",
     "requests>=2.32.5",
     "ruff",
@@ -33,12 +35,12 @@ dependencies = [
 requires-python = "~=3.11.0"
 
 [project.scripts]
-download-data = "tass.scripts.download_data:main"
+download-data = "scripts.download_data:main"
 
 [tool.ruff]
 line-length = 120
-src = ["tass"]
-include = ["pyproject.toml", "tass/**/*.py"]
+src = ["tass", "tests", "scripts"]
+include = ["pyproject.toml", "tass/**/*.py", "scripts/**/*.py"]
 
 [tool.ruff.lint]
 extend-select = ["I"]  # Add import sorting
@@ -47,3 +49,7 @@ extend-select = ["I"]  # Add import sorting
 known-first-party = ["tass"]
 force-sort-within-sections = true
 
+[tool.pytest.ini_options]
+testpaths = [
+    "tests",
+]

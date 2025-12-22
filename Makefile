@@ -26,6 +26,10 @@ clean:
 	find . -type f -name "*.py[co]" -delete
 	find . -type d -name "__pycache__" -delete
 
+## Delete all zip files
+.PHONY: clean-zip
+clean-zip:
+	find . -type f -name "*.zip" -delete
 
 ## Lint using ruff (use `make format` to do formatting)
 .PHONY: lint
@@ -39,9 +43,15 @@ format:
 	ruff check --fix
 	ruff format
 
-
-
-
+## Copy .env.example to .env if .env does not exist
+.PHONY: setup-env
+setup-env:
+	@if [ ! -f .env ]; then \
+		cp .env.example .env && \
+		echo ".env file created from .env.example."; \
+	else \
+		echo ".env file already exists."; \
+	fi
 
 ## Set up Python interpreter environment
 .PHONY: create_environment
@@ -52,7 +62,9 @@ create_environment:
 	@echo ">>> Unix/macOS: source ./.venv/bin/activate"
 	
 
-
+.PHONY: test
+test:
+	uv run pytest tests
 
 #################################################################################
 # PROJECT RULES                                                                 #
