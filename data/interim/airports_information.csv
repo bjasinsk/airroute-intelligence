@@ -1,0 +1,979 @@
+code,time_zone_id,name,city_code,country_id,location,elevation,url,icao,city,county,state
+ACI,Europe/Guernsey,Alderney Airport,ACI,GB,POINT (-2.214498597174802 49.70694185),298,,EGJA,Beaumont-Hague,Departement de la Manche,Lower Normandy
+MDE,America/Bogota,Jose Maria Cordova International Airport,MDE,CO,POINT (-75.42394572094523 6.16640765),6965,,SKRG,Rionegro,,Antioquia
+BLL,Europe/Copenhagen,Billund Airport,BLL,DK,POINT (9.160391884322324 55.740736999999996),219,http://www.billund-airport.dk/?sc_lang=en,EKBI,Billund,Billund Kommune,South Denmark
+ATH,Europe/Athens,Eleftherios Venizelos International Airport,ATH,GR,POINT (23.954624286315532 37.9372535),229,http://www.aia.gr,LGAV,Spata,Nomarchia Anatolikis Attikis,Attica
+GNJ,Asia/Baku,Ganja International Airport,GNJ,AZ,POINT (46.31628304227843 40.7370535),1105,http://ganjaairport.com/,UBBG,Ganja,,
+MLE,Indian/Maldives,Male International Airport,MLE,MV,POINT (73.5301041555218 4.1961894),0,http://www.airports.com.mv/,VRMM,Male,,Maale
+AQJ,Asia/Amman,King Hussein International Airport,AQJ,JO,POINT (35.019039998479 29.610142699999997),154,,OJAQ,Aqaba,,Aqaba
+EWR,America/New_York,Newark Liberty International Airport,NYC,US,POINT (-74.17725485035348 40.68906405),49,http://www.panynj.gov/CommutingTravel/airports/html/newarkliberty.html,KEWR,Elizabeth,Union County,New Jersey
+ERH,Africa/Casablanca,Moulay Ali Cherif Airport,ERH,MA,POINT (-4.401642404012675 31.9476048),3366,,GMFK,Errachidia,Errachidia,Meknes-Tafilalet
+EXT,Europe/London,Exeter International Airport,EXT,GB,POINT (-3.412883379837215 50.7347944),78,http://www.exeter-airport.co.uk/,EGTE,Topsham,Devon,England
+MBA,Africa/Nairobi,Moi International Airport,MBA,KE,POINT (39.600720714576624 -4.0265226),154,http://www.kenyaairports.co.ke/kaa/airports/moi/,HKMO,Mombasa,,Mombasa
+MHD,Asia/Tehran,Mashhad International Airport,MHD,IR,POINT (59.641866810223185 36.23409075),3248,,OIMM,Mashhad,,Razavi Khorasan
+EZE,America/Argentina/Buenos_Aires,Ministro Pistarini Airport,BUE,AR,POINT (-58.54742335052262 -34.81681415),65,http://www.aa2000.com.ar/index.php,SAEZ,Ezeiza,Partido de Ezeiza,Buenos Aires
+MLH,Europe/Zurich,EuroAirport Basel-Mulhouse-Freiburg,EAP,CH,POINT (7.52434812773247 47.603236949999996),853,,,Hesingue,Departement du Haut-Rhin,Alsace
+FNA,Africa/Freetown,Lungi International Airport,FNA,SL,POINT (-13.200255905684298 8.6153394),98,http://www.freetownairport.com/,GFLL,Masoyila,,Northern Province
+MHQ,Europe/Mariehamn,Mariehamn Airport,MHQ,AX,POINT (19.896907611281204 60.121504650000006),45,http://www.finavia.fi/en/mariehamn/,EFMA,Mariehamn,Mariehamn,Mariehamns stad
+LPA,Atlantic/Canary,Gran Canaria Airport,LPA,ES,POINT (-15.389182071609515 27.92879945),55,http://www.aena.es/csee/Satellite?pagename=subHome&Language=EN_GB&c=Page&SiteName=LPA&cid=1048858940184,GCLP,Ingenio,Provincia de Las Palmas,Canary Islands
+LPI,Europe/Stockholm,Linkoping City Airport,LPI,SE,POINT (15.691669911451392 58.4045718),141,http://www.linkopingsflygplats.se/,ESSL,Linkoping,Linkopings Kommun,OEstergoetland
+FNC,Atlantic/Madeira,Madeira Airport,FNC,PT,POINT (-16.77389415043028 32.69817005),200,http://www.ana.pt/en-US/Aeroportos/Madeira/Funchal/Pages/default.aspx,LPMA,Machico,Machico,Madeira
+ADD,Africa/Addis_Ababa,Addis Ababa Bole International Airport,ADD,ET,POINT (38.79727968929066 8.97958075),7601,http://www.ethiopianairports.com,HAAB,Addis Ababa,,Adis Abeba
+MSP,America/Chicago,Minneapolis-St. Paul International Airport,MSP,US,POINT (-93.2209280537696 44.878019050000006),803,http://www.mspairport.com/,KMSP,Richfield,Hennepin County,Minnesota
+MSQ,Europe/Minsk,Minsk National Airport,MSQ,BY,POINT (28.03506962645968 53.8899573),685,http://airport.by/en,UMMS,Smilavichy,,Minsk
+LPY,Europe/Paris,Loudes Airport,LPY,FR,POINT (3.766667 45.083332),2660,,LFHP,Saint-Paulien,Departement de la Haute-Loire,Auvergne
+ILY,Europe/London,Glenegedale Airport,ILY,GB,POINT (-6.257452506035049 55.68289935),22,,EGPI,Isle of Islay,Argyll and Bute,Scotland
+ABJ,Africa/Abidjan,Felix Houphouet Boigny Airport,ABJ,CI,POINT (-3.925957338659794 5.264928299999999),42,,DIAP,Abidjan,,Lagunes
+LRT,Europe/Paris,Lann Bihoue Airport,LRT,FR,POINT (-3.436394 47.75374),190,,LFRH,Ploemeur,Departement du Morbihan,Brittany
+DMM,Asia/Riyadh,King Fahd International Airport,DMM,SA,POINT (49.79887844079486 26.467396649999998),108,,OEDF,Al Awjam,,Eastern Province
+DRS,Europe/Berlin,Dresden International Airport,DRS,DE,POINT (13.769480779988587 51.134299299999995),748,http://www.dresden-airport.de/en/index.html,EDDC,,,
+JSH,Europe/Athens,Sitia Airport,JSH,GR,POINT (26.100884020397434 35.2161444),376,,LGST,Siteia,Nomos Lasithiou,Crete
+JSI,Europe/Athens,Skiathos Airport,JSI,GR,POINT (23.50318526783782 39.17848895),54,,LGSK,Skiathos,Nomos Magnisias,Thessaly
+JKH,Europe/Athens,Chios Airport,JKH,GR,POINT (26.140171285583204 38.3421243),29,http://www.hcaa-eleng.gr/chios.htm,LGHI,Chios,Chios,North Aegean
+JKL,Europe/Athens,Kalymnos Island National Airport,JKL,GR,POINT (26.939981365194278 36.9632747),715,,LGKY,Kalymnos,Nomos Dodekanisou,South Aegean
+LDY,Europe/London,City of Derry Airport,LDY,GB,POINT (-7.155902754752817 55.039795749999996),22,http://www.cityofderryairport.com/,EGAE,Eglinton,,Northern Ireland
+LEJ,Europe/Berlin,Leipzig/Halle Airport,LEJ,DE,POINT (12.229585904866344 51.421190100000004),465,http://www.leipzig-halle-airport.de/en/index.html,EDDP,,,
+DUS,Europe/Berlin,Dusseldorf International Airport,DUS,DE,POINT (6.761736665024513 51.2869035),108,http://www.dus.com/dus_en/,EDDL,,,
+LXR,Africa/Cairo,Luxor International Airport,LXR,EG,POINT (32.70656738421505 25.6705395),82,,HELX,Luxor,,Luxor
+LXS,Europe/Athens,Limnos Airport,LXS,GR,POINT (25.236124249264446 39.91859355),29,,LGLM,Myrina,Nomos Lesvou,North Aegean
+LFW,Africa/Lome,Lome Airport,LFW,TG,POINT (1.2560093951906006 6.17020235),72,,DXXX,Lome,,Maritime
+LGG,Europe/Brussels,Liege Airport,LGG,BE,POINT (5.440920445172662 50.6385382),659,http://www.liegeairport.be/,EBLG,Awans,Province de Liege,Wallonia
+ASU,America/Asuncion,Silvio Pettirossi International Airport,ASU,PY,POINT (-57.51563884189728 -25.2355931),232,,SGAS,Limpio,,Central
+HEL,Europe/Helsinki,Helsinki-Vantaa Airport,HEL,FI,POINT (24.947206800038444 60.32135905),173,http://www.finavia.fi/en/helsinki-airport,EFHK,,,
+BRR,Europe/London,North Bay Airport,BRR,GB,POINT (-7.440278 57.023335),16,http://www.hial.co.uk/barra-airport.html,EGPR,,,
+LPL,Europe/London,Liverpool John Lennon Airport,LPL,GB,POINT (-2.8496139978869777 53.335702600000005),75,http://www.liverpoolairport.com/,EGGP,Hale,Borough of Halton,England
+LPP,Europe/Helsinki,Lappeenranta,LPP,FI,POINT (28.150602697960775 61.04515155),305,https://lppairport.fi/en,EFLP,Lappeenranta,Lappeenranta,South Karelia
+SAN,America/Los_Angeles,San Diego International Airport,SAN,US,POINT (-117.19224641277626 32.73336075),13,http://www.san.org/,KSAN,San Diego,San Diego County,California
+STL,America/Chicago,Lambert-St. Louis International Airport,STL,US,POINT (-90.37047024952082 38.74962725),524,https://www.flystl.com/,KSTL,Woodson Terrace,Saint Louis County,Missouri
+SUF,Europe/Rome,Lamezia Terme International Airport,SUF,IT,POINT (16.24275952965428 38.9062877),32,,LICA,Santa Eufemia Lamezia,Provincia di Catanzaro,Calabria
+SZF,Europe/Istanbul,Samsun-Carsamba Airport,SZF,TR,POINT (36.5547365620795 41.2562275),18,http://www.carsamba.dhmi.gov.tr/havaalanlari/default.aspx?hv=32,LTFH,Dikbiyik,,Samsun
+SZX,Asia/Shanghai,Shenzhen Bao'an International Airport,SZX,CN,POINT (113.80607686281571 22.6376434),13,http://eng.szairport.com/,ZGSZ,Fuyong,,Guangdong
+LYS,Europe/Paris,Lyon Saint-Exupery International Airport,LYS,FR,POINT (5.086500755554235 45.7245365),790,https://www.lyonaeroports.com/,LFLL,Pusignan,Departement du Rhone,Rhone-Alpes
+AXD,Europe/Athens,Demokritos Airport,AXD,GR,POINT (25.955340604501963 40.85631045),13,,LGAL,Alexandroupoli,Nomos Evrou,East Macedonia and Thrace
+AZN,Asia/Tashkent,Andizhan Airport,AZN,UZ,POINT (72.29303828990521 40.726543899999996),1558,,UTFA,Andijon,,Andijon
+MBJ,America/Jamaica,Sangster International Airport,MBJ,JM,POINT (-77.91388740287721 18.502925949999998),22,,MKJS,Montego Bay,,Saint James
+LYC,Europe/Stockholm,Lycksele Airport,LYC,SE,POINT (18.7177778 64.5475),646,,ESNL,Lycksele,Lycksele Kommun,Vaesterbotten
+MAA,Asia/Kolkata,Chennai Airport,MAA,IN,POINT (80.18440293433221 12.99299645),39,,VOMM,Pallavaram,Kancheepuram,Tamil Nadu
+BDL,America/New_York,Bradley International Airport,BDL,US,POINT (-72.68501994264602 41.9405835),173,http://www.bradleyairport.com/,KBDL,Windsor Locks,Hartford County,Connecticut
+BEG,Europe/Belgrade,Belgrad Nikola Tesla Airport,BEG,RS,POINT (20.302369607310077 44.81827305),272,http://www.beg.aero/,LYBE,Surcin,Belgrade,Central Serbia
+BFS,Europe/London,Belfast International Airport,BFS,GB,POINT (-6.2161746 54.6616469),213,http://www.belfastairport.com/,EGAA,Antrim,Antrim Borough,Northern Ireland
+LYR,Arctic/Longyearbyen,Svalbard Airport,LYR,SJ,POINT (15.8 78.208885),0,https://avinor.no/en/airport/svalbard-airport/,ENSB,Longyearbyen,Spitsbergen,Svalbard
+AAR,Europe/Copenhagen,Aarhus Airport,AAR,DK,POINT (10.612849817576597 56.304542549999994),45,http://www.aar.dk/default.asp?id=87,EKAH,Ebeltoft,Syddjurs Kommune,Central Jutland
+ACH,Europe/Zurich,Altenrhein Airport,ACH,CH,POINT (9.5598603 47.4859603),1272,,LSZR,Rheineck,Wahlkreis Rheintal,Saint Gallen
+LSI,Europe/London,Sumburgh Airport,SDZ,GB,POINT (-1.2903331791196888 59.876993150000004),19,http://www.hial.co.uk/sumburgh-airport.html,EGPB,,,
+ABZ,Europe/London,Aberdeen International Airport,ABZ,GB,POINT (-2.2019913504766446 57.20195485),167,http://www.aberdeenairport.com/,EGPD,Dyce,Aberdeen City,Scotland
+AER,Europe/Moscow,Sochi International Airport,AER,RU,POINT (39.94009276010438 43.44397145),39,http://basel.aero/en/sochi/,URSS,Orel-Izumrud,,Krasnodarskiy
+AES,Europe/Oslo,Vigra Alesund Airport,AES,NO,POINT (6.113415709021158 62.56018535),49,http://www.avinor.no/lufthavn/alesund,ENAL,Valderoy,Giske,More og Romsdal
+AHO,Europe/Rome,Alghero-Fertilia Airport,AHO,IT,POINT (8.288375274221512 40.63087935),62,http://www.aeroportodialghero.it/home_en.asp,LIEA,Alghero,Provincia di Sassari,Sardinia
+MIR,Africa/Tunis,Habib Bourguiba International Airport,MIR,TN,POINT (10.753155 35.76108),29,,DTMB,Sahline,,Al Munastir
+MJF,Europe/Oslo,Kjaerstad Airport,MJF,NO,POINT (13.218328 65.78439),177,https://avinor.no/en/airport/mosjoen-airport/,ENMS,Mosjoen,Vefsn,Nordland
+BGO,Europe/Oslo,Bergen Airport,BGO,NO,POINT (5.219901375015233 60.29619625),36,http://www.avinor.no/en/airport/bergen,ENBR,Ytrebygda,Bergen,Hordaland
+MJI,Africa/Tripoli,Mitiga Tripoli Airport,TIP,LY,POINT (13.277778 32.89722),26,,HLLM,Tagiura,,Tripoli
+MIA,America/New_York,Miami International Airport,MIA,US,POINT (-80.28672341095405 25.7949789),45,http://www.miami-airport.com/,KMIA,Virginia Gardens,Miami-Dade County,Florida
+GCI,Europe/Guernsey,Guernsey Airport,GCI,GG,POINT (-2.6035924770551206 49.4345733),301,,EGJB,,,
+TRS,Europe/Rome,Trieste - Friuli Venezia Giulia Airport,TRS,IT,POINT (13.473368702886166 45.8261611),39,http://www.aeroporto.fvg.it/,LIPQ,Ronchi dei Legionari,Provincia di Gorizia,Friuli Venezia Giulia
+LBV,Africa/Libreville,Libreville Airport,LBV,GA,POINT (9.411292096346298 0.4619465),39,http://www.adlgabon.com,FOOL,,,
+ALF,Europe/Oslo,Alta Airport,ALF,NO,POINT (23.35951896505862 69.9771632),6,https://avinor.no/en/airport/alta-airport/,ENAT,Alta,Alta,Finnmark Fylke
+BGW,Asia/Baghdad,Baghdad International Airport,BGW,IQ,POINT (44.232794695535205 33.2638222),95,,ORBI,Abu Ghurayb,Abu Ghraib District,Mayorality of Baghdad
+BKO,Africa/Bamako,Bamako-Senou International Airport,BKO,ML,POINT (-7.9487650400229874 12.5353304),1197,,GABS,Bamako,,Bamako
+BSZ,America/Anchorage,Bartletts,BSZ,US,POINT (-157.35028 58.233612),26,,,,,
+ASR,Europe/Istanbul,Kayseri Airport,ASR,TR,POINT (35.49468492689121 38.773475250000004),3428,,LTAU,Kayseri,,Kayseri
+BIA,Europe/Paris,Bastia Poretta Airport,BIA,FR,POINT (9.481946623405268 42.55466885),42,,LFKB,Borgo,Departement de la Haute-Corse,Corsica
+MLN,Africa/Ceuta,Melilla Airport,MLN,ES,POINT (-2.9577403946686074 35.2800282),137,,GEML,Melilla,Melilla,Melilla
+MLO,Europe/Athens,Milos Airport,MLO,GR,POINT (24.47603314456758 36.69699755),19,,LGML,Adamas,Nomos Kykladon,South Aegean
+MNL,Asia/Manila,Ninoy Aquino International Airport,MNL,PH,POINT (121.02188606807516 14.5123016),42,,RPLL,Makati City,Makati City,Metro Manila
+BAH,Asia/Bahrain,Bahrain International Airport,BAH,BH,POINT (50.632903208060256 26.2697012),36,http://www.bahrainairport.com/,OBBI,Al Muharraq,,Muharraq
+BAX,Asia/Omsk,Barnaul Gherman Titov International Airport,BAX,RU,POINT (83.5504536213013 53.3635611),839,http://airaltay.ru/,UNBB,Gon'ba,,Altai Krai
+BJL,Africa/Banjul,Yundum International Airport,BJL,GM,POINT (-16.6495025720344 13.336338000000001),49,,GBYD,Abuko,,Western
+BJV,Europe/Istanbul,Milas-Bodrum Airport,BJV,TR,POINT (27.67212809118392 37.24952535),29,,LTFE,Kiulukioi,,Mugla
+MST,Europe/Amsterdam,Maastricht Aachen Airport,MST,NL,POINT (5.7686203 50.9158588),370,,EHBK,Elsloo,Gemeente Stein,Limburg
+AAL,Europe/Copenhagen,Aalborg Airport,AAL,DK,POINT (9.868075521300991 57.0864352),19,http://www.aal.dk,EKYT,Vadum,Alborg Kommune,North Denmark
+MSY,America/Chicago,Louis Armstrong New Orleans International Airport,MSY,US,POINT (-90.26430439366972 29.99420015),36,http://www.flymsy.com,KMSY,Kenner,Jefferson Parish,Louisiana
+BNA,America/Chicago,Nashville International Airport,BNA,US,POINT (-86.68308703291842 36.11958985),583,http://www.flynashville.com/,KBNA,Lakewood,Davidson County,Tennessee
+NBO,Africa/Nairobi,Jomo Kenyatta International Airport,NBO,KE,POINT (36.92904912198662 -1.3168547),5272,http://www.kenyaairports.com/jkia/IndexJkia.php,HKJK,Pumwani,,Nairobi Area
+NCE,Europe/Paris,Cote D'Azur Airport,NCE,FR,POINT (7.213706629141443 43.65980345),13,http://www.niceaeroport.fr,LFMN,Saint-Laurent-du-Var,Departement des Alpes-Maritimes,Provence-Alpes-Cote d'Azur
+KOI,Europe/London,Kirkwall Airport,KOI,GB,POINT (-2.9022964990238824 58.9537636),50,,EGPA,,,
+BDS,Europe/Rome,Brindisi - Salento Airport,BDS,IT,POINT (17.948577553183746 40.661605),16,http://www.seap-puglia.it/default.asp?idlingua=2&idcontenuto=29,LIBR,Materdomini,Provincia di Brindisi,Apulia
+BDU,Europe/Oslo,Bardufoss Airport,BDU,NO,POINT (18.540665381702304 69.05482565),196,https://avinor.no/en/airport/bardufoss-airport/,ENDU,Moen,Malselv,Troms
+BEB,Europe/London,Benbecula Airport,BEB,GB,POINT (-7.365274894300093 57.4807797),32,http://www.hial.co.uk/benbecula-airport.html,EGPL,Benbecula,Eilean Siar,Scotland
+BVA,Europe/Paris,Beauvais-Tille Airport,PAR,FR,POINT (2.110815 49.459488),344,,LFOB,Tille,Departement de l'Oise,Picardie
+BVE,Europe/Paris,Laroche Airport,BVE,FR,POINT (1.533333 45.166668),347,http://www.aeroport-brive-vallee-dordogne.fr,LFSL,Brive-la-Gaillarde,Departement de la Correze,Limousin
+CBB,America/La_Paz,J Wilsterman Airport,CBB,BO,POINT (-66.178894 -17.413954),8421,,SLCB,Cochabamba,,Cochabamba
+CCC,America/Havana,Jardines del Rey Airport,CCC,CU,POINT (-78.50833 22.5125),29,,MUCC,Moron,,Ciego de Avila
+CCF,Europe/Paris,Carcassonne Airport,CCF,FR,POINT (2.316667 43.216667),370,,LFMK,Pennautier,Departement de l'Aude,Languedoc-Roussillon
+RRS,Europe/Oslo,Roros Airport,RRS,NO,POINT (11.34117592390011 62.580881950000006),1981,https://avinor.no/en/airport/roros-airport/,ENRO,,,
+BNN,Europe/Oslo,Bronnoysund Airport Bronnoy,BNN,NO,POINT (12.2109254 65.4595318),22,https://avinor.no/en/airport/bronnoysund-airport/,ENBN,Bronnoysund,Bronnoy,Nordland
+MME,Europe/London,Durham Tees Valley Airport,MME,GB,POINT (-1.4247903167173146 54.50941065),88,http://www.durhamteesvalleyairport.com/,EGNV,Bishopton,Darlington,England
+MMK,Europe/Moscow,Murmansk Airport,MMK,RU,POINT (32.76209802957863 68.77916255),223,http://www.airport-murmansk.ru/,ULMM,Murmashi,,Murmansk
+MMX,Europe/Stockholm,Malmo Airport,MMA,SE,POINT (13.369715681029767 55.5361868),223,http://www.swedavia.com/malmo/,ESMS,Genarp,Lunds Kommun,Skane
+BSK,Africa/Algiers,Biskra Airport,BSK,DZ,POINT (5.734029338102971 34.7931774),226,,DAUB,Biskra,,Biskra
+BQS,Asia/Yakutsk,Blagoveschensk Airport,BQS,RU,POINT (127.40968452242377 50.4266217),561,,UHBB,Shangmachang,,Heilongjiang Sheng
+BQT,Europe/Minsk,Brest Airport,BQT,BY,POINT (23.895084475831876 52.1088082),419,,UMBB,Zhabinka,,Brest
+BSB,America/Sao_Paulo,Brasilia International Airport,BSB,BR,POINT (-47.91172169662855 -15.87174755),3471,http://www.infraero.gov.br/usa/aero_prev_home.php?ai=146,SBBR,Brasilia,Brasilia,Federal District
+PEZ,Europe/Moscow,Penza Airport,PEZ,RU,POINT (45.02345501356966 53.110733999999994),580,,UWPP,Zasechnoye,,Penza
+PHL,America/New_York,Philadelphia International Airport,PHL,US,POINT (-75.23521278969667 39.875018),26,http://www.phl.org/,KPHL,Colwyn,Delaware County,Pennsylvania
+CZL,Africa/Algiers,Ain El Bey Airport,CZL,DZ,POINT (6.6184457 36.3051916),2332,,DABC,Constantine,,Constantine
+ACE,Atlantic/Canary,Lanzarote Airport,ACE,ES,POINT (-13.60758816051166 28.94568045),42,http://www.aena.es/en/lanzarote-airport/index.html,GCRR,Tias,Provincia de Las Palmas,Canary Islands
+CEE,Europe/Moscow,Cherepovets Airport,CEE,RU,POINT (38.0206535432642 59.27783665),351,,ULWC,Tonshalovo,,Vologda
+MED,Asia/Riyadh,Prince Mohammad Bin Abdulaziz International Airport,MED,SA,POINT (39.698967 24.544369),2060,http://www.tibahairports.com/en-EN/Pages/Main.aspx,OEMA,Medina,,Al Madinah al Munawwarah
+PMI,Europe/Madrid,Palma de Mallorca Airport,PMI,ES,POINT (2.729030991511172 39.553224549999996),19,http://www.aena.es/csee/Satellite?cid=1046276292735&pagename=subHome&Language=EN_GB&SiteName=PMI&c=Page,LEPA,s'Arenal,Illes Balears,Balearic Islands
+CFR,Europe/Paris,Carpiquet Airport,CFR,FR,POINT (-0.459276 49.183437),193,,LFRK,Carpiquet,Departement du Calvados,Lower Normandy
+MEX,America/Mexico_City,Benito Juarez International Airport,MEX,MX,POINT (-99.07278 19.435278),7290,https://www.aicm.com.mx,MMMX,Venustiano Carranza,,Mexico City
+POA,America/Sao_Paulo,Salgado Filho International Airport,POA,BR,POINT (-51.16747969953305 -29.995268449999998),22,,SBPA,Porto Alegre,Porto Alegre,Rio Grande do Sul
+PSA,Europe/Rome,Pisa International Airport,PSA,IT,POINT (10.39552700998277 43.68479365),32,http://www.pisa-airport.com/,LIRP,Pisa,Province of Pisa,Tuscany
+PVG,Asia/Shanghai,Shanghai Pudong International Airport,SHA,CN,POINT (121.80463662688626 31.141345049999998),62,,ZSPD,Laogang,,Shanghai Shi
+AAE,Africa/Algiers,Les Salines Airport,AAE,DZ,POINT (7.811857 36.821392),36,,DABB,El Hadjar,,Annaba
+ABA,Asia/Krasnoyarsk,Abakan Airport,ABA,RU,POINT (91.5 53.716667),807,,UNAA,Podsineye,,Khakasiya
+MOL,Europe/Oslo,Molde Airport Aro,MOL,NO,POINT (7.263788878244842 62.74544625),13,https://avinor.no/en/airport/molde-airport/,ENML,Molde,Molde,More og Romsdal
+ADF,Europe/Istanbul,Adiyaman Airport,ADF,TR,POINT (38.266666 37.75),2083,,LTCP,Adiyaman,,Adiyaman
+MPL,Europe/Paris,Montpellier Mediterranee Airport,MPL,FR,POINT (3.9593453999962533 43.578799000000004),22,,LFMT,Perols,Departement de l'Herault,Languedoc-Roussillon
+CAG,Europe/Rome,Cagliari Elmas Airport,CAG,IT,POINT (9.057312580961453 39.250583),22,http://www.cagliariairport.it/en/,LIEE,Elmas,Provincia di Cagliari,Sardinia
+MRA,Africa/Tripoli,Misurata Airport,MRA,LY,POINT (15.066667 32.4),42,,HLMS,Misratah,,Misratah
+RGK,Asia/Novokuznetsk,Gorno-Altaysk Airport,RGK,RU,POINT (85.83540755427552 51.96654205),980,,UNBG,Aya,,Altai Krai
+AJA,Europe/Paris,Ajaccio Napoleon Bonaparte Airport,AJA,FR,POINT (8.794013 41.91987),42,,LFKJ,Ajaccio,Departement de la Corse-du-Sud,Corsica
+AJI,Europe/Istanbul,Agri Airport,AJI,TR,POINT (43.025 39.65),5406,,LTCO,Hamur,,Agri
+MSR,Europe/Istanbul,Mus Airport,MSR,TR,POINT (41.625 38.725),4143,,LTCK,Haskoy,,Mus
+AGH,Europe/Stockholm,Angelholm Helsingborg Airport,AGH,SE,POINT (12.852846835898422 56.297234599999996),36,http://www.lfv.se/templates/LFV_AirportStartPage____4777.aspx,ESTA,,,
+CGK,Asia/Jakarta,Soekarno-Hatta International Airport,JKT,ID,POINT (106.65658968644006 -6.12389155),29,http://www.jakartasoekarnohattaairport.com/,WIII,Teluknaga,,West Java
+CIA,Europe/Rome,Ciampino-G. B. Pastine International Airport,ROM,IT,POINT (12.590987 41.799065),370,,LIRA,Ciampino,Citta metropolitana di Roma Capitale,Latium
+AKX,Asia/Aqtobe,Aktyubinsk Airport,AKX,KZ,POINT (57.211403 50.249336),715,,UATT,Aqtobe,,Aqtoebe
+ALA,Asia/Almaty,Almaty Airport,ALA,KZ,POINT (77.04258378940835 43.355686250000005),2240,,UAAA,Pervomayskiy,,Almaty Oblysy
+ALP,Asia/Damascus,Nejrab,ALP,SY,POINT (37.227074 36.185352),1272,http://www.aleppo-airport.com/en/,OSAP,Aleppo,,Aleppo
+AMD,Asia/Kolkata,Ahmedabad Airport,AMD,IN,POINT (72.6305442 23.0855562),209,,VAAH,Naroda,Ahmadabad,Gujarat
+AMS,Europe/Amsterdam,Amsterdam Airport Schiphol,AMS,NL,POINT (4.741505200022974 52.32697895),36,http://www.schiphol.nl/,EHAM,Aalsmeer,Gemeente Aalsmeer,North Holland
+JAV,America/Godthab,Ilulissat Airport,JAV,GL,POINT (-51.056119024204875 69.24366964999999),49,,BGJN,,,
+EGS,Atlantic/Reykjavik,Egilsstadir Airport,EGS,IS,POINT (-14.40198938402052 65.28288914999999),68,,BIEG,,,
+ANU,America/Antigua,V.C. Bird International Airport,ANU,AG,POINT (-61.79381928408262 17.13578595),42,,TAPA,Parham,,Saint Peter
+CIT,Asia/Almaty,Shymkent Airport,CIT,KZ,POINT (69.6 42.3),1699,,UAII,Shymkent,,Ongtustik Qazaqstan
+CKG,Asia/Shanghai,Chongqing Jiangbei International Airport,CKG,CN,POINT (106.64983063307892 29.72606975),1328,,ZUCK,Shuangfengqiao,,Chongqing Shi
+CKY,Africa/Conakry,Conakry Airport,CKY,GN,POINT (-13.613075755188323 9.576551250000001),91,http://www.aeroport-conakry.com/aeroport_international_de_conakry.php,GUCY,Conakry,,Conakry
+MPM,Africa/Maputo,Maputo International Airport,MPM,MZ,POINT (32.582643793413375 -25.9063936),78,,FQMA,,,
+CKZ,Europe/Istanbul,Canakkale Airport,CKZ,TR,POINT (26.429690386094045 40.13450605),22,,LTBH,Canakkale,,Canakkale
+CLO,America/Bogota,Alfonso B. Aragon Airport,CLO,CO,POINT (-76.381386 3.543056),3067,https://www.aerocali.com.co/,SKCL,Palmira,,Valle del Cauca
+ASF,Europe/Volgograd,Astrakhan Airport,ASF,RU,POINT (48.018907153379175 46.28016705),-78,http://xn--80aaaa9dcahhdbllc1cxhc.xn--p1ai/,URWA,Yaksatovo,,Astrakhan
+MVQ,Europe/Minsk,Mogilev,MVQ,BY,POINT (30.09604866153728 53.9550796),580,,UMOO,Vishow,,Mogilev
+CLY,Europe/Paris,Sainte Catherine Airport,CLY,FR,POINT (8.791667 42.52778),104,,LFKC,Calvi,Departement de la Haute-Corse,Corsica
+CMF,Europe/Paris,Chambery,CMF,FR,POINT (5.881803393116886 45.6352153),708,,LFLB,Voglans,Departement de la Savoie,Rhone-Alpes
+AUR,Europe/Paris,Aurillac Airport,AUR,FR,POINT (2.418056 44.8975),2073,,LFLW,Aurillac,Departement du Cantal,Auvergne
+CMN,Africa/Casablanca,Mohamed V International Airport,CAS,MA,POINT (-7.586667 33.36667),613,http://www.onda.ma/ONDA/Fr/Espaces/EspacePassagers/LeReseauAeroportuaireONDA/Lesaeroports/Fiches+d%E2%80%99identit%C3%A9+par+a%C,GMMN,Nouaseur,,Chaouia-Ouardigha
+CND,Europe/Bucharest,Kogalniceanu Airport,CND,RO,POINT (28.48645083006126 44.364428399999994),308,,LRCK,Mihail Kogalniceanu,Comuna Mihail Kogalniceanu,Constanta
+GZP,Europe/Istanbul,Gazipasa Airport,GZP,TR,POINT (32.29718214713545 36.29880585),59,,LTFG,Gazipasa,,Antalya
+GZT,Europe/Istanbul,Gaziantep Airport,GZT,TR,POINT (37.47319308119735 36.9479318),2250,,LTAJ,Oguzeli,,Gaziantep
+GOT,Europe/Stockholm,Goteborg Landvetter Airport,GOT,SE,POINT (12.287763001236742 57.662414749999996),475,https://www.swedavia.com/landvetter/,ESGG,Landvetter,Harryda Kommun,Vaestra Goetaland
+HER,Europe/Athens,Heraklion Airport,HER,GR,POINT (25.1742268 35.3363305),101,,LGIR,Nea Alikarnassos,Nomos Irakleiou,Crete
+MVD,America/Montevideo,Carrasco International Airport,MVD,UY,POINT (-56.02201434471925 -34.830431950000005),52,,SUMU,Paso de Carrasco,,Canelones
+SUJ,Europe/Bucharest,Satu Mare International Airport,SUJ,RO,POINT (22.88445740774703 47.705222),383,,LRSM,Madaras,Oras Ardud,Satu Mare
+DLA,Africa/Douala,Douala Airport,DLA,CM,POINT (9.716386661669063 4.01357),59,,FKKD,Douala,,Littoral
+MCX,Europe/Moscow,Makhachkala Airport,MCX,RU,POINT (47.65567236459954 42.816631900000004),3,,URML,Kaspiysk,,Dagestan
+AZS,America/Santo_Domingo,Samaná El Catey International,AZS,DO,POINT (-69.736946 19.270555),49,,MDCY,Sanchez,,Samana
+BAL,Europe/Istanbul,Batman Airport,BAL,TR,POINT (41.083332 37.916668),1765,,LTCJ,Yenikoy,,Batman
+SZZ,Europe/Warsaw,Goleniow Airport,SZZ,PL,POINT (14.903674968858503 53.5843896),154,http://www.airport.com.pl/en/index.php,EPSC,Goleniow,Powiat goleniowski,West Pomeranian Voivodeship
+JER,Europe/Jersey,Jersey Airport,JER,JE,POINT (-2.1949438 49.2055732),298,http://www.jerseyairport.com/,EGJJ,Saint Helier,,St Helier
+JFK,America/New_York,John F. Kennedy International Airport,NYC,US,POINT (-73.7793733748521 40.642947899999996),45,https://www.jfkairport.com/,KJFK,Inwood,Nassau County,New York
+KOK,Europe/Helsinki,Kruunupyy Airport,KOK,FI,POINT (23.140373320489292 63.71924745),84,https://www.finavia.fi/en/kokkola-pietarsaari/,EFKK,Kronoby,Jakobstadsregionen,Ostrobothnia
+BAY,Europe/Bucharest,Baia Mare,BAY,RO,POINT (23.466667 47.65),580,https://aimm.eu/,LRBM,Tautii Magherus,,Maramures
+COR,America/Argentina/Cordoba,Ingeniero Aeronautico Ambrosio L.V. Taravella International Airport,COR,AR,POINT (-64.21377 -31.31548),1584,,SACO,Villa Allende,,Cordoba
+COV,Europe/Lisbon,Covilha,COV,PT,POINT (-7.5 40.283333),1948,,,Covilha,Covilha,Castelo Branco
+TAB,America/Port_of_Spain,A.N.R. Robinson International Airport,TAB,TT,POINT (-60.8375427625885 11.15043845),38,,TTCP,Scarborough,,Tobago
+TBS,Asia/Tbilisi,Tbilisi International Airport,TBS,GE,POINT (44.95514406314355 41.66958674999999),1624,http://www.tbilisiairport.com/,UGTB,Didi Lilo,,
+TBZ,Asia/Tehran,Tabriz Airport,TBZ,IR,POINT (46.24601138618142 38.13556965),4459,http://www.tabrizairport.ir/,OITT,Tabriz,,East Azerbaijan
+CPH,Europe/Copenhagen,Copenhagen Airport,CPH,DK,POINT (12.650982248393536 55.6091282),26,http://www.cph.dk/en/,EKCH,Dragor,Dragor Kommune,Capital Region
+BCM,Europe/Bucharest,Bacau Airport,BCM,RO,POINT (26.881945 46.59861),557,http://www.bacauairport.ro/,LRBC,Margineni-Munteni,,Bacau
+CPT,Africa/Johannesburg,Cape Town International Airport,CPT,ZA,POINT (18.602112520148317 -33.97184585),114,http://www.airports.co.za/home.asp?pid=229,FACT,Lansdowne,City of Cape Town,Western Cape
+ABV,Africa/Lagos,Nnamdi Azikiwe International Airport,ABV,NG,POINT (7.265007350650086 9.00668065),1092,http://www.faannigeria.org/nigeria-airport.php?airport=3,DNAA,Madala,,Abuja Federal Capital Territory
+TER,Atlantic/Azores,Lajes Field,TER,PT,POINT (-27.09108465736351 38.764423699999995),180,http://aerogarelajes.azores.gov.pt,LPLA,Praia da Vitoria,Praia da Vitoria,Azores
+WDH,Africa/Windhoek,Hosea Kutako International Airport,WDH,,POINT (17.472054302453607 -22.4822038),5600,http://airports.com.na/,FYWH,,,
+MXP,Europe/Rome,Milano Malpensa Airport,MIL,IT,POINT (8.723547468967393 45.629627299999996),672,http://www.sea-aeroportimilano.it/en/malpensa/index.phtml,LIMC,Vizzola Ticino,Provincia di Varese,Lombardy
+BGF,Africa/Bangui,Bangui Airport,BGF,CF,POINT (18.520279 4.396111),1089,,FEFF,Bangui,,Bangui
+MGQ,Africa/Mogadishu,Mogadishu International Airport,MGQ,SO,POINT (45.304041242825505 2.0140883),19,,HCMM,Mogadishu,,Banaadir
+TIV,Europe/Podgorica,Tivat Airport,TIV,ME,POINT (18.724834448309945 42.403729850000005),20,http://www.montenegroairports.com/?menu=3,LYTV,Tivat,,Tivat
+TJK,Europe/Istanbul,Tokat,TJK,TR,POINT (36.3689279948842 40.3085033),1831,,LTAW,Yesilyurt,,Tokat
+TJM,Asia/Yekaterinburg,Roshchino International Airport,TJM,RU,POINT (65.34941663635888 57.1799511),378,,USTR,Moskovskiy,,Tjumen
+MZH,Europe/Istanbul,Merzifon Airport,MZH,TR,POINT (35.533333 40.88333),2129,http://www.merzifon.dhmi.gov.tr/havaalanlari/default.aspx?hv=15,LTAP,Merzifon,,Amasya
+MZR,Asia/Kabul,Mazar-I-Sharif Airport,MZR,AF,POINT (67.20849 36.70919),1243,,OAMS,Mazar-e Sharif,,Balkh
+BHK,Asia/Samarkand,Bukhara Airport,BHK,UZ,POINT (64.48141101391582 39.77495605),751,,UTSB,Bukhara,,Bukhara
+CSY,Europe/Moscow,Cheboksary Airport,CSY,RU,POINT (47.266666 56.13333),416,,UWKS,Cheboksary,Cheboksarskiy Rayon,Chuvashia
+AJR,Europe/Stockholm,Arvidsjaur Airport,AJR,SE,POINT (19.264585907892943 65.5920366),1227,,ESNX,Arvidsjaur,Arvidsjaurs Kommun,Norrbotten
+TNG,Africa/Casablanca,Tangier Ibn Battouta Airport,TNG,MA,POINT (-5.912942469695661 35.72920725),62,,GMTT,Boukhalef,Tanger-Assilah,Tanger-Tetouan
+BIQ,Europe/Paris,Biarritz - Anglet - Bayonne Airport,BIQ,FR,POINT (-1.531242 43.472416),209,,LFBZ,Anglet,Departement des Pyrenees-Atlantiques,Aquitaine
+BJZ,Europe/Madrid,Badajoz Airport,BJZ,ES,POINT (-6.82 38.891666),577,http://www.aena.es/csee/Satellite?cid=1047546622728&pagename=subHome&Language=EN_GB&SiteName=BJZ&c=Page,LEBZ,Talavera La Real,Provincia de Badajoz,Extremadura
+TRD,Europe/Oslo,Trondheim Airport Vaernes,TRD,NO,POINT (10.925133336071024 63.4547661),56,https://avinor.no/en/airport/trondheim-airport/,ENVA,Stjordal,Stjordal,Nord-Trondelag
+TRN,Europe/Rome,Turin Airport,TRN,IT,POINT (7.648975075273562 45.20096875),989,http://www.aeroportoditorino.it/,LIMF,Caselle Torinese,Provincia di Torino,Piedmont
+AMM,Asia/Amman,Queen Alia International Airport,AMM,JO,POINT (35.995440207589255 31.7241013),2332,,OJAI,Al Jizah,,Amman
+BLQ,Europe/Rome,Guglielmo Marconi Airport,BLQ,IT,POINT (11.293289 44.529266),157,http://www.bologna-airport.it/?LN=UK,LIPE,Trebbo,Provincia di Bologna,Emilia-Romagna
+NAT,America/Fortaleza,Sao Goncalo do Amarante-Governador Aluizio Alves Intl Airport,NAT,BR,POINT (-35.250244 -5.916787),190,http://www.natal.aero,SBSG,Parnamirim,Parnamirim,Rio Grande do Norte
+ANX,Europe/Oslo,Andenes Airport,ANX,NO,POINT (16.13968094661204 69.29132535),26,https://avinor.no/en/airport/andoya-airport/,ENAN,Andenes,Andoy,Nordland
+NAV,Europe/Istanbul,Nevsehir,NAV,TR,POINT (34.716667 38.63333),3848,,LTAZ,Nevsehir,,Nevsehir
+AOI,Europe/Rome,Ancona Falconara Airport,AOI,IT,POINT (13.364858030368092 43.61716225),39,http://www.aeroportomarche.com/index.php?lang=english,LIPY,Falconara Marittima,Provincia di Ancona,The Marches
+NAJ,Asia/Baku,Nakhichevan Airport,NAJ,AZ,POINT (45.456902448435805 39.1868399),2814,,UBBN,Tazakend,,Nakhichevan
+NAP,Europe/Rome,Naples International Airport,NAP,IT,POINT (14.284479528610618 40.8839923),252,http://www.portal.gesac.it/,LIRN,Casavatore,Provincia di Napoli,Campania
+TSF,Europe/Rome,Treviso Airport,VCE,IT,POINT (12.196684766859011 45.6490897),59,http://www.trevisoairport.it/tsf/index.jsp?_requestid=677517&language=en,LIPH,Treviso,Provincia di Treviso,Veneto
+TSR,Europe/Bucharest,Timisoara Traian Vuia International Airport,TSR,RO,POINT (21.33283281275959 45.809854400000006),348,http://www.aerotim.ro/,LRTR,Giarmata-Vii,Comuna Ghiroda,Timis
+BOD,Europe/Paris,Bordeaux Airport,BOD,FR,POINT (-0.70217 44.83102),226,https://www.bordeaux.aeroport.fr/,LFBD,Le Haillan,Departement de la Gironde,Aquitaine
+BOJ,Europe/Sofia,Bourgas Airport,BOJ,BG,POINT (27.283333 42.416668),22,,LBBG,Sredets,Obshtina Sredets,Burgas
+BON,America/Kralendijk,Flamingo International Airport,BON,BQ,POINT (-68.27687 12.133403),55,,TNCB,Dorp Tera Kora,,Bonaire
+NBC,Europe/Moscow,Begishevo Airport,NBC,RU,POINT (52.099212776880876 55.565541499999995),633,,UWKE,Yelabuga,,Tatarstan
+NBE,Africa/Tunis,Enfidha - Hammamet International Airport,NBE,TN,POINT (10.435925349519707 36.07817805),42,http://www.enfidhahammametairport.com/,DTNH,Harqalah,,Susah
+NER,Asia/Yakutsk,Neryungri Airport,NER,RU,POINT (124.6 56.65),2352,,UELL,Neryungri,,Sakha
+ARH,Europe/Moscow,Talagi Airport,ARH,RU,POINT (40.71860470831429 64.599209),32,,ULAA,Arkhangel'sk,,Arkhangelskaya
+ARN,Europe/Stockholm,Stockholm Arlanda Airport,STO,SE,POINT (17.937044334194475 59.6467921),88,http://www.swedavia.se/arlanda/,ESSA,Marsta,Sigtuna Kommun,Stockholm
+ASB,Asia/Ashgabat,Ashgabat Airport,ASB,TM,POINT (58.36266734224667 37.9837541),669,,UTAA,Ashgabat,,Ahal
+NCL,Europe/London,Newcastle International Airport,NCL,GB,POINT (-1.6963959878830515 55.038420099999996),285,http://www.newcastleairport.com/,EGNT,Ponteland,Northumberland,England
+NCU,Asia/Samarkand,Nukus Airport,NCU,UZ,POINT (59.6222565729817 42.48952825),200,,UTNN,Nukus,,Karakalpakstan
+NDJ,Africa/Ndjamena,Ndjamena Airport,NDJ,TD,POINT (15.034851035991199 12.1360288),958,,FTTJ,N'Djamena,,Chari-Baguirmi
+NDR,Africa/Casablanca,Nador International Airport,NDR,MA,POINT (-3.036671157151174 34.9876917),577,,GMMW,Selouane,Nador,Oriental
+ATQ,Asia/Kolkata,Sri Guru Ram Dass Jee International Airport,ATQ,IN,POINT (74.80044741056383 31.70858515),738,http://www.aai.aero/allAirports/amritsar_generalinfo.jsp,VIAR,Raja Sansi,Amritsar,Punjab
+AUS,America/Chicago,Austin-Bergstrom International Airport,AUS,US,POINT (-97.66500963529677 30.19348925),505,http://www.ci.austin.tx.us/austinairport/,KAUS,Hornsby Bend,Travis County,Texas
+BRI,Europe/Rome,Palese Airport,BRI,IT,POINT (16.7656 41.1534),88,http://www.seap-puglia.it/default.asp?idlingua=2&idcontenuto=25,LIBD,San Paolo,Provincia di Bari,Apulia
+SJU,America/Puerto_Rico,Luis Munoz Marin International Airport,SJU,PR,POINT (-65.99743036847468 18.44319945),36,,TJSJ,Carolina,,Carolina
+AYT,Europe/Istanbul,Antalya Airport,AYT,TR,POINT (30.798191449837162 36.89994245),137,http://www.antalya.dhmi.gov.tr/havaalanlari/default.aspx?hv=4,LTAI,Aksu,,Antalya
+TTU,Africa/Casablanca,Sania Ramel,TTU,MA,POINT (-5.323810548691451 35.5940005),10,,GMTN,Tetouan,,Tanger-Tetouan
+BSR,Asia/Baghdad,Basra International Airport,BSR,IQ,POINT (47.79139 30.555555),32,,ORMM,Al Basrah,,Basra Governorate
+BTK,Asia/Irkutsk,Bratsk Airport,BTK,RU,POINT (101.816666 56.36667),961,,UIBB,Bratsk,,Irkutsk
+BCN,Europe/Madrid,Barcelona-El Prat Airport,BCN,ES,POINT (2.0790473629813215 41.29694395),22,http://www.aena.es/en/barcelona-airport/index.html,LEBL,El Prat de Llobregat,Provincia de Barcelona,Catalonia
+TUN,Africa/Tunis,Tunis-Carthage International Airport,TUN,TN,POINT (10.229499453576416 36.851848450000006),22,http://www.oaca.nat.tn/english/div_horizontal_tunis_airport_eng.htm,DTTA,Ariana,,Ariana
+OGZ,Europe/Moscow,Vladikavkaz Airport,OGZ,RU,POINT (44.60982202193371 43.204641550000005),1646,,URMO,Dalakovo,,Ingushetiya
+BJA,Africa/Algiers,Bejaia Airport,BJA,DZ,POINT (5.073719492285118 36.71292390000001),36,,DAAE,Bejaia,,Bejaia
+OHD,Europe/Skopje,Ohrid Airport,OHD,MK,POINT (20.742970126092665 41.17937425),2270,http://ohd.airports.com.mk/,LWOH,Misleshevo,,
+OSD,Europe/Stockholm,Are Ostersund Airport,OSD,SE,POINT (14.499010830385984 63.19562795),1131,https://www.swedavia.com/ostersund/,ESNZ,Krokom,Krokoms Kommun,Jaemtland
+PNR,Africa/Brazzaville,Pointe Noire Airport,PNR,CG,POINT (11.886634070093734 -4.81575645),95,,FCPP,Pointe-Noire,,Pointe-Noire
+AEY,Atlantic/Reykjavik,Akureyri Airport,AEY,IS,POINT (-18.070607134573716 65.65698725),39,,BIAR,Akureyri,,Northeast
+AGA,Africa/Casablanca,Agadir Al Massira Airport,AGA,MA,POINT (-9.555895 30.378326),62,,GMAD,Inezgane,Inezgane-Ait Mellou,Souss-Massa-Draa
+BEL,America/Belem,Val De Cans International Airport,BEL,BR,POINT (-48.47964610194296 -1.3798578),19,http://www.infraero.gov.br/index.php/br/aeroportos/para/aeroporto-internacional-de-belem.html,SBBE,Belem,Belem,Para
+BES,Europe/Paris,Brest Bretagne Airport,BES,FR,POINT (-4.4197626 48.4428384),344,,LFRB,Guipavas,Departement du Finistere,Brittany
+BEY,Asia/Beirut,Beirut-Rafic Hariri International Airport,BEY,LB,POINT (35.490805228124415 33.8180749),42,http://www.beirutairport.gov.lb/,OLBA,Baabda,,Mont-Liban
+BGG,Europe/Istanbul,Bingol Airport,BGG,TR,POINT (40.59243578163278 38.8605985),3448,,LTCU,,,
+TZX,Europe/Istanbul,Trabzon Airport,TZX,TR,POINT (39.78903849616105 40.99444235),104,,LTCG,Trabzon,,Trabzon
+BWI,America/New_York,Baltimore/Wash International Thurgood Marshall Airport,BWI,US,POINT (-76.66894 39.179527),170,https://www.bwiairport.com/,KBWI,Ferndale,Anne Arundel County,Maryland
+BWK,Europe/Zagreb,Brac,BWK,HR,POINT (16.683332 43.283333),1732,,LDSB,Bol,,Splitsko-Dalmatinska
+NYM,Asia/Yekaterinburg,Nadym Airport,NYM,RU,POINT (72.69457227373331 65.4843896),45,,USMM,Staryy Nadym,,Yamalo-Nenetskiy Avtonomnyy Okrug
+BLJ,Africa/Algiers,Batna Airport,BLJ,DZ,POINT (6.183333 35.566666),3425,,DABT,Batna,,Batna
+BGY,Europe/Rome,Orio al Serio International Airport,MIL,IT,POINT (9.69876347135455 45.670959249999996),754,http://www.sacbo.it/,LIME,Orio al Serio,Provincia di Bergamo,Lombardy
+NYO,Europe/Stockholm,Stockholm Skavsta Airport,STO,SE,POINT (16.9104983 58.7871654),104,,ESKN,Svalsta,Nykopings Kommun,Soedermanland
+BHD,Europe/London,George Best Belfast City Airport,BFS,GB,POINT (-5.869819381345107 54.620329350000006),42,http://www.belfastcityairport.com/,EGAC,Castlereagh,Castlereagh District,Northern Ireland
+UFA,Asia/Yekaterinburg,Ufa International Airport,UFA,RU,POINT (55.88220985059501 54.55435815),449,http://www.airportufa.ru/en/,UWUU,Avdon,,Bashkortostan
+UGC,Asia/Samarkand,Urgench Airport,UGC,UZ,POINT (60.6451779891279 41.58095495),320,,UTNU,Urganch,,Xorazm
+UKK,Asia/Almaty,Ust-Kamenogorsk Airport,UKK,KZ,POINT (82.49913736104511 50.034302100000005),939,,UASK,Belusovka,,East Kazakhstan
+OSL,Europe/Oslo,Oslo Airport Gardermoen,OSL,NO,POINT (11.09967535417638 60.19786535),659,https://avinor.no/en/airport/oslo-airport,ENGM,Teigebyen,Nannestad,Akershus
+OSR,Europe/Prague,Mosnov Airport,OSR,CZ,POINT (18.116063013271024 49.6968749),859,http://www.airport-ostrava.cz/en/,LKMT,Petrvald,,
+OSS,Asia/Bishkek,Osh Airport,OSS,KG,POINT (72.79365034036988 40.60815205),2870,http://www.airport.kg/eng/branches.htm,UCFO,Osh,,Osh
+OST,Europe/Brussels,Ostend-Bruges International Airport,OST,BE,POINT (2.874165781169563 51.2003974),29,http://www.ost.aero/,EBOS,Middelkerke,Provincie West-Vlaanderen,Flanders
+ALG,Africa/Algiers,Houari Boumediene Airport,ALG,DZ,POINT (3.21090318335027 36.7013497),49,,DAAG,Dar el Beida,,Alger
+ANR,Europe/Brussels,Antwerp International Airport,ANR,BE,POINT (4.463473861141249 51.1881429),29,http://www.antwerp-airport.be/,EBAW,Mortsel,Provincie Antwerpen,Flanders
+BIO,Europe/Madrid,Bilbao Airport,BIO,ES,POINT (-2.919129659398936 43.301720700000004),98,http://www.aena.es/csee/Satellite?cid=1047658432525&pagename=subHome&Language=EN_GB&SiteName=BIO&c=Page,LEBB,Sondika,Bizkaia,Basque Country
+UME,Europe/Stockholm,Umea Airport,UME,SE,POINT (20.288655093670805 63.7903095),24,https://www.swedavia.com/umea/,ESNU,Umea,Umea Kommun,Vaesterbotten
+OUA,Africa/Ouagadougou,Ouagadougou International Airport,OUA,BF,POINT (-1.5124424971595523 12.350413150000001),1003,,DFFD,Ouagadougou,Kadiogo Province,Centre
+BZR,Europe/Paris,Beziers Vias Airport,BZR,FR,POINT (3.354444 43.324165),32,,LFMU,Portiragnes,Departement de l'Herault,Languedoc-Roussillon
+OVD,Europe/Madrid,Asturias Airport,OVD,ES,POINT (-6.030909804909283 43.56161899999999),433,http://www.aena.es/csee/Satellite?cid=1047658435997&pagename=subHome&Language=EN_GB&SiteName=OVD&c=Page,LEAS,Castrillon,Province of Asturias,Asturias
+PAD,Europe/Berlin,Paderborn Lippstadt Airport,PAD,DE,POINT (8.619063961655392 51.614599299999995),695,http://www.flughafen-paderborn-lippstadt.de,EDLP,Salzkotten,Regierungsbezirk Detmold,North Rhine-Westphalia
+PAP,America/Port-au-Prince,Toussaint Louverture International Airport,PAP,HT,POINT (-72.29606501465122 18.579012300000002),68,,MTPP,Delmas 73,,Ouest
+NSI,Africa/Douala,Nsimalen Airport,YAO,CM,POINT (11.552168664779966 3.7250788),2142,,FKYS,,,
+PNL,Europe/Rome,Pantelleria Airport,PNL,IT,POINT (11.962350735013088 36.813767999999996),567,,LICG,Pantelleria,Trapani,Sicily
+PSR,Europe/Rome,Abruzzo Airport,PSR,IT,POINT (14.186080677809038 42.4321436),26,http://www.abruzzo-airport.it/eng/index.php,LIBP,Sambuceto,Provincia di Chieti,Abruzzo
+BLR,Asia/Kolkata,Kempegowda International Airport,BLR,IN,POINT (77.70758655918868 13.196697),2962,http://www.bengaluruairport.com/home/home.jspx,VOBL,Devanhalli,Bangalore Rural,Karnataka
+NJC,Asia/Yekaterinburg,Nizhnevartovsk Airport,NJC,RU,POINT (76.48562187563991 60.949454349999996),131,,USNN,Nizhnevartovsk,,Khanty-Mansiyskiy Avtonomnyy Okrug
+NJF,Asia/Baghdad,Al-Najaf International Airport,NJF,IQ,POINT (44.403904616449125 31.9890477),88,http://www.alnajafairport.net/,ORNI,An Najaf,,An Najaf
+NWI,Europe/London,Norwich International Airport,NWI,GB,POINT (1.2806942422978507 52.6683484),101,http://www.norwichairport.co.uk/,EGSH,Spixworth,Norfolk,England
+VAN,Europe/Istanbul,Van Ferit Melen Airport,VAN,TR,POINT (43.3304160093347 38.46787005),5442,,LTCI,Van,,Van
+VAR,Europe/Sofia,Varna Airport,VAR,BG,POINT (27.823302249448076 43.23393595),206,,LBWN,Aksakovo,Obshtina Aksakovo,Varna
+BNX,Europe/Sarajevo,Banja Luka Airport,BNX,BA,POINT (17.296385987756054 44.94291375),351,http://www.banjaluka-airport.com/,LQBK,Laktasi,,Republika Srpska
+BOG,America/Bogota,El Dorado International Airport,BOG,CO,POINT (-74.1487499180044 4.7028947500000005),8382,,SKBO,Funza,,Cundinamarca
+BOM,Asia/Kolkata,Chhatrapati Shivaji International Airport,BOM,IN,POINT (72.86370318520977 19.0901312),42,http://www.csia.in/,VABB,Mumbai,Mumbai Suburban,Maharashtra
+BOO,Europe/Oslo,Bodo Airport,BOO,NO,POINT (14.34774894210406 67.264386),19,http://www.avinor.no/en/airport/bodo/frontpage,ENBO,Bodo,Bodo,Nordland
+BOS,America/New_York,Logan International Airport,BOS,US,POINT (-71.01350667543224 42.3629737),29,http://www.massport.com/logan/,KBOS,Chelsea,Suffolk County,Massachusetts
+NIM,Africa/Niamey,Niamey Airport,NIM,NE,POINT (2.184618025448069 13.4901663),708,,DRRN,Niamey,,Niamey
+BRQ,Europe/Prague,Turany Airport,BRQ,CZ,POINT (16.690803591376284 49.1582606),784,http://www.airport-brno.cz/index.php?id=0&lang=en,LKTB,Slapanice,,South Moravian
+VCE,Europe/Rome,Venice Marco Polo Airport,VCE,IT,POINT (12.342579681064803 45.50353855),19,http://www.veniceairport.com/core/index.jsp?_requestid=37300&language=en,LIPZ,Tessera,Provincia di Venezia,Veneto
+NKG,Asia/Shanghai,Nanjing Lukou International Airport,NKG,CN,POINT (118.8722909841032 31.7318395),52,,ZSNJ,Lukou,,Jiangsu Sheng
+BRS,Europe/London,Bristol Airport,BRS,GB,POINT (-2.7186237715618864 51.38296995),580,http://www.bristolairport.co.uk/,EGGD,Butcombe,North Somerset,England
+AHU,Africa/Casablanca,Charif Al Idrissi Airport,AHU,MA,POINT (-3.836944 35.17972),42,,GMTA,Imzourene,,Taza-Al Hoceima-Taounate
+BRE,Europe/Berlin,Bremen Airport,BRE,DE,POINT (8.789641688895548 53.0453419),49,,EDDW,Bremen,,Bremen
+BRN,Europe/Zurich,Bern Airport,BRN,CH,POINT (7.498597416883485 46.912213449999996),1627,http://www.flughafenbern.ch/,LSZB,Belp,Bern-Mittelland District,Bern
+BRU,Europe/Brussels,Brussels Airport,BRU,BE,POINT (4.478626970832147 50.9010343),108,http://www.brusselsairport.be/en/,EBBR,Zaventem,Provincie Vlaams-Brabant,Flanders
+NOC,Europe/Dublin,Ireland West Airport Knock,NOC,IE,POINT (-8.81313884580053 53.91159225),652,http://www.irelandwestairport.com/,EIKN,Swinford,Maigh Eo,Connaught
+NOS,Indian/Antananarivo,Fascene Airport,NOS,MG,POINT (48.314330613712386 -13.3125742),22,,FMNN,Hell-Ville,,Diana
+NQY,Europe/London,Newquay Cornwall Airport,NQY,GB,POINT (-4.996334942901752 50.441430499999996),324,http://www.newquaycornwallairport.com/,EGHQ,Saint Columb Major,Cornwall,England
+BUD,Europe/Budapest,Budapest Ferenc Liszt International Airport,BUD,HU,POINT (19.2535105675693 47.43527295),469,http://www.bud.hu/english,LHBP,Vecses,,Pest
+BUS,Asia/Tbilisi,Batumi Airport,BUS,GE,POINT (41.6111627 41.6068476),39,,UGSB,Batumi,,Ajaria
+BZG,Europe/Warsaw,Bydgoszcz Airport,BZG,PL,POINT (17.978783301007155 53.09767685),219,http://www.plb.pl/,EPBY,Bydgoszcz,Bydgoszcz,Kujawsko-Pomorskie
+NRN,Europe/Berlin,Weeze Airport,DUS,DE,POINT (6.1433899148466145 51.60310185),85,http://www.airport-weeze.de/de,EDLV,Weeze,Regierungsbezirk Dusseldorf,North Rhine-Westphalia
+NRT,Asia/Tokyo,Narita International Airport,TYO,JP,POINT (140.3933101399336 35.77587145),137,http://www.narita-airport.or.jp/,RJAA,Narita,,Chiba
+NTE,Europe/Paris,Nantes Atlantique Airport,NTE,FR,POINT (-1.6084620308979245 47.151840899999996),111,,LFRS,Bouguenais,Departement de la Loire-Atlantique,Pays de la Loire
+BEM,Africa/Casablanca,Beni Mellal Airport,BEM,MA,POINT (-6.315766147359213 32.40255875),1696,http://ww.onda.ma,GMMD,Beni Mellal,Beni-Mellal,Tadla-Azilal
+BOH,Europe/London,Bournemouth Airport,BOH,GB,POINT (-1.8383330379835439 50.78234165),29,http://www.bournemouthairport.com/,EGHH,St Leonards,Dorset,England
+BZO,Europe/Rome,Bolzano,BZO,IT,POINT (11.326085809111088 46.46006215),744,http://www.abd-airport.it/en/home.htm,LIPB,San Giacomo,Bolzano,Trentino-Alto Adige
+VNO,Europe/Vilnius,Vilnius International Airport,VNO,LT,POINT (25.290314330439507 54.63483615),590,http://www.vilnius-airport.lt/en/,EYVI,Naujamiestis,,Vilnius County
+CAL,Europe/London,Machrihanish Airport,CAL,GB,POINT (-5.698378212255562 55.4402788),26,http://www.hial.co.uk/campbeltown-airport.html,EGEC,Campbeltown,Argyll and Bute,Scotland
+CAY,America/Cayenne,Felix Eboue Airport,CAY,GF,POINT (-52.36305702364213 4.820737449999999),9,,SOCA,Matoury,Guyane,Guyane
+CGN,Europe/Berlin,Cologne Bonn Airport,CGN,DE,POINT (7.138887378368084 50.86780115),200,http://www.koeln-bonn-airport.de/en/,EDDK,Wahn-Heide,Regierungsbezirk Koln,North Rhine-Westphalia
+OGU,Asia/Istanbul,Ordu Giresun Airport,QOR,TR,POINT (38.08 40.966667),0,http://www.dhmi.gov.tr/havaalanlari.aspx?hv=54,LTCB,Gulyali,,Ordu
+CCS,America/Caracas,Simon Bolivar International Airport,CCS,VE,POINT (-66.99667670060362 10.60316215),209,http://www.aeropuerto-maiquetia.com.ve/web/,SVMI,Catia La Mar,,Vargas
+CDT,Europe/Madrid,Castellon,CDT,ES,POINT (0.070324046608378 40.2125456),1102,https://www.aeroportcastello.com/,LECH,Benlloch,Provincia de Castello,Valencia
+OLA,Europe/Oslo,Orland,OLA,NO,POINT (9.612357399776467 63.699543500000004),16,,ENOL,Brekstad,Orland,Sor-Trondelag
+OLB,Europe/Rome,Olbia Costa Smeralda Airport,OLB,IT,POINT (9.517745484294872 40.89937665),22,,LIEO,Olbia,Provincia di Olbia-Tempio,Sardinia
+OMH,Asia/Tehran,Urmia Airport,OMH,IR,POINT (45.071195154914435 37.6716605),4274,,OITR,Orumiyeh,,Azarbayjan-e Gharbi
+OMO,Europe/Sarajevo,Mostar Airport,OMO,BA,POINT (17.843882921236258 43.281888800000004),137,http://www.mostar-airport.ba/,LQMO,Blagaj,,Federation of Bosnia and Herzegovina
+OMR,Europe/Bucharest,Oradea Airport,OMR,RO,POINT (21.900625787636205 47.0273438),429,,LROD,Nojorid,Comuna Nojorid,Bihor
+OMS,Asia/Omsk,Omsk Airport,OMS,RU,POINT (73.31130158440487 54.96329255),291,,UNOO,Omsk,,Omsk
+CEK,Asia/Yekaterinburg,Chelyabinsk International Airport,CEK,RU,POINT (61.5128637881277 55.3015326),721,http://cekport.ru/,USCC,Potanino,,Chelyabinsk
+ONQ,Europe/Istanbul,Zonguldak,ONQ,TR,POINT (32.08897133952877 41.5086358),55,,LTAS,Saltukova,,Zonguldak
+OSI,Europe/Zagreb,Osijek Airport,OSI,HR,POINT (18.683332 45.55),288,,LDOS,Osijek,Grad Osijek,Osjecko-Baranjska
+OUD,Africa/Casablanca,Les Angades Airport,OUD,MA,POINT (-1.933333 34.783333),1522,,GMFO,Oujda,Oujda-Angad,Oriental
+OUL,Europe/Helsinki,Oulu Airport,OUL,FI,POINT (25.375425 64.93012),42,https://www.finavia.fi/en/oulu/,EFOU,Oulunsalo,Oulu,Northern Ostrobothnia
+CFN,Europe/Dublin,Donegal Airport,CFN,IE,POINT (-8.340897118482001 55.0445249),55,http://www.donegalairport.ie/,EIDL,Derrybeg,County Donegal,Ulster
+OVB,Asia/Phnom_Penh,Novosibirsk Tolmachevo Airport,OVB,RU,POINT (82.667 55.00901),374,http://eng.tolmachevo.ru/,UNNT,Ob',,Novosibirsk
+OVS,Asia/Yekaterinburg,Sovetsky Airport,OVS,RU,POINT (63.601887 61.33209),324,,USHS,Sovetskiy,,Khanty-Mansiyskiy Avtonomnyy Okrug
+CFE,Europe/Paris,Clermont-Ferrand Auvergne Airport,CFE,FR,POINT (3.160475215249633 45.7850077),1059,,LFLC,Aulnat,Departement du Puy-de-Dome,Auvergne
+OZZ,Africa/Casablanca,Ouarzazate Airport,OZZ,MA,POINT (-6.908943082878656 30.938211250000002),3710,,GMMZ,Ouarzazat,Ouarzazate,Souss-Massa-Draa
+CFK,Africa/Algiers,Chlef International Airport,CFK,DZ,POINT (1.3306219157103958 36.21306805),459,,DAOI,Chlef,,Chlef
+CFU,Europe/Athens,Ioannis Kapodistrias Airport,CFU,GR,POINT (19.914036339149046 39.60190105),16,,LGKR,Kerkyra,Nomos Kerkyras,Ionian Islands
+NDB,Africa/Nouakchott,Nouadhibou Airport,NDB,MR,POINT (-17.029848793555274 20.92992565),39,,GQPP,,,
+ORN,Africa/Algiers,Es Senia Airport,ORN,DZ,POINT (-0.6154202368508483 35.6206678),278,,DAOO,,,
+PAS,Europe/Athens,Paros Airport,PAS,GR,POINT (25.1 37.066666),0,,LGPA,Antiparos,Nomos Kykladon,South Aegean
+PBM,America/Paramaribo,Zanderij International Airport,PBM,SR,POINT (-55.18802501876111 5.45209655),52,http://www.japi-airport.com,SMJP,Onverwacht,,Para
+PER,Australia/Perth,Perth Airport,PER,AU,POINT (115.960236 -31.933603),49,http://www.perthairport.net.au,YPPH,Redcliffe,Belmont,Western Australia
+CHQ,Europe/Athens,Chania International Airport,CHQ,GR,POINT (24.148005725125465 35.529643300000004),449,,LGSA,Mouzouras,Nomos Chanias,Crete
+PES,Europe/Moscow,Petrozavodsk Airport,PES,RU,POINT (34.333332 61.683334),646,,ULPB,Petrozavodsk,,Republic of Karelia
+CIY,Europe/Rome,Comiso Airport,CIY,IT,POINT (14.60748814771559 36.99482985),702,http://www.aeroportodicomiso.it/,LICB,Comiso,Ragusa,Sicily
+WIC,Europe/London,Wick Airport,WIC,GB,POINT (-3.092600518453557 58.458685700000004),88,http://www.hial.co.uk/wick-airport.html,EGPC,Wick,Highland,Scotland
+PDL,Atlantic/Azores,Joao Paulo II Airport,PDL,PT,POINT (-25.701156342536887 37.74310625),229,http://www.ana.pt/en-US/Aeroportos/acores/PontaDelgada/Pages/Homepage-PontaDelgada.aspx,LPPD,Arrifes,Ponta Delgada,Azores
+PDX,America/Los_Angeles,Portland International Airport,PDX,US,POINT (-122.593141 45.5875208),39,http://www.portlandairportpdx.com,KPDX,Walnut Grove,Clark County,Washington
+CLE,America/New_York,Cleveland Hopkins International Airport,CLE,US,POINT (-81.85120214358412 41.406618550000005),761,http://www.clevelandairport.com/,KCLE,Brook Park,Cuyahoga County,Ohio
+PFO,Asia/Nicosia,Paphos International Airport,PFO,CY,POINT (32.489094835033505 34.71791325),22,http://paphosinternationalairport.com/index_papxmas.html,LCPH,Paphos,,Pafos
+CLJ,Europe/Bucharest,Avram Iancu Cluj International Airport,CLJ,RO,POINT (23.68460819169495 46.78630484999999),1033,http://www.airportcluj.ro/,LRCL,Sannicoara,Comuna Apahida,Cluj
+CNF,America/Sao_Paulo,Tancredo Neves International Airport,BHZ,BR,POINT (-43.96836942393943 -19.63339785),2713,http://www.infraero.gov.br/usa/aero_prev_home.php?ai=207,SBCF,Lagoa Santa,Lagoa Santa,Minas Gerais
+PKC,Asia/Kamchatka,Petropavlovsk-Kamchatsky Airport,PKC,RU,POINT (158.65 53.016666),39,,UHPP,Petropavlovsk-Kamchatsky,,Kamtsjatka
+PHX,America/Phoenix,Phoenix Sky Harbor International Airport,PHX,US,POINT (-112.00942230268426 33.43289075),1112,http://phoenix.gov/skyharborairport/,KPHX,Tempe Junction,Maricopa County,Arizona
+BZV,Africa/Brazzaville,Maya Maya Airport,BZV,CG,POINT (15.253938331362257 -4.2509559),974,,FCBB,Brazzaville,,Brazzaville
+CRL,Europe/Brussels,Charleroi Brussels South Airport,BRU,BE,POINT (4.466173283859401 50.463637250000005),567,http://www.charleroi-airport.com/doc.php?nd=o29&tid=29&lg=2&docid=1&site=1,EBCI,Charleroi,Province du Hainaut,Wallonia
+BVC,Atlantic/Cape_Verde,Rabil Airport,BVC,CV,POINT (-22.833332 16.083332),111,,GVBA,Vila de Sal Rei,,Boa Vista
+CRA,Europe/Bucharest,Craiova Airport,CRA,RO,POINT (23.889104852848654 44.318807050000004),603,http://www.aeroportcraiova.ro/,LRCV,Carcea,Comuna Carcea,Dolj
+CRV,Europe/Rome,Crotone,CRV,IT,POINT (17.079721192856304 38.99735655),495,http://www.aeroporto.kr.it/cartaservizi_eng.asp,LIBC,Isola di Capo Rizzuto,Provincia di Crotone,Calabria
+CTA,Europe/Rome,Catania-Fontanarossa Airport,CTA,IT,POINT (15.067568274467547 37.467242600000006),22,http://www.aeroporto.catania.it/,LICC,Catania,Catania,Sicily
+ZAD,Europe/Zagreb,Zadar Airport,ZAD,HR,POINT (15.357488127906656 44.100174949999996),289,https://www.zadar-airport.hr/en,LDZD,Galovac,,Zadarska
+ZAG,Europe/Zagreb,Zagreb International Airport,ZAG,HR,POINT (16.07231616098094 45.74027185),353,http://www.zagreb-airport.hr/,LDZA,Micevec,,Zagrebacka
+CTG,America/Bogota,Rafael Nunez International Airport,CTG,CO,POINT (-75.51305749492116 10.441642850000001),42,,SKCG,Cartagena,,Bolivar
+CUN,America/Cancun,Cancun International Airport,CUN,MX,POINT (-86.8818149087711 21.0407394),72,http://www.asur.com.mx/asur/ingles/aeropuertos/cancun/cancun.asp,MMUN,Alfredo V. Bonfil,,Quintana Roo
+PQC,Asia/Ho_Chi_Minh,Phu Quoc Airport,PQC,VN,POINT (103.96324 10.223722),26,,VVPQ,Duong GJong,,Kien Giang
+CUR,America/Curacao,Curacao International Airport,CUR,CW,POINT (-68.96216089958281 12.1890286),13,,TNCC,Sint Michiel Liber,,
+POS,America/Port_of_Spain,Piarco International Airport,POS,TT,POINT (-61.339509684592386 10.59734525),49,,TTPP,Arouca,,Tunapuna/Piarco
+POZ,Europe/Warsaw,Poznan Airport,POZ,PL,POINT (16.8317916444456 52.42056395),249,http://www.airport-poznan.com.pl/en/,EPPO,Baranowo,Powiat poznanski,Greater Poland Voivodeship
+CVG,America/New_York,Cincinnati/Northern Kentucky Airport,CVG,US,POINT (-84.66145 39.0555),866,http://www.cvgairport.com,KCVG,Hebron,Boone County,Kentucky
+PPK,Asia/Almaty,Petropavlovsk Airport,PPK,KZ,POINT (69.18321518318967 54.774539950000005),452,,UACP,Bishkul,,Soltustik Qazaqstan
+CXR,Asia/Ho_Chi_Minh,Cam Ranh International Airport,NHA,VN,POINT (109.21728855358893 11.9968644),78,,VVCR,Cam Lam,,Khanh Hoa
+CWL,Europe/London,Cardiff Airport,CWL,GB,POINT (-3.339210332510528 51.39850525),252,http://www.cwlfly.com/,EGFF,Rhoose,Vale of Glamorgan,Wales
+RMZ,Asia/Yekaterinburg,Tobolsk Remezov Airport,RMZ,RU,POINT (68.348611 58.058333),144,,USTJ,Tobolsk,,
+SAP,America/Tegucigalpa,Ramon Villeda Morales International Airport,SAP,HN,POINT (-87.92431532057235 15.4537972),111,,MHLM,La Lima,,Cortes
+SGC,Asia/Yekaterinburg,Surgut Airport,SGC,RU,POINT (73.4052099844604 61.3414657),150,,USRR,Surgut,,Khanty-Mansiyskiy Avtonomnyy Okrug
+SGN,Asia/Ho_Chi_Minh,Tan Son Nhat International Airport,SGN,VN,POINT (106.65812173979049 10.81831885),36,http://www.tsnairport.hochiminhcity.gov.vn/,VVTS,Quan Phu Nhuan,,Ho Chi Minh City
+SKG,Europe/Athens,Thessaloniki International Airport,SKG,GR,POINT (22.974086812428308 40.51980185),16,,LGTS,Neo Rysi,Nomos Thessalonikis,Central Macedonia
+SKN,Europe/Oslo,Stokmarknes Skagen Airport,SKN,NO,POINT (15.031124497422255 68.5799011),0,https://avinor.no/en/airport/stokmarknes-airport/,ENSK,Stokmarknes,Hadsel,Nordland
+SLY,Asia/Yekaterinburg,Salekhard Airport,SLY,RU,POINT (66.59242800431481 66.59208125),209,,USDD,Salekhard,,Yamalo-Nenetskiy Avtonomnyy Okrug
+SOF,Europe/Sofia,Sofia Airport,SOF,BG,POINT (23.414218088581656 42.69557455),1722,http://sofia-airport.bg,LBSF,Sofia,Stolichna Obshtina,Sofia-Capital
+SOG,Europe/Oslo,Sogndal Airport,SOG,NO,POINT (7.1358296520257785 61.155940099999995),1633,https://avinor.no/en/airport/sogndal-airport/,ENSG,Sogndalsfjora,Sogndal,Sogn og Fjordane
+SOJ,Europe/Oslo,Sorkjosen Airport,SOJ,NO,POINT (20.95955849087061 69.78735975000001),26,https://avinor.no/en/airport/sorkjosen-airport/,ENSR,Storslett,Nordreisa,Troms
+PVK,Europe/Athens,Aktion Airport,PVK,GR,POINT (20.768427287254895 38.923843700000006),22,,LGPZ,Preveza,Nomos Prevezis,Epirus
+DAC,Asia/Dhaka,Hazrat Shahjalal International Airport,DAC,BD,POINT (90.40375285964708 23.84229135),32,,VGHS,Tungi,,Dhaka
+PWQ,Asia/Almaty,Pavlodar Airport,PWQ,KZ,POINT (77.07365521776973 52.19522405),377,,UASP,Pavlodar,,Pavlodar
+DCM,Europe/Paris,Mazamet Airport,DCM,FR,POINT (2.289003274410029 43.5563998),741,,LFCK,Lagarrigue,Departement du Tarn,Midi-Pyrenees
+PXO,Atlantic/Madeira,Porto Santo Airport,PXO,PT,POINT (-16.34816497905559 33.07362365),252,http://www.anam.pt/Porto-Santo-411.aspx,LPPS,Vila de Porto Santo,Porto Santo,Madeira
+COO,Africa/Porto-Novo,Cotonou Airport,COO,BJ,POINT (2.385905079697595 6.3577513),26,,DBBB,Cotonou,,Littoral
+RHO,Europe/Athens,Rhodes Airport,RHO,GR,POINT (28.087406950000002 36.4050007),9,,LGRP,Kremasti,Nomos Dodekanisou,South Aegean
+DAM,Asia/Damascus,Damascus International Airport,DAM,SY,POINT (36.51391166837934 33.4108334),1991,,OSDI,Harran al `Awamid,,Rif-dimashq
+RNB,Europe/Stockholm,Kallinge Airport,RNB,SE,POINT (15.272677842123656 56.268616050000006),160,https://www.swedavia.com/ronneby/,ESDF,,,
+RJK,Europe/Zagreb,Rijeka Airport,RJK,HR,POINT (14.570968145977925 45.21678585),236,,LDRI,Omisalj,,Primorsko-Goranska
+DEB,Europe/Budapest,Debrecen Airport,DEB,HU,POINT (21.7 47.55),370,http://www.airportdebrecen.hu/,LHDC,Debrecen,,Hajdu-Bihar
+RJL,Europe/Madrid,Agoncillo Airport,RJL,ES,POINT (-2.3237935840275643 42.46078845),1145,,LERJ,Agoncillo,Provincia de La Rioja,La Rioja
+DBV,Europe/Zagreb,Dubrovnik Airport,DBV,HR,POINT (18.26433626257242 42.56149335),469,,LDDU,Jasenice,,Dubrovacko-Neretvanska
+RKT,Asia/Dubai,Ras Al Khaimah International Airport,RKT,AE,POINT (55.939695904168836 25.61297345),75,,OMRK,Ras al-Khaimah,,Ra's al Khaymah
+RLG,Europe/Berlin,Laage Airport,RLG,DE,POINT (12.276204371080205 53.919142750000006),114,,ETNL,Laage,,Mecklenburg-Vorpommern
+RNS,Europe/Paris,Rennes Airport,RNS,FR,POINT (-1.7301868409962502 48.06890935),118,http://www.rennes.aeroport.fr/,LFRN,Saint-Jacques-de-la-Lande,Departement d'Ille-et-Vilaine,Brittany
+ROB,Africa/Monrovia,Roberts International Airport,MLW,LR,POINT (-10.364287159148873 6.2311862),45,,GLRB,Kakata,,Margibi
+RUN,Indian/Reunion,Reunion Roland Garros Airport,RUN,RE,POINT (55.51860089723989 -20.8901282),36,http://www.reunion.aeroport.fr/index.htm,FMEE,Sainte-Marie,Reunion,Reunion
+RVN,Europe/Helsinki,Rovaniemi Airport,RVN,FI,POINT (25.8302119 66.561662),597,http://www.finavia.fi/en/rovaniemi/,EFRO,Rovaniemi,Rovaniemi,Lapland
+RZE,Europe/Warsaw,Rzeszow International Airport,RZE,PL,POINT (22.018435906021026 50.11148165),666,https://www.rzeszowairport.pl,EPRZ,Trzebownisko,Powiat rzeszowski,Subcarpathian Voivodeship
+DEL,Asia/Kolkata,Indira Gandhi International Airport,DEL,IN,POINT (77.08473847979485 28.5551678),757,http://www.newdelhiairport.in/,VIDP,Gurgaon,Gurgaon,Haryana
+DEN,America/Denver,Denver International Airport,DEN,US,POINT (-104.68536732610298 39.8606676),5347,http://www.flydenver.com/,KDEN,Lochbuie,Weld County,Colorado
+DFW,America/Chicago,Dallas/Fort Worth International Airport,DFW,US,POINT (-97.0465220537124 32.89651945),574,https://www.dfwairport.com/,KDFW,Grapevine,Tarrant County,Texas
+SAW,Europe/Istanbul,Sabiha Gokcen International Airport,IST,TR,POINT (29.307552329592077 40.89929455),305,http://www.sgairport.com/,LTFJ,Pendik,,Istanbul
+SCN,Europe/Berlin,Ensheim Airport,SCN,DE,POINT (7.112361932435437 49.2166001),1062,http://www.flughafen-saarbruecken.de/,EDDR,Sankt Ingbert,,Saarland
+SCQ,Europe/Madrid,Santiago De Compostela Airport,SCQ,ES,POINT (-8.41891330714926 42.89764215),1135,,LEST,Oroso,Provincia da Coruna,Galicia
+SCR,Europe/Stockholm,Scandinavian Mountains Airport,SCR,SE,POINT (12.833295450012834 61.1640852),1584,https://scandinavianmountains.se/en/home/,ESKS,Innbygda,Trysil,Hedmark
+SCU,America/Havana,Antonio Maceo Airport,SCU,CU,POINT (-75.83547295807672 19.9753964),137,,MUCU,Santiago de Cuba,Municipio de Santiago de Cuba,Santiago de Cuba
+SCV,Europe/Bucharest,Suceava Airport,SCV,RO,POINT (26.352310976529836 47.68833875),1338,http://www.aeroportsuceava.ro/index_en.html,LRSV,Plopeni,Comuna Salcea,Suceava
+SDL,Europe/Stockholm,Sundsvall-Timra Airport,SDL,SE,POINT (17.44062745100433 62.5278157),0,,ESNN,Bergeforsen,Timra Kommun,Vaesternorrland
+SDQ,America/Santo_Domingo,Las Americas International Airport,SDQ,DO,POINT (-69.6715123798729 18.42929615),52,http://www.aerodom.com/app/do/lasamericas.aspx,MDSD,Boca Chica,Santo Domingo,Santo Domingo
+DIY,Europe/Istanbul,Diyarbakir Airport,DIY,TR,POINT (40.19921443496927 37.89232495),2227,,LTCC,Baglar,,Diyarbakir
+DMB,Asia/Almaty,Jambyl Airport,DMB,KZ,POINT (71.36667 42.9),2047,,UADD,Taraz,,Zhambyl
+DME,Europe/Moscow,Moscow Domodedovo Airport,MOW,RU,POINT (37.904166212415895 55.40912105),534,http://www.domodedovo.ru/en/,UUDD,Yakovlevskoye,,Moskovskaya
+DMK,Asia/Bangkok,Don Mueang International Airport,BKK,TH,POINT (100.60353142390704 13.9122207),39,http://www2.airportthai.co.th/airportnew/bangkok/index.asp?lang=en,VTBD,Don Mueang,,Bangkok
+SDR,Europe/Madrid,Santander Airport,SDR,ES,POINT (-3.822844898531179 43.42716075),19,,LEXJ,El Astillero,Provincia de Cantabria,Cantabria
+SEA,America/Los_Angeles,Seattle-Tacoma International Airport,SEA,US,POINT (-122.3080158569515 47.4475673),206,http://www.portseattle.org/seatac/,KSEA,SeaTac,King County,Washington
+SEN,Europe/London,London Southend Airport,LON,GB,POINT (0.6966132970490921 51.570227599999996),42,http://www.southendairport.com/,EGMC,Rochford,Essex,England
+SKD,Asia/Samarkand,Samarkand Airport,SKD,UZ,POINT (66.99274627772559 39.698557),2217,,UTSS,Samarqand,,Samarqand
+RMI,Europe/Rome,Miramare Airport,RMI,IT,POINT (12.625623 44.0241687),16,http://www.riminiairport.com/english/,LIPR,Rivazzurra,Provincia di Rimini,Emilia-Romagna
+DLE,Europe/Paris,Dole-Jura Airport,DLE,FR,POINT (5.4276467654311045 47.041742400000004),600,https://www.aeroportdolejura.com/,LFGJ,Choisey,Departement du Jura,Franche-Comte
+RNN,Europe/Copenhagen,Bornholm Airport,RNN,DK,POINT (14.754150289726347 55.064855300000005),36,http://www.bornholms-lufthavn.dk/en/,EKRN,Ronne,Bornholm Kommune,Capital Region
+DLM,Europe/Istanbul,Dalaman Airport,DLM,TR,POINT (28.785783840398203 36.71183085),16,,LTBS,Dalaman,,Mugla
+SEZ,Indian/Mahe,Seychelles International Airport,SEZ,SC,POINT (55.52120037637752 -4.674262499999999),36,,FSIA,Cascade,,Cascade
+PUF,Europe/Paris,The Pau-Pyrenees International Airport,PUF,FR,POINT (-0.413573 43.382347),577,,LFBP,Uzein,Departement des Pyrenees-Atlantiques,Aquitaine
+PTP,America/Guadeloupe,Pointe-a-Pitre International Airport,PTP,GP,POINT (-61.528368796666484 16.2658457),22,http://www.guadeloupe.aeroport.fr/,TFFR,Les Abymes,Guadeloupe,Guadeloupe
+PTY,America/Panama,Tocumen International Airport,PTY,PA,POINT (-79.38148242739149 9.0667814),164,,MPTO,Tocumen,,Panama
+PUJ,America/Santo_Domingo,Punta Cana International Airport,PUJ,DO,POINT (-68.36662616922789 18.5697918),52,,MDPC,Punta Cana,,San Juan
+PUS,Asia/Seoul,Gimhae International Airport,PUS,KR,POINT (128.93640137086572 35.1800774),39,http://gimhae.airport.co.kr/eng/index.jsp,RKPK,Kimhae,,Gyeongsangnam-do
+SMI,Europe/Athens,Samos Airport,SMI,GR,POINT (26.91166205955046 37.69001595),13,,LGSM,Chora,Nomos Samou,North Aegean
+DJE,Africa/Tunis,Melita Airport,DJE,TN,POINT (10.775145 33.87118),68,,DTTJ,Houmt Souk,,Madanin
+DNZ,Europe/Istanbul,Cardak Airport,DNZ,TR,POINT (29.697340303657736 37.78603475),2778,,LTAY,Cardak,,Denizli
+DOH,Asia/Qatar,Hamad International Airport,DOH,QA,POINT (51.558067 25.267569),78,http://dohahamadairport.com/,OTHH,Doha,,Baladiyat ad Dawhah
+DOL,Europe/Paris,Saint Gatien Airport,DOL,FR,POINT (0.164167 49.362778),462,,LFRG,Saint-Gatien-des-Bois,Departement du Calvados,Lower Normandy
+PZU,Africa/Khartoum,Port Sudan Airport,PZU,SD,POINT (37.21389 19.577778),29,,HSPN,Port Sudan,,Red Sea
+DND,Europe/London,Dundee Airport,DND,GB,POINT (-3.026040420149899 56.4526716),22,http://www.hial.co.uk/dundee-airport.html,EGPN,,,
+DPS,Asia/Makassar,Ngurah Rai International Airport,DPS,ID,POINT (115.16733897840365 -8.7458582),36,http://www.angkasapura1.co.id/eng/location/bali.htm,WADD,Kelanabian,,Bali
+DSS,Africa/Dakar,Blaise Diagne International Airport,DKR,SN,POINT (-17.07343116560513 14.6655114),272,http://www.dakaraeroport.com/,GOBD,Pout,,Thies
+BJM,Africa/Bujumbura,Bujumbura International Airport,BJM,BI,POINT (29.366667 -3.383333),2627,,HBBA,Bujumbura,,Bujumbura Mairie
+DTM,Europe/Berlin,Dortmund Airport,DTM,DE,POINT (7.609717871665552 51.51690725),410,,EDLW,Holzwickede,Regierungsbezirk Arnsberg,North Rhine-Westphalia
+RBA,Africa/Casablanca,Sale Airport,RBA,MA,POINT (-6.748619 34.036137),324,,GMME,Sale,,Rabat-Sale-Zemmour-Zaer
+RAI,Atlantic/Cape_Verde,Nelson Mandela International Airport,RAI,CV,POINT (-23.48478206133027 14.9412846),252,,GVNP,Praia,,Praia
+RAK,Africa/Casablanca,Menara Airport,RAK,MA,POINT (-8.032465716209586 31.605871),1499,,GMMX,Marrakesh,Marrakech,Marrakech-Tensift-Al Haouz
+DBB,Africa/Cairo,Alalamain International,DBB,EG,POINT (28.46139 30.924444),65,,HEAL,Al `Alamayn,,Muhafazat Matruh
+RDO,Europe/Warsaw,Radom Airport,RDO,PL,POINT (21.213611 51.389167),613,http://lotnisko-radom.eu/pl/,EPRA,Radom,Radom,Masovian Voivodeship
+RDZ,Europe/Paris,Marcillac Airport,RDZ,FR,POINT (2.483866 44.410595),1873,,LFCR,Salles-la-Source,Departement de l'Aveyron,Midi-Pyrenees
+DTW,America/Detroit,Detroit Metropolitan Wayne County Airport,DTT,US,POINT (-83.35297537621658 42.205699100000004),636,http://www.metroairport.com/,KDTW,Romulus,Wayne County,Michigan
+DUB,Europe/Dublin,Dublin Airport,DUB,IE,POINT (-6.247592522077657 53.4288026),246,http://www.dublinairport.com/,EIDW,Beaumont,,Leinster
+RDU,America/New_York,Raleigh-Durham International Airport,RDU,US,POINT (-78.78723821716514 35.880361449999995),410,http://www.rdu.com,KRDU,Morrisville,Wake County,North Carolina
+REC,America/Recife,Guararapes-Gilberto Freyre International Airport,REC,BR,POINT (-34.92271835508188 -8.1256775),62,http://www.infraero.gov.br/usa/aero_prev_home.php?ai=163,SBRF,Recife,Recife,Pernambuco
+CAI,Africa/Cairo,Cairo International Airport,CAI,EG,POINT (31.424702260069452 30.1141148),324,,HECA,,,
+DYR,Asia/Anadyr,Anadyr Airport,DYR,RU,POINT (177.7358336928592 64.73627164999999),121,,UHMA,Anadyr,,Chukotskiy Avtonomnyy Okrug
+DYU,Asia/Dushanbe,Dushanbe Airport,DYU,TJ,POINT (68.82363701984585 38.54557415),2555,,UTDD,Dushanbe,,Dushanbe
+DZA,Indian/Mayotte,Dzaoudzi Airport,DZA,YT,POINT (45.28166027969728 -12.809017149999999),59,,FMCZ,Pamandzi,,Pamandzi
+DZN,Asia/Almaty,Zhezhazgan Airport,DZN,KZ,POINT (67.73333 47.7),1223,,UAKD,Zhezqazghan,,Qaraghandy
+EAS,Europe/Madrid,San Sebastian Airport,EAS,ES,POINT (-1.7919036957013958 43.35662365),0,,LESO,Fuenterrabia,Provincia de Guipuzcoa,Basque Country
+EBA,Europe/Rome,Marina Di Campo Airport,EBA,IT,POINT (10.283333 42.766666),387,,LIRJ,Campo nell'Elba,Provincia di Livorno,Tuscany
+EBJ,Europe/Copenhagen,Esbjerg Airport,EBJ,DK,POINT (8.551971127881163 55.525719300000006),68,http://www.esbjerg-lufthavn.dk/en/,EKEB,Tjaereborg,Esbjerg Kommune,South Denmark
+EBL,Asia/Baghdad,Erbil International Airport,EBL,IQ,POINT (43.9489017061083 36.23784135),1164,,ORER,Erbil,,Arbil
+ECN,Asia/Nicosia,Ercan Airport,ECN,CY,POINT (33.50533235019655 35.1522933),370,,LCEN,Geri,,Lefkosia
+ROV,Europe/Moscow,Platov International Airport,ROV,RU,POINT (39.92902340634963 47.49358975),167,,URRP,Grushevskaya,,Rostov
+ASM,Africa/Asmara,Asmara International Airport,ASM,ER,POINT (38.91610962389453 15.293245200000001),7591,,HHAS,Asmara,,Maekel Region
+RUH,Asia/Riyadh,King Khaled International Airport,RUH,SA,POINT (46.702877 24.95929),2086,http://www.riyadh-airport.com/,OERK,Riyadh,,Ar Riyad
+EDI,Europe/London,Edinburgh Airport,EDI,GB,POINT (-3.3595079855289756 55.950128899999996),72,http://www.edinburghairport.com/,EGPH,Ratho,Edinburgh,Scotland
+EDO,Europe/Istanbul,Balikesir Koca Seyit Airport,EDO,TR,POINT (27.033333 39.583332),78,,LTFD,Edremit,,Balikesir
+RVK,Europe/Oslo,Ryumsjoen Airport,RVK,NO,POINT (11.233333 64.88333),318,https://avinor.no/en/airport/rorvik-airport/,ENRM,Rorvik,Vikna,Nord-Trondelag
+EFL,Europe/Athens,Kefallinia Airport,EFL,GR,POINT (20.50046516809963 38.120146399999996),65,,LGKF,Argostolion,Nomos Kefallinias,Ionian Islands
+EGC,Europe/Paris,Roumanieres Airport,EGC,FR,POINT (0.483333 44.85),91,,LFBE,Bergerac,Departement de la Dordogne,Aquitaine
+EGO,Europe/Moscow,Belgorod Airport,EGO,RU,POINT (36.65 50.63333),439,,UUOB,Belgorod,Belgorodskiy Rayon,Belgorod
+EIN,Europe/Amsterdam,Eindhoven Airport,EIN,NL,POINT (5.3926936 51.4571023),62,http://www.eindhovenairport.nl/,EHEH,Meerhoven,Gemeente Eindhoven,North Brabant
+SCW,Europe/Moscow,Syktyvkar Airport,SCW,RU,POINT (50.84684037543079 61.648572349999995),318,,UUYY,Syktyvkar,Syktyvdinskiy Rayon,Komi Republic
+SCO,Asia/Aqtau,Aktau International Airport,SCO,KZ,POINT (51.1 43.86667),59,http://aktau-airport.kz/,UATE,Aktau,,Mangghystau
+ELQ,Asia/Riyadh,Prince Nayef bin Abdulaziz Regional Airport,ELQ,SA,POINT (43.768177 26.305029),2145,,OEGS,Al Bukayriyah,,Al-Qassim
+SFA,Africa/Tunis,Sfax El Maou Airport,SFA,TN,POINT (10.683333 34.716667),68,,DTTX,Sfax,,Safaqis
+SGD,Europe/Copenhagen,Sonderborg Airport,SGD,DK,POINT (9.792646648299392 54.9625495),26,,EKSB,Sonderborg,Sonderborg Kommune,South Denmark
+ELU,Africa/Algiers,Guemar Airport,ELU,DZ,POINT (6.783513936983928 33.511920399999994),183,,DAUO,Reguiba,,El Oued
+EMA,Europe/London,East Midlands Airport,NQT,GB,POINT (-1.3409974 52.832787),259,http://www.eastmidlandsairport.com/,EGNX,Castle Donington,Leicestershire,England
+ERC,Europe/Istanbul,Erzincan Airport,ERC,TR,POINT (39.519823771045495 39.7114734),3713,,LTCD,Erzincan,,Erzincan
+ERF,Europe/Berlin,Erfurt Airport,ERF,DE,POINT (10.95864662008392 50.9792725),984,http://www.airport-erfurt.de/,EDDE,Ingersleben,,Thuringia
+FEZ,Africa/Casablanca,Fes-Saiss Airport,FEZ,MA,POINT (-4.979095413023916 33.929115949999996),1883,,GMFF,Oulad Tayeb,Fes,Fes-Boulemane
+FIH,Africa/Kinshasa,N'djili Airport,FIH,CD,POINT (15.447338 -4.389588),1010,,FZAA,Masina,,Kinshasa
+SIN,Asia/Singapore,Changi International Airport,SIN,SG,POINT (103.990204 1.361173),78,http://www.changiairport.com/,WSSS,Singapore,,
+ERZ,Europe/Istanbul,Erzurum Airport,ERZ,TR,POINT (41.17155807631481 39.94894825),5764,,LTCE,Ilica,,Erzurum
+ESB,Europe/Istanbul,Esenboga International Airport,ANK,TR,POINT (32.99872088625601 40.1230634),3067,,LTAC,Akyurt,,Ankara
+SID,Atlantic/Cape_Verde,Amilcar Cabral International Airport,SID,CV,POINT (-22.951125574679647 16.73879835),213,,GVAC,Espargos,,Sal
+ESL,Europe/Moscow,Elista Airport,ESL,RU,POINT (44.337702209910695 46.371955549999996),479,,URWI,Troitskoye,,Kalmykiya
+ESU,Africa/Casablanca,Essaouira Airport,ESU,MA,POINT (-9.682784663461774 31.399283599999997),272,,GMMI,Essaouira,Essaouira,Marrakech-Tensift-Al Haouz
+FRA,Europe/Berlin,Frankfurt Airport,FRA,DE,POINT (8.524938151916214 50.0229437),213,http://www.frankfurt-airport.de/,EDDF,Kelsterbach,,Hesse
+SJZ,Atlantic/Azores,Sao Jorge Island Airport,SJZ,PT,POINT (-28.16843 38.664616),321,,LPSJ,Sao Roque do Pico,Sao Roque do Pico,Azores
+SKP,Europe/Skopje,Skopje Alexander the Great Airport,SKP,MK,POINT (21.62872 41.95649),790,http://skp.airports.com.mk/,LWSK,Petrovec,,Petrovec
+ETZ,Europe/Paris,Metz-Nancy-Lorraine Airport,ETZ,FR,POINT (6.243003 48.98165),810,,LFJL,Verny,Departement de la Moselle,Lorraine
+SKU,Europe/Athens,Skiros Airport,SKU,GR,POINT (24.566668 38.916668),29,,LGSY,Skyros,Nomos Evvoias,Central Greece
+SKX,Europe/Moscow,Saransk Airport,SKX,RU,POINT (45.166668 54.166668),492,,UWPS,Saransk,,Mordoviya
+EUN,Africa/Casablanca,Hassan I Airport,EUN,MA,POINT (-13.222369376759582 27.1406223),246,,GMML,Laayoune / El Aaiun,,Oued Ed-Dahab-Lagouira
+EVE,Europe/Oslo,Harstad/Narvik Airport Evenes,EVE,NO,POINT (16.69630495853246 68.49033025),111,https://avinor.no/en/airport/harstadnarvik-airport/,ENEV,Evenskjer,Skanland,Troms
+FRL,Europe/Rome,Luigi Ridolfi,FRL,IT,POINT (12.067528607688963 44.195467199999996),68,,LIPK,Forli,Forli-Cesena,Emilia-Romagna
+SMA,Atlantic/Azores,Vila Do Porto Airport,SMA,PT,POINT (-25.1 36.966667),679,,LPAZ,Vila Franca do Campo,Vila Franca do Campo,Azores
+EVN,Asia/Yerevan,Zvartnots International Airport,EVN,AM,POINT (44.4018985198437 40.1493974),2805,http://www.aia-zvartnots.aero/,UDYZ,Arbat',,Armavir
+FRO,Europe/Oslo,Flora Airport,FRO,NO,POINT (5.024577 61.58643),29,https://avinor.no/en/airport/floro-airport/,ENFL,Floro,Flora,Sogn og Fjordane
+ACC,Africa/Accra,Kotoka International Airport,ACC,GH,POINT (-0.167967625794569 5.60428935),196,,DGAA,Accra,,Greater Accra
+SNR,Europe/Paris,Montoir Airport,SNR,FR,POINT (-2.182222 47.29111),29,,LFRZ,Saint-Nazaire,Departement de la Loire-Atlantique,Pays de la Loire
+EZS,Europe/Istanbul,Elazig Airport,EZS,TR,POINT (39.291668 38.608334),2896,,LTCA,Mollakendi,,Elazig
+FAE,Atlantic/Faroe,Vagar Airport,FAE,FO,POINT (-7.272963736388841 62.06214025),190,http://www.floghavn.fo/,EKVG,Midvagur,,Vagar
+SPU,Europe/Zagreb,Split Airport,SPU,HR,POINT (16.300224163865497 43.5397753),55,,LDSP,Trogir,Grad Trogir,Splitsko-Dalmatinska
+STN,Europe/London,Stansted Airport,LON,GB,POINT (0.244192901573303 51.88696515),351,http://www.stanstedairport.com/,EGSS,Takeley,Essex,England
+SPX,America/Chicago,Houston Gulf Airport,HOU,US,POINT (-95.433334 29.766666),157,,HESX,West University Place,Harris County,Texas
+FCO,Europe/Rome,Leonardo da Vinci-Fiumicino Airport,ROM,IT,POINT (12.226901204880779 41.8144309),32,http://www.adr.it/portal/portal/adr/Fiumicino/Leonardo_da_vinci/Header_Window?action=2,LIRF,Fiumicino-Isola Sacra,Citta metropolitana di Roma Capitale,Latium
+FDE,Europe/Oslo,Bringeland Airport,FDE,NO,POINT (5.760503549358087 61.39153845),1056,https://avinor.no/en/airport/forde-airport/,ENBL,Sande,Gaular,Sogn og Fjordane
+FDF,America/Martinique,Martinique Aime Cesaire International Airport,FDF,MQ,POINT (-61.00559445393026 14.5906832),26,http://www.martinique.aeroport.fr/,TFFF,Le Lamentin,Martinique,Martinique
+FDH,Europe/Berlin,Friedrichshafen Airport,FDH,DE,POINT (9.5243796 47.6730679),1377,,EDNY,Friedrichshafen,Tuebingen Region,Baden-Wuerttemberg
+FEG,Asia/Tashkent,Fergana Airport,FEG,UZ,POINT (71.7510007489508 40.3583628),1998,,UTFF,Fergana,,Fergana
+SRP,Europe/Oslo,Stord Airport,SRP,NO,POINT (5.416667 59.833332),1263,,ENSO,Sagvag,Stord,Hordaland
+FKB,Europe/Berlin,Baden-Airpark,FKB,DE,POINT (8.081971309890005 48.7787136),406,http://www.baden-airpark.de/startseite.html,EDSB,Hugelsheim,Karlsruhe Region,Baden-Wuerttemberg
+SSG,Africa/Malabo,Malabo Airport,SSG,GQ,POINT (8.716096 3.757791),45,,FGSL,Malabo,,Bioko Norte
+SSA,America/Bahia,Deputado Luis Eduardo Magalhaes International Airport,SSA,BR,POINT (-38.33497451468749 -12.91102045),19,,SBSV,Lauro de Freitas,Lauro De Freitas,Bahia
+SSH,Africa/Cairo,Sharm El Sheikh Airport,SSH,EG,POINT (34.3879836 27.9807161),203,,HESH,Sharm el-Sheikh,,South Sinai
+SSJ,Europe/Oslo,Stokka Airport,SSJ,NO,POINT (12.471089782822334 65.95806195),78,https://avinor.no/en/airport/sandnessjoen-airport/,ENST,Solfjellsjoen,Donna,Nordland
+FLN,America/Sao_Paulo,Hercilio Luz International Airport,FLN,BR,POINT (-48.54468648648172 -27.670113450000002),19,http://www.infraero.gov.br/usa/aero_prev_home.php?ai=228,SBFL,Carianos,Florianopolis,Santa Catarina
+FLR,Europe/Rome,Firenze-Peretola Airport,FLR,IT,POINT (11.199120619746795 43.80928725),104,http://www.aeroporto.firenze.it/,LIRQ,Sesto Fiorentino,Province of Florence,Tuscany
+GEV,Europe/Stockholm,Gallivare Airport,GEV,SE,POINT (20.81734626236164 67.13180875),944,,ESNG,Gaellivare,Gallivare Kommun,Norrbotten
+STR,Europe/Berlin,Stuttgart Airport,STR,DE,POINT (9.193624 48.69073),1312,http://www.flughafen-stuttgart.de/,EDDS,Leinfelden-Echterdingen,Regierungsbezirk Stuttgart,Baden-Wuerttemberg
+STW,Europe/Moscow,Stavropol Airport,STW,RU,POINT (42.00833 45.333332),971,,URMT,Moskovskoye,,Stavropol'skiy
+SVJ,Europe/Oslo,Helle Airport,SVJ,NO,POINT (14.667774 68.24498),0,https://avinor.no/en/airport/svolvar-airport/,ENSH,Svolvaer,Vagan,Nordland
+SVX,Asia/Yekaterinburg,Koltsovo International Airport,SVX,RU,POINT (60.804314 56.750336),728,http://www.koltsovo.ru/en/,USSS,Istok,,Sverdlovsk
+FMM,Europe/Berlin,Memmingen Allgau Airport,FMM,DE,POINT (10.235409335315072 47.9892386),2060,,EDJA,Memmingerberg,Swabia,Bavaria
+FMO,Europe/Berlin,Munster Osnabruck International Airport,FMO,DE,POINT (7.682959395054385 52.13422065),141,,EDDG,Ladbergen,Regierungsbezirk Munster,North Rhine-Westphalia
+FNI,Europe/Paris,Garons Airport,FNI,FR,POINT (4.416667 43.75),295,,LFTW,Garons,Departement du Gard,Languedoc-Roussillon
+FNJ,Asia/Pyongyang,Pyongyang Sunan International Airport,FNJ,KP,POINT (125.67704274664212 39.2295753),62,,ZKPY,Sunan,,Pyongyang
+BEN,Africa/Tripoli,Benina International,BEN,LY,POINT (20.27332790949631 32.1011324),387,,HLLB,Benghazi,,Banghazi
+SVG,Europe/Oslo,Stavanger Airport Sola,SVG,NO,POINT (5.622712653837669 58.88099305),22,http://www.avinor.no/en/airport/stavanger/,ENZV,Sola,Sola,Rogaland
+SVO,Europe/Moscow,Sheremetyevo International Airport,MOW,RU,POINT (37.4238008194297 55.97608755),603,http://www.svo.aero/en/,UUEE,Khimki,,Moscow
+FOR,America/Fortaleza,Pinto Martins Airport,FOR,BR,POINT (-38.540836 -3.779073),141,,SBFZ,Fortaleza,Fortaleza,Ceara
+FSC,Europe/Paris,Sud Corse Airport,FSC,FR,POINT (9.098223 41.498634),59,,LFKF,Bonifacio,Departement de la Corse-du-Sud,Corsica
+UVF,America/St_Lucia,Hewanorra Airport,SLU,LC,POINT (-60.95388420129784 13.7342774),42,http://www.slaspa.com/contentPages/view/hewanorra-international-airport,TLPL,Vieux Fort,,Vieux-Fort
+VAS,Europe/Istanbul,Sivas Airport,VAS,TR,POINT (36.89970901198242 39.8128659),5187,http://www.sivas.dhmi.gov.tr/havaalanlari/default.aspx?hv=35,LTAR,Sivas,,Sivas
+VBY,Europe/Stockholm,Visby Airport,VBY,SE,POINT (18.34705855149554 57.66543765),78,https://www.swedavia.com/visby/,ESSV,Visby,Gotland,Gotland
+FUE,Atlantic/Canary,Fuerteventura Airport,FUE,ES,POINT (-13.866147581598085 28.447124199999998),45,,GCFV,Puerto del Rosario,Provincia de Las Palmas,Canary Islands
+VCP,America/Sao_Paulo,Viracopos Airport,SAO,BR,POINT (-47.1418432690333 -23.00605625),2096,,SBKP,Indaiatuba,Indaiatuba,Sao Paulo
+VGO,Europe/Madrid,Vigo Airport,VGO,ES,POINT (-8.626166079129476 42.232922450000004),833,,LEVX,Redondela,Provincia de Pontevedra,Galicia
+VIL,Africa/Casablanca,Dakhla Airport,VIL,MA,POINT (-15.927466161127052 23.724744049999998),42,,GMMH,Dakhla,,Oued Ed-Dahab-Lagouira
+VLL,Europe/Madrid,Valladolid Airport,VLL,ES,POINT (-4.854374275220002 41.706834349999994),2772,,LEVD,Villanubla,Provincia de Valladolid,Castille and Leon
+VOG,Europe/Volgograd,Volgograd International Airport,VOG,RU,POINT (44.347290075526445 48.78335465),462,,URWW,Gumrak,,Volgograd
+VOZ,Europe/Moscow,Voronezh Airport,VOZ,RU,POINT (39.221421059214435 51.8151081),505,,UUOO,Podgornoye,,Voronezj
+VVI,America/La_Paz,Viru Viru International Airport,SRZ,BO,POINT (-63.13846624460784 -17.6594809),1236,,SLVR,La Belgica,,Santa Cruz
+VXE,Atlantic/Cape_Verde,Cesaria Evora International Airport,VXE,CV,POINT (-25.055170870134756 16.8345053),88,,GVSV,Mindelo,,Sao Vicente
+VXO,Europe/Stockholm,Vaxjo Airport,VXO,SE,POINT (14.72916420418904 56.928141749999995),570,,ESMX,Vaexjoe,Vaxjo Kommun,Kronoberg
+GDL,America/Mexico_City,Don Miguel Hidal Y Costilla International Airport,GDL,MX,POINT (-103.29921 20.525198),5009,,MMGL,El Quince,,Jalisco
+GDN,Europe/Warsaw,Gdansk Lech Walesa Airport,GDN,PL,POINT (18.468655 54.380978),442,http://www.airport.gdansk.pl/,EPGD,Banino,Powiat kartuski,Pomeranian Voivodeship
+CUF,Europe/Rome,Levaldigi Airport,CUF,IT,POINT (7.623336248505572 44.54739375),1253,http://www.aeroporto.cuneo.it/,LIMZ,Centallo,Provincia di Cuneo,Piedmont
+GDX,Asia/Magadan,Magadan Airport,GDX,RU,POINT (150.72149352389195 59.9147712),554,,UHMM,Sokol,,Magadan
+GDZ,Europe/Moscow,Gelendzik Airport,GDZ,RU,POINT (38.01254026690559 44.5817785),121,http://basel.aero/en/gelendjik/,URKG,Gelendzhik,,Krasnodarskiy
+VDE,Atlantic/Canary,Hierro Airport,VDE,ES,POINT (-17.884937 27.813969),59,,GCHI,Valverde,Provincia de Santa Cruz de Tenerife,Canary Islands
+VHM,Europe/Stockholm,Vilhelmina Airport,VHM,SE,POINT (16.65 64.61667),1085,,ESNV,Vilhelmina,Vilhelmina Kommun,Vaesterbotten
+VIT,Europe/Madrid,Vitoria Airport,VIT,ES,POINT (-2.5 42.833332),1902,,LEVT,Salvatierra,Provincia de Alava,Basque Country
+VIE,Europe/Vienna,Vienna International Airport,VIE,AT,POINT (16.5848987032657 48.10499675),561,http://www.viennaairport.com/en/,LOWW,Fischamend Dorf,Politischer Bezirk Wien-Umgebung,Lower Austria
+VKO,Europe/Moscow,Vnukovo Airport,MOW,RU,POINT (37.27357516712458 55.5995278),662,http://www.vnukovo.ru/eng,UUWW,Vnukovo,Leninskiy Rayon,Moskovskaya
+VOL,Europe/Athens,Nea Anchialos,VOL,GR,POINT (22.93111 39.38333),144,,LGBL,Nea Ionia,Nomos Magnisias,Thessaly
+VST,Europe/Stockholm,Vasteras/Hasslo Airport,STO,SE,POINT (16.630556 59.58917),78,,ESOW,Vasteras,Vasteras,Vaestmanland
+VRN,Europe/Rome,Verona Villafranca Airport,VRN,IT,POINT (10.885895928972548 45.39717245),216,http://www.aeroportoverona.it/,LIPX,Dossobuono,Provincia di Verona,Veneto
+VVO,Asia/Vladivostok,Vladivostok International Airport,VVO,RU,POINT (132.14617665194015 43.3925287),36,http://www.vladivostokavia.ru/en/airport/,UHWW,Artem,,Primorskiy
+DAR,Africa/Dar_es_Salaam,Julius Nyerere International Airport,DAR,TZ,POINT (39.20752396159325 -6.8741937),75,http://www.tanzaniairports.com/,HTDA,Dar es Salaam,,Dar es Salaam
+WMI,Europe/Warsaw,Warsaw-Modlin Airport,WAW,PL,POINT (20.648988117621318 52.450885650000004),328,http://modlinairport.pl/,EPMO,Zakroczym,Powiat nowodworski,Masovian Voivodeship
+LCY,Europe/London,London City Airport,LON,GB,POINT (0.0549024013303768 51.5042655),19,http://www.londoncityairport.com/,EGLC,,,
+WRO,Europe/Warsaw,Wroclaw Airport,WRO,PL,POINT (16.8756697 51.1075552),367,http://www.airport.wroclaw.pl/en/index.php,EPWR,Smolec,Powiat wroclawski,Lower Silesian Voivodeship
+GSV,Europe/Saratov,Saratov Gagarin Airport,RTW,RU,POINT (46.166667 51.716667),82,,,Shumeyka,,Saratov
+XIY,Asia/Shanghai,Xianyang International Airport,SIA,CN,POINT (108.7580567206632 34.43866385),1532,http://www.xxia.com/,ZLXY,Dizhang,,Shaanxi
+EBB,Africa/Kampala,Entebbe International Airport,EBB,UG,POINT (32.4429895 0.044802),3805,https://entebbe-airport.com/,HUEN,Entebbe,Wakiso District,Central Region
+GIB,Europe/Gibraltar,North Front Airport,GIB,GI,POINT (-5.347921386651571 36.15157405),19,,LXGB,Gibraltar,,
+GIG,America/Sao_Paulo,Galeao Antonio Carlos Jobim International Airport,RIO,BR,POINT (-43.258620204081936 -22.81122025),32,,SBGL,Duque de Caxias,Duque De Caxias,Rio de Janeiro
+GUA,America/Guatemala,La Aurora International Airport,GUA,GT,POINT (-90.52716040808703 14.58331705),4872,,MGGT,Santa Catarina Pinula,,Guatemala
+GJL,Africa/Algiers,Jijel Ferhat Abbas Airport,GJL,DZ,POINT (5.875569778538126 36.7943535),39,,DAAV,Jijel,,Jijel
+XMN,Asia/Shanghai,Xiamen Gaoqi International Airport,XMN,CN,POINT (118.13265145897324 24.543830049999997),26,http://www.xiagc.com.cn/enweb/,ZSAM,Yingcun,,Fujian
+GLA,Europe/London,Glasgow International Airport,GLA,GB,POINT (-4.431782 55.864212),39,http://www.glasgowairport.com/,EGPF,Inchinnan,Renfrewshire,Scotland
+GWT,Europe/Berlin,Westerland - Sylt Airport,GWT,DE,POINT (8.343056 54.91528),26,,EDXW,Tinnum,,Schleswig-Holstein
+GLN,Africa/Casablanca,Goulimime Airport,GLN,MA,POINT (-10.066667 29.016666),1023,,GMAG,Guelmim,Guelmim,Guelmim-Es Smara
+GME,Europe/Minsk,Gomel Airport,GME,BY,POINT (31 52.416668),462,http://www.gomelavia.com/,UMGG,Gomel,,Gomel
+GMZ,Atlantic/Canary,La Gomera Airport,GMZ,ES,POINT (-17.2143289320269 28.030483750000002),695,,GCGM,Alajero,Provincia de Santa Cruz de Tenerife,Canary Islands
+GNB,Europe/Paris,Grenoble-Isere Airport,LYS,FR,POINT (5.332019 45.359833),1250,,LFLS,Saint-Etienne-de-Saint-Geoirs,Departement de l'Isere,Rhone-Alpes
+HAD,Europe/Stockholm,Halmstad Airport,HAD,SE,POINT (12.820655511825056 56.69265085000001),32,,ESMT,Halmstad,Halmstads Kommun,Halland
+GOA,Europe/Rome,Genoa Cristoforo Colombo Airport,GOA,IT,POINT (8.843503285615387 44.4127072),16,http://www.aeroportodigenova.com/en/home/index.php,LIMJ,San Teodoro,Provincia di Genova,Liguria
+GOH,America/Godthab,Nuuk Airport,GOH,GL,POINT (-51.67788040878934 64.1927724),203,,BGGH,Nuuk,,Sermersooq
+GOJ,Europe/Moscow,Nizhny Novgorod International Airport,GOJ,RU,POINT (43.789764 56.218613),239,http://www.airportnn.ru/en/,UWGG,Gorbatovka,,Nizjnij Novgorod
+GPA,Europe/Athens,Araxos Airport,GPA,GR,POINT (21.733334 38.25),16,http://www.araxos-airport.gr/,LGRX,Patra,Nomos Achaias,West Greece
+HHN,Europe/Berlin,Frankfurt - Hahn Airport,FRA,DE,POINT (7.261210336785306 49.944633350000004),1692,,EDFH,Lautzenhausen,,Rheinland-Pfalz
+GRO,Europe/Madrid,Girona-Costa Brava Airport,GRO,ES,POINT (2.762426044162633 41.904494650000004),383,,LEGE,Vilobi d'Onyar,Provincia de Girona,Catalonia
+GRQ,Europe/Amsterdam,Eelde Airport,GRQ,NL,POINT (6.581723234492909 53.1214959),36,,EHGG,Vries,Gemeente Tynaarlo,Drenthe
+GRU,America/Sao_Paulo,Sao Paulo-Guarulhos International Airport,SAO,BR,POINT (-46.481320528800595 -23.43779495),2460,http://www.infraero.gov.br/,SBGR,Guarulhos,Guarulhos,Sao Paulo
+GRV,Europe/Moscow,Groznyy Airport,GRV,RU,POINT (45.75 43.333332),354,,URMG,Staraya Sunzha,,Chechnya
+GRW,Atlantic/Azores,Graciosa Island Airport,GRW,PT,POINT (-28.027958 39.090954),82,,LPGR,Lagoa,Santa Cruz da Graciosa,Azores
+GRX,Europe/Madrid,Granada Airport,GRX,ES,POINT (-3.7773012289734282 37.186798749999994),1840,,LEGR,Chauchina,Provincia de Granada,Andalusia
+GRZ,Europe/Vienna,Graz Airport,GRZ,AT,POINT (15.440023285611247 46.98874805),1076,http://www.flughafen-graz.at/,LOWG,Feldkirchen bei Graz,Politischer Bezirk Graz-Umgebung,Styria
+GUW,Asia/Aqtau,Atyrau Airport,GUW,KZ,POINT (51.8232747235264 47.12124025),-114,,UATG,Atyrau,,Atyrau
+GVA,Europe/Zurich,Geneve Airport,GVA,CH,POINT (6.108121245519259 46.23781635),1368,http://www.gva.ch/,LSGG,Les Avanchets,Geneva,Geneva
+HOR,Atlantic/Azores,Horta Airport,HOR,PT,POINT (-28.716209171173396 38.52036765),78,,LPHR,Ribeira Grande,,Azores
+HOV,Europe/Oslo,Hovden Airport,HOV,NO,POINT (6.068381079971115 62.17820605),249,https://avinor.no/en/airport/orsta-volda-airport/,ENOV,Volda,Volda,More og Romsdal
+GYD,Asia/Baku,Heydar Aliyev International Airport,BAK,AZ,POINT (50.04917439624536 40.4728196),-26,http://www.airport-baku.com/,UBBB,Yeni Suraxani,,Baki
+GYE,America/Guayaquil,Jose Joaquin de Olmedo Airport,GYE,EC,POINT (-79.88032 -2.142654),36,,SEGU,Eloy Alfaro,,Guayas
+HAA,Europe/Oslo,Hasvik Airport,HAA,NO,POINT (22.15 70.46667),0,https://avinor.no/en/airport/hasvik-airport/,ENHK,Breivikbotn,Hasvik,Finnmark Fylke
+HAJ,Europe/Berlin,Hannover Airport,HAJ,DE,POINT (9.687236575826585 52.46144075),131,,EDDV,Langenhagen,,Lower Saxony
+HAM,Europe/Berlin,Hamburg Airport,HAM,DE,POINT (9.994550134684175 53.63636215),36,https://www.hamburg-airport.de/en/,EDDH,Fuhlsbuettel,,Hamburg
+HAN,Asia/Ho_Chi_Minh,Noi Bai International Airport,HAN,VN,POINT (105.8044969796485 21.2190339),32,,VVNB,Soc Son,,Ha Noi
+HAU,Europe/Oslo,Haugesund Airport,HAU,NO,POINT (5.2152365479364455 59.34292),88,https://avinor.no/en/airport/haugesund-airport/,ENHD,Vedavagen,Karmoy,Rogaland
+HAV,America/Havana,Jose Marti International Airport,HAV,CU,POINT (-82.41424753295806 22.987384849999998),288,,MUHA,Boyeros,,La Habana
+HBE,Africa/Cairo,Borg El Arab Airport,ALY,EG,POINT (29.686504 30.922234),167,,HEBA,Alexandria,,Alexandria
+HDF,Europe/Berlin,Heringsdorf Airport,HDF,DE,POINT (14.152571077560175 53.8785322),39,,EDAH,Seebad Heringsdorf,,Mecklenburg-Vorpommern
+NQZ,Asia/Almaty,Nursultan Nazarbayev International Airport,NQZ,KZ,POINT (71.46419813232808 51.0258535),1141,,,Nur-Sultan,Esil-District,Akmola
+HFA,Asia/Jerusalem,Haifa Airport,HFA,IL,POINT (35.043082565539606 32.8105658),29,http://www.iaa.gov.il/Rashat/en-US/Airports/Haifa/,LLHA,Qiryat Mozqin,,Haifa
+HFT,Europe/Oslo,Hammerfest Airport,HFT,NO,POINT (23.670357520019607 70.67963795),190,https://avinor.no/en/airport/hammerfest-airport/,ENHF,Hammerfest,Hammerfest,Finnmark Fylke
+BER,Europe/Berlin,Berlin Brandenburg Airport,BER,DE,POINT (13.5367764 52.3976851),239,https://ber.berlin-airport.de/,EDDB,,,
+BHX,Europe/London,Birmingham International Airport,BHX,GB,POINT (-1.733256 52.45252),331,http://www.bhx.co.uk/,EGBB,Bickenhill,Solihull,England
+MCT,Asia/Muscat,Muscat International Airport,MCT,OM,POINT (58.29212963328453 23.599458),49,,OOMS,Bawshar,,Muhafazat Masqat
+HKG,Asia/Hong_Kong,Hong Kong International Airport,HKG,HK,POINT (113.91732378641939 22.3125986),26,http://www.hongkongairport.com/,VHHX,Tuen Mun,,Tuen Mun
+YOW,America/Toronto,Ottawa/Macdonald-Cartier International Airport,YOW,CA,POINT (-75.66726438915012 45.32203645),374,http://www.ottawa-airport.ca/,CYOW,,,
+SXZ,Europe/Istanbul,Siirt Airport,SXZ,TR,POINT (41.8311361958944 37.97602965),1938,,LTCL,Civankan,,Siirt
+HMA,Asia/Yekaterinburg,Khanty-Mansiysk Airport,HMA,RU,POINT (69.09482038194037 61.0289346),114,,USHH,Khanty-Mansiysk,,Khanty-Mansiyskiy Avtonomnyy Okrug
+HMV,Europe/Stockholm,Hemavan Airport,HMV,SE,POINT (15.273056 65.727776),2578,,ESUT,,,
+HND,Asia/Tokyo,Haneda Airport,TYO,JP,POINT (139.78058713123818 35.54572095),22,http://www.haneda-airport.jp/,RJTT,Kawasaki,Kawasaki-shi,Kanagawa
+HOG,America/Havana,Frank Pais Airport,HOG,CU,POINT (-76.315 20.785278),308,,MUHG,Cacocum,,Holguin
+HRG,Africa/Cairo,Hurghada International Airport,HRG,EG,POINT (33.79432766304178 27.1798365),82,,HEGN,Hurghada,,Red Sea
+IJK,Europe/Samara,Izhevsk Airport,IJK,RU,POINT (53.463128329289745 56.836190450000004),406,,USII,Khokhryaki,,Udmurtiya
+HSA,Asia/Almaty,Hazret Sultan International Airport,HSA,KZ,POINT (68.55004013059735 43.3136878),944,,UAIT,Kentau,,Ongtustik Qazaqstan
+HTA,Asia/Chita,Chita Airport,HTA,RU,POINT (113.31022128113224 52.02481615),2188,http://aerochita.ru/,UIAA,Domna,,Transbaikal Territory
+HTY,Europe/Istanbul,Hatay Airport,HTY,TR,POINT (36.28454289535709 36.361761349999995),213,,LTDA,Serinyol,,Hatay
+HUY,Europe/London,Humberside Airport,HUY,GB,POINT (-0.3534607323460707 53.5713963),285,http://www.humbersideairport.com/,EGNJ,Croxton,North Lincolnshire,England
+HVG,Europe/Oslo,Valan Airport,HVG,NO,POINT (25.833332 70.98333),459,https://avinor.no/en/airport/honningsvag-airport/,ENHV,Honningsvag,Nordkapp,Finnmark Fylke
+HYD,Asia/Kolkata,Rajiv Gandhi International Airport,HYD,IN,POINT (78.43178336758146 17.231163600000002),1978,http://www.hyderabad.aero/,VOHS,Balapur,Rangareddi,Telangana
+IAD,America/New_York,Washington Dulles International Airport,WAS,US,POINT (-77.4534849116007 38.95226625),298,http://www.mwaa.com/dulles/,KIAD,Floris,Fairfax County,Virginia
+IAR,Europe/Moscow,Tunoshna Airport,IAR,RU,POINT (39.88333 57.61667),239,,UUDL,Yaroslavl,,Jaroslavl
+IAS,Europe/Bucharest,Iasi Airport,IAS,RO,POINT (27.616993 47.176987),337,http://www.aeroport.ro/,LRIA,Iasi,Municipiul Iasi,Iasi
+IBZ,Europe/Madrid,Ibiza Airport,IBZ,ES,POINT (1.370372414235323 38.87294785),16,,LEIB,Ibiza,Illes Balears,Balearic Islands
+JIB,Africa/Djibouti,Djibouti-Ambouli International Airport,JIB,DJ,POINT (43.15864050716333 11.54800385),29,,HDAM,Djibouti,,Djibouti
+IEG,Europe/Warsaw,Zielona Gora-Babimost Airport,IEG,PL,POINT (15.516667 51.933334),574,http://www.lotnisko.zielonagora.pl/,EPZG,Zielona Gora,Zielona Gora,Lubusz
+IFN,Asia/Tehran,Isfahan International Airport,IFN,IR,POINT (51.88885076271911 32.76145385),5045,,OIFM,Dowlatabad,,Isfahan
+JNX,Europe/Athens,Naxos Airport,JNX,GR,POINT (25.368368326596347 37.08109625),10,,LGNX,Naxos,Nomos Kykladon,South Aegean
+IGD,Europe/Istanbul,Igdir,IGD,TR,POINT (43.88397823369516 39.97341175),3061,http://igdÄ±r.dhmi.gov.tr/,LTCT,Getashen,,Armavir
+JOE,Europe/Helsinki,Joensuu Airport,JOE,FI,POINT (29.621541792964734 62.659663949999995),398,http://www.finavia.fi/en/joensuu/,EFJO,Joensuu,Joensuu,North Karelia
+JRO,Africa/Dar_es_Salaam,Kilimanjaro International Airport,JRO,TZ,POINT (37.076288891574904 -3.4280793999999997),2932,http://www.kilimanjaroairport.co.tz/,HTKJ,Merelani,,Arusha
+IGT,Europe/Moscow,Magas Airport,IGT,RU,POINT (45.02122159240803 43.31963055),1141,,URMS,Troitskaya,,Ingushetiya
+JTY,Europe/Athens,Astypalaia Airport,JTY,GR,POINT (26.3800026 36.5771451),165,,LGPL,Astypalaia,Nomos Dodekanisou,South Aegean
+JSY,Europe/Athens,Syros Island Airport,JSY,GR,POINT (24.95 37.42361),236,,LGSO,Ermoupolis,Nomos Kykladon,South Aegean
+JTR,Europe/Athens,Santorini International Airport,JTR,GR,POINT (25.483334 36.4),127,,LGSR,Mesaria,Nomos Kykladon,South Aegean
+IKA,Asia/Tehran,Imam Khomeini International Airport,THR,IR,POINT (51.144760916142786 35.4164909),3261,http://www.ikia.ir/,OIIE,Robat Karim,,Tehran
+IKT,Asia/Irkutsk,Irkutsk International Airport,IKT,RU,POINT (104.35607 52.273308),1594,http://www.iktport.ru/,UIII,Dzerzhinsk,,Irkutsk
+JUB,Africa/Juba,Juba International Airport,JUB,SS,POINT (31.598731911290322 4.873847),1513,,HSSJ,Juba,,Central Equatoria
+JYV,Europe/Helsinki,Jyvaskyla Airport,JYV,FI,POINT (25.67528039132857 62.399106450000005),459,https://www.finavia.fi/en/jyvaskyla/,EFJY,Jyvaeskylae,Jyvaeskylae,Central Finland
+KAJ,Europe/Helsinki,Kajaani Airport,KAJ,FI,POINT (27.6784449 64.2834484),483,https://www.finavia.fi/en/kajaani/,EFKI,Kajaani,Kajaani,Kainuu
+KAO,Europe/Helsinki,Kuusamo Airport,KAO,FI,POINT (29.239381704797808 65.9880455),866,http://www.finavia.fi/en/kuusamo/,EFKS,Kuusamo,Koillismaa,Northern Ostrobothnia
+ILD,Europe/Madrid,Lleida-Alguaire Airport,ILD,ES,POINT (0.5391262971137656 41.72779095),1122,http://www.aeroportlleida.cat/?L=2,LEDA,Alguaire,Provincia de Lleida,Catalonia
+KBL,Asia/Kabul,Kabul International Airport,KBL,AF,POINT (69.20650065196745 34.566688400000004),5877,http://hamidkarzaiairport.com/,OAKB,Kabul,,Kabul
+KBV,Asia/Bangkok,Krabi Airport,KBV,TH,POINT (98.98512384231734 8.096407899999999),82,,VTSG,Nuea Khlong,,Krabi
+KCM,Europe/Istanbul,Kahramanmaras Airport,KCM,TR,POINT (36.950558 37.534443),1723,,LTCN,Kahramanmaras,,Kahramanmaras
+KEF,Atlantic/Reykjavik,Keflavik International Airport,REK,IS,POINT (-22.626598187703223 63.98486065),171,https://www.isavia.is/en/keflavik-airport,BIKF,Reykjanesbaer,,Southern Peninsula
+KEJ,Asia/Novokuznetsk,Kemerovo Airport,KEJ,RU,POINT (86.11175735730419 55.27376325),863,,UNEE,Kemerovo,,Kemerovo
+KEM,Europe/Helsinki,Kemi/Tornio Airport,KEM,FI,POINT (24.58187809050273 65.78208085),61,http://www.finavia.fi/en/kemi-tornio/,EFKE,Keminmaa,Kemi-Tornio,Lapland
+KDL,Europe/Tallinn,Kardla Airport,KDL,EE,POINT (22.833788164013534 58.9883153),18,,EEKA,Kardla,Kaerdla linn,Hiiumaa
+IND,America/Indiana/Indianapolis,Indianapolis International Airport,IND,US,POINT (-86.29508388539975 39.7162533),797,http://www.indianapolisairport.com/,KIND,Speedway,Marion County,Indiana
+INI,Europe/Belgrade,Nis Constantine the Great Airport,INI,RS,POINT (21.85733488617226 43.336109),613,,LYNI,Nis,Nisavski Okrug,Central Serbia
+INN,Europe/Vienna,Innsbruck Airport,INN,AT,POINT (11.341870474999986 47.2597258),1873,http://www.innsbruck-airport.com/,LOWI,Vols,Politischer Bezirk Innsbruck Land,Tyrol
+INV,Europe/London,Inverness Airport,INV,GB,POINT (-4.063738 57.539345),29,http://www.hial.co.uk/inverness-airport.html,EGPE,Fortrose,Highland,Scotland
+IOA,Europe/Athens,Ioannina Airport,IOA,GR,POINT (20.820293435868088 39.697841600000004),1555,,LGIO,Eksochi,Nomos Ioanninon,Epirus
+IOM,Europe/Isle_of_Man,Isle of Man Airport,IOM,IM,POINT (-4.6269258046304556 54.0827808),59,http://www.iom-airport.com/,EGNS,Castletown,,Castletown
+KGP,Asia/Yekaterinburg,Kogalym International Airport,KGP,RU,POINT (74.53361 62.19583),220,,USRK,Kogalym,,Khanty-Mansiyskiy Avtonomnyy Okrug
+KFS,Europe/Istanbul,Kastamonu Airport,KFS,TR,POINT (33.79743930040898 41.314185949999995),3520,,LTAL,Kastamonu,Cide,Kastamonu
+KGD,Europe/Kaliningrad,Khrabrovo Airport,KGD,RU,POINT (20.58772076792804 54.88969255000001),42,,UMKK,Gur'yevsk,,Kaliningrad
+KGF,Asia/Almaty,Karaganda Airport,KGF,KZ,POINT (73.33836907065458 49.67500345),1765,,UAKK,Koktal,,Qaraghandy
+KGL,Africa/Kigali,Kigali International Airport,KGL,RW,POINT (30.137584308337644 -1.96827605),4859,,HRYR,Kigali,,Kigali
+KGS,Europe/Athens,Kos Airport,KGS,GR,POINT (27.08849007034415 36.79545565),412,,LGKO,Antimacheia,Nomos Dodekanisou,South Aegean
+KHI,Asia/Karachi,Jinnah International Airport,KHI,PK,POINT (67.15934789666397 24.9014311),100,,OPKC,Malir Cantonment,,Sindh
+KIT,Europe/Athens,Kithira Airport,KIT,GR,POINT (23.016697308202744 36.274017900000004),1045,,LGKC,Kythira,Nomos Piraios,Attica
+KIX,Asia/Tokyo,Kansai International Airport,OSA,JP,POINT (135.2225230169576 34.43420455),26,http://www.kansai-airport.or.jp/en/index.asp,RJBB,Kaizuka,,Osaka
+KIK,Asia/Baghdad,Kirkuk,KIK,IQ,POINT (44.283333 35.516666),1061,,ORKK,Kirkuk,,Muhafazat Kirkuk
+KJA,Asia/Krasnoyarsk,Yemelyanovo Airport,KJA,RU,POINT (92.48286 56.18113),942,http://www.kja.aero,UNKL,Yemel'yanovo,,Krasnoyarskiy
+KHV,Asia/Vladivostok,Khabarovsk Airport,KHV,RU,POINT (135.18291320418953 48.528096),244,http://airkhv.ru/,UHHH,Topolevo,,Khabarovsk Krai
+KIR,Europe/Dublin,Kerry County Airport,KIR,IE,POINT (-9.525779717512439 52.180909650000004),112,http://www.kerryairport.ie/,EIKY,Castleisland,Ciarrai,Munster
+KKN,Europe/Oslo,Kirkenes Airport Hoeybuktmoen,KKN,NO,POINT (29.891184 69.7235),283,https://avinor.no/en/airport/kirkenes-airport/,ENKR,Bjornevatn,Sor-Varanger,Finnmark Fylke
+ISB,Asia/Karachi,Islamabad International Airport,ISB,PK,POINT (72.82560416238321 33.55153275),1751,http://www.islamabadairport.com.pk/,OPIS,Rawalpindi,,Punjab
+KLF,Europe/Moscow,Grabtsevo Airport,KLF,RU,POINT (36.368889 54.546667),656,,UUBC,Kaluga,,Kaluga
+KLU,Europe/Vienna,Klagenfurt Airport,KLU,AT,POINT (14.328599613147205 46.64348185),1472,http://www.klagenfurt-airport.com/,LOWK,Klagenfurt am Woerthersee,Klagenfurt am Woerthersee,Carinthia
+KLX,Europe/Athens,Kalamata Airport,KLX,GR,POINT (22.025095209751395 37.068318950000005),26,,LGKL,Thouria,Nomos Messinias,Peloponnese
+ISC,Europe/London,St Marys,ISC,GB,POINT (-6.291667 49.913334),82,http://www.scilly.gov.uk/transport/airandsea/airport/,EGHE,St Mary's,Isles of Scilly,England
+KLR,Europe/Stockholm,Kalmar Oland Airport,KLR,SE,POINT (16.287222 56.685),17,,ESMQ,Rinkabyholm,Kalmar Kommun,Kalmar
+ISE,Europe/Istanbul,Isparta Suleyman Demirel Airport,ISE,TR,POINT (30.36730433725927 37.85602305),2847,http://www.dhmi.gov.tr/dosyalar/limanvemeydanlar/sdemirel/sdemirel.asp,LTFC,Keciborlu,,Isparta
+IST,Europe/Istanbul,Istanbul New Airport,IST,TR,POINT (28.8298952 40.9912282),82,http://www.igairport.com/en,LTFM,Bahcelievler,,Istanbul
+IVL,Europe/Helsinki,Ivalo Airport,IVL,FI,POINT (27.4179369 68.6093255),400,http://www.finavia.fi/en/ivalo/,EFIV,Ivalo,Pohjois-Lappi,Lapland
+IWA,Europe/Moscow,Ivanovo Yuzhny Airport,IWA,RU,POINT (40.938972708101915 56.941138),390,,UUBI,Ivanovo,Gorod Ivanovo,Ivanovo
+KOV,Asia/Almaty,Kokshetau Airport,KOV,KZ,POINT (69.4 53.316666),900,,UACK,Kokshetau,,Aqmola
+KQT,Asia/Dushanbe,Qurghonteppa International Airport,KQT,TJ,POINT (68.86170436808374 37.86674825),1473,,UTDT,Bustonqal'a,,Khatlon
+KRF,Europe/Stockholm,Kramfors Airport,KRF,SE,POINT (17.765907573315225 63.0494837),34,,ESNK,Bollstabruk,Kramfors Kommun,Vaesternorrland
+KRN,Europe/Stockholm,Kiruna Airport,KRN,SE,POINT (20.333082140070225 67.8200558),1508,https://www.swedavia.com/kiruna/,ESNQ,Kiruna,Kiruna Kommun,Norrbotten
+KRK,Europe/Warsaw,J. Paul II International Airport Krakow-Balice,KRK,PL,POINT (19.793743 50.075493),791,http://www.krakowairport.pl/en/,EPKK,Balice,Powiat krakowski,Lesser Poland Voivodeship
+KRO,Asia/Yekaterinburg,Kurgan Airport,KRO,RU,POINT (65.3 55.433334),240,,USUU,Kurgan,,Kurgan
+KRR,Europe/Moscow,Krasnodar International Airport,KRR,RU,POINT (39.18144291163304 45.03371395),118,http://basel.aero/en/krasnodar/,URKK,Pashkovskiy,,Krasnodarskiy
+KRW,Asia/Ashgabat,Turkmanbashi Airport,KRW,TM,POINT (53.083332 40.083332),279,,UTAK,Turkmenbasy,,Balkan
+KSO,Europe/Athens,Aristoteles Airport,KSO,GR,POINT (21.273333 40.450832),2167,,LGKA,Argos Orestiko,Nomos Kastorias,West Macedonia
+KSQ,Asia/Samarkand,Karshi Airport,KSQ,UZ,POINT (65.77531 38.80981),1365,,UTSK,Qarshi,,Qashqadaryo
+KSY,Europe/Istanbul,Kars Airport,KSY,TR,POINT (43.085835 40.551666),5889,,LTCF,Kars,,Kars
+KRP,Europe/Copenhagen,Karup Airport,KRP,DK,POINT (9.123758915387072 56.311227349999996),170,,EKKA,Karup,Viborg Kommune,Central Jutland
+KRS,Europe/Oslo,Kristiansand Airport,KSU,NO,POINT (8.08327172379055 58.20414355),57,http://www.avinor.no/en/airport/kristiansand,ENCN,Justvik,Kristiansand,Vest-Agder
+KSC,Europe/Bratislava,Barca Airport,KSC,SK,POINT (21.239139749265533 48.661434150000005),755,,LZKZ,Kosice,,Kosicky
+KSN,Asia/Almaty,Kostanay Airport,KSN,KZ,POINT (63.549854554025714 53.2046156),595,,UAUU,Kostanay,,Qostanay
+KSU,Europe/Oslo,Kristiansund Airport Kvernberget,KSU,NO,POINT (7.82937981793134 63.1125744),204,https://avinor.no/en/airport/kristiansund-airport/,ENKB,Rensvik,Kristiansund,More og Romsdal
+KSZ,Europe/Moscow,Kotlas Airport,KSZ,RU,POINT (46.70281599725706 61.237540249999995),184,,ULKK,Kotlas,,Arkhangelskaya
+JCU,Africa/Ceuta,Ceuta Heliport,JCU,ES,POINT (-5.338333 35.899166),0,,,Ceuta,Ceuta,Ceuta
+KUN,Europe/Vilnius,Kaunas Airport,KUN,LT,POINT (23.916668 54.9),256,http://www.kaunasair.lt/index.php?lang=2&m=2&p=210,EYKA,Kaunas,Kaunas,Kauno apskritis
+KUT,Asia/Tbilisi,Kutaisi International Airport,KUT,GE,POINT (42.7 42.25),223,,UGKO,Kutaisi,,Imereti
+KVK,Europe/Moscow,Kirovsk Airport,KVK,RU,POINT (33.583332 67.583336),515,http://www.airkirovsk.ru/,ULMK,Kirovsk,,Murmansk
+JED,Asia/Riyadh,King Abdulaziz International Airport,JED,SA,POINT (39.16367476310531 21.6836591),26,http://www.jed-airport.com/,OEJN,Jeddah,,Makkah
+KTT,Europe/Helsinki,Kittila Airport,KTT,FI,POINT (24.8518905 67.6954569),644,http://www.finavia.fi/en/kittila/,EFKT,Kittilae,Tunturi-Lappi,Lapland
+KTW,Europe/Warsaw,Katowice International Airport,KTW,PL,POINT (19.074529251172088 50.469128600000005),995,http://katowice.airport.com,EPKT,Ozarowice,Powiat tarnogorski,Silesian Voivodeship
+KUF,Europe/Samara,Kurumoch International Airport,KUF,RU,POINT (50.15699388903002 53.50575105),477,http://airport.samara.ru/en/,UWWW,Bereza,,Samara
+KUL,Asia/Kuala_Lumpur,Kuala Lumpur International Airport,KUL,MY,POINT (101.7066224803332 2.74476355),69,http://www.klia.com.my,WMKK,Kampung Baharu Nilai,,Negeri Sembilan
+KUO,Europe/Helsinki,Kuopio Airport,KUO,FI,POINT (27.798881769455257 63.00506195),323,https://www.finavia.fi/en/kuopio/,EFKU,Siilinjaervi,Kuopio,Northern Savo
+KUS,America/Godthab,Kulusuk Airport,KUS,GL,POINT (-37.124473406699465 65.57415205000001),117,,BGKK,Tasiilaq,,Sermersooq
+KVA,Europe/Athens,Kavala International Airport,KVA,GR,POINT (24.61461321003228 40.914999300000005),18,,LGKV,Nea Karya,Nomos Kavalas,East Macedonia and Thrace
+KVO,Europe/Belgrade,Morava Airport,KVO,RS,POINT (20.58749071863892 43.818194),686,,LYKV,Kraljevo,Raski Okrug,Central Serbia
+KVX,Europe/Moscow,Kirov Airport,KVX,RU,POINT (49.339953586030674 58.50217025),479,http://www.pobedilovo.com/,USKK,Strizhi,,Kirov
+KYA,Europe/Istanbul,Konya Airport,KYA,TR,POINT (32.57541721017705 37.98569035),3392,http://www.konya.dhmi.gov.tr/havaalanlari/default.aspx?hv=28,LTAN,Asagipinarbasi,,Konya
+KZI,Europe/Athens,Philippos Airport,KZI,GR,POINT (21.841440993464275 40.28699355),2059,,LGKZ,Krokos,Nomos Kozanis,West Macedonia
+KZN,Europe/Moscow,Kazan International Airport,KZN,RU,POINT (49.28551379228139 55.60740975),411,http://www.kazan.aero/en/,UWKD,Stolbishchi,,Tatarstan
+KZO,Asia/Qyzylorda,Kzyl-Orda Airport,KZO,KZ,POINT (65.58855590395623 44.705641299999996),433,,UAOO,Tasboget,,Qyzylorda
+KWI,Asia/Kuwait,Kuwait International Airport,KWI,KW,POINT (47.955110833063436 29.2202789),206,http://www.kuwait-airport.com.kw/Index_e.htm,OKBK,Janub as Surrah,,Al Farwaniyah
+KYZ,Asia/Krasnoyarsk,Kyzyl Airport,KYZ,RU,POINT (94.46667 51.7),2123,,UNKY,Kyzyl,,Tyva
+KZS,Europe/Athens,Kastellorizo Airport,KZS,GR,POINT (29.333332 36.083332),489,,LGKJ,Kalkan,,Antalya
+LAD,Africa/Luanda,Quatro de Fevereiro Airport,LAD,AO,POINT (13.234862 -8.847951),243,,FNLU,Luanda,,Luanda
+JIK,Europe/Athens,Ikaria Airport,JIK,GR,POINT (26.346215400974874 37.6829412),65,,LGIK,Agios Kirykos,Nomos Samou,North Aegean
+LBA,Europe/London,Leeds Bradford International Airport,LBA,GB,POINT (-1.659985 53.86934),681,http://www.lbia.co.uk/,EGNM,Yeadon,City and Borough of Leeds,England
+LAX,America/Los_Angeles,Los Angeles International Airport,LAX,US,POINT (-118.42139298414197 33.94216754999999),125,https://www.flylax.com/,KLAX,El Segundo,Los Angeles County,California
+LBC,Europe/Berlin,Lubeck Blankensee,HAM,DE,POINT (10.712610058244511 53.804942999999994),53,,EDHL,Gross Gronau,,Schleswig-Holstein
+LBD,Asia/Dushanbe,Khujand Airport,LBD,TJ,POINT (69.70003078769972 40.218460300000004),1450,,UTDL,Chkalov,,Viloyati Sughd
+LCA,Asia/Nicosia,Larnaca International Airport,LCA,CY,POINT (33.618511556449484 34.87033995),8,http://www.cyprusairports.com.cy/showpage.php?PageID=2,LCLK,Meneou,,Larnaka
+LCG,Europe/Madrid,A Coruna Airport,LCG,ES,POINT (-8.379608542189715 43.300259499999996),326,http://www.aena.es/csee/Satellite?cid=1048146841342&pagename=subHome&SiteName=LCG&c=Page&Language=EN_GB,LECO,Culleredo,Provincia da Coruna,Galicia
+LCJ,Europe/Warsaw,Lodz Lublinek Airport,LCJ,PL,POINT (19.398333 51.721943),604,,EPLL,Ksawerow,Powiat pabianicki,Lodz Voivodeship
+LDE,Europe/Paris,Tarbes Ossun Lourdes Airport,LDE,FR,POINT (0.003368 43.18651),1260,,LFBT,Juillan,Departement des Hautes-Pyrenees,Midi-Pyrenees
+JMK,Europe/Athens,Mikonos Airport,JMK,GR,POINT (25.347326478108187 37.43499285),357,,LGMK,Mykonos,Nomos Kykladon,South Aegean
+LEI,Europe/Madrid,Almeria Airport,LEI,ES,POINT (-2.3719995931572844 36.84399365),70,http://www.aena.es/csee/Satellite?cid=1048146844127&pagename=subHome&Language=EN_GB&SiteName=LEI&c=Page,LEAM,Retamar,Provincia de Almeria,Andalusia
+LEN,Europe/Madrid,Leon Airport,LEN,ES,POINT (-5.64629 42.59057),3006,,LELN,San Andres del Rabanedo,Provincia de Leon,Castille and Leon
+LEU,Europe/Madrid,Seo de Urgel,LEU,ES,POINT (1.466667 42.416668),2625,http://www10.gencat.net/ptop/AppJava/cat/aerotrans/aerodroms/aerodroms/pirineus.jsp,LESU,Sant Julia de Loria,,Sant Julia de Loria
+LED,Europe/Moscow,Pulkovo Airport,LED,RU,POINT (30.267601113109503 59.801698599999995),78,http://www.pulkovoairport.ru/,ULLI,Dachnoye,,St.-Petersburg
+JNB,Africa/Johannesburg,O.R. Tambo International Airport,JNB,ZA,POINT (28.244977230368022 -26.13601315),5472,https://www.airports.co.za/airports/or-tambo-international-airport/,FAOR,Modderfontein,City of Johannesburg Metropolitan Municipality,Gauteng
+LIN,Europe/Rome,Milano Linate Airport,MIL,IT,POINT (9.277832922158506 45.44420495),353,http://www.sea-aeroportimilano.it/en/,LIML,Novegro-Tregarezzo-San Felice,Citta metropolitana di Milano,Lombardy
+LIG,Europe/Paris,Bellegarde Airport,LIG,FR,POINT (1.176245 45.86218),1300,,LFBL,Couzeix,Departement de la Haute-Vienne,Limousin
+LGW,Europe/London,London Gatwick Airport,LON,GB,POINT (-0.1823116499127204 51.1541082),202,http://www.gatwickairport.com/,EGKK,Horley,Surrey,England
+LHE,Asia/Karachi,Allama Iqbal International Airport,LHE,PK,POINT (74.40099966094238 31.51939965),712,,OPLA,Lahore,,Punjab
+LHR,Europe/London,London Heathrow Airport,LON,GB,POINT (-0.4587800741571181 51.46773895),83,http://www.heathrowairport.com/,EGLL,West Drayton,Greater London,England
+LIL,Europe/Paris,Lille Airport,LIL,FR,POINT (3.105251611858831 50.5681339),157,,LFQQ,Lesquin,Departement du Nord,Nord-Pas-de-Calais
+LIM,America/Lima,Jorge Chavez International Airport,LIM,PE,POINT (-77.11123822674789 -12.02178305),113,http://www.lap.com.pe/,SPJC,Callao,Callao,Callao
+LIS,Europe/Lisbon,Lisbon Portela Airport,LIS,PT,POINT (-9.131900592219496 38.7809542),374,http://www.ana.pt/en-US/Aeroportos/lisboa/Lisboa/Pages/HomeLisboa.aspx,LPPT,Moscavide,Loures,Lisbon
+LLK,Asia/Baku,Lankaran International Airport,LLK,AZ,POINT (48.80560137474302 38.759755999999996),30,,UBBL,Lankaran,,Lankaran
+LJU,Europe/Ljubljana,Ljubljana Joze Pucnik Airport,LJU,SI,POINT (14.463847697380164 46.22247455),1273,http://www.lju-airport.si/,LJLJ,Sencur,,Sencur
+LKL,Europe/Oslo,Banak Airport,LKL,NO,POINT (24.96706388175396 70.06704400000001),25,https://avinor.no/en/airport/lakselv-airport/,ENNA,Lakselv,Porsanger,Finnmark Fylke
+LKN,Europe/Oslo,Leknes Airport,LKN,NO,POINT (13.610591306639233 68.1528581),78,https://avinor.no/en/airport/leknes-airport/,ENLK,Leknes,Vestvagoy,Nordland
+LLA,Europe/Stockholm,Lulea Airport,LLA,SE,POINT (22.116712311166633 65.54783875000001),65,https://www.swedavia.com/lulea/,ESPA,Bergnaset,Lulea Kommun,Norrbotten
+LMP,Europe/Rome,Lampedusa Airport,LMP,IT,POINT (12.62234782535575 35.4985355),70,,LICD,Lampedusa,Agrigento,Sicily
+LNZ,Europe/Vienna,Linz Airport,LNZ,AT,POINT (14.187713380617474 48.23637495),967,http://www.flughafen-linz.at/,LOWL,Horsching,Politischer Bezirk Linz-Land,Upper Austria
+LOS,Africa/Lagos,Murtala Muhammed International Airport,LOS,NG,POINT (3.321178 6.577871),177,http://www.faannigeria.org/nigeria-airport.php?airport=1,DNMM,Oshodi,,Lagos
+LRH,Europe/Paris,Laleu Airport,LRH,FR,POINT (-1.185833 46.180557),68,,LFBH,Nieul-sur-Mer,Departement de la Charente-Maritime,Poitou-Charentes
+LRM,America/Santo_Domingo,La Romana Airport,LRM,DO,POINT (-68.9 18.416668),131,,MDLR,La Romana,,La Romana
+LRS,Europe/Athens,Leros Airport,LRS,GR,POINT (26.783333 37.516666),0,,LGLE,Megalo Chorio,,South Aegean
+LTN,Europe/London,London Luton Airport,LON,GB,POINT (-0.3664573292436831 51.87814035),482,http://www.london-luton.co.uk/en/,EGGW,Luton,Luton,England
+LUX,Europe/Luxembourg,Luxembourg Airport,LUX,LU,POINT (6.209403407206421 49.62637155),1200,http://www.lux-airport.lu/en/,ELLX,Sandweiler,Canton de Luxembourg,Luxembourg
+LWN,Asia/Yerevan,Leninakan Airport,LWN,AM,POINT (43.833332 40.716667),4881,http://www.aviation.am/eng/gorc/aeroport.htm,UDSG,Azatan,,Shirak
+MAH,Europe/Madrid,Menorca Airport,MAH,ES,POINT (4.220607231805899 39.86298645),291,,LEMH,Sant Lluis,Illes Balears,Balearic Islands
+MAN,Europe/London,Manchester Airport,MAN,GB,POINT (-2.273354 53.362907),249,http://www.manchesterairport.co.uk/,EGCC,Ringway,Manchester,England
+MAD,Europe/Madrid,Adolfo Suarez Madrid-Barajas Airport,MAD,ES,POINT (-3.5740806206811313 40.4948384),1955,http://www.aena.es/en/passengers/passengers.html,LEMD,Barajas de Madrid,Provincia de Madrid,Madrid
+ATL,America/New_York,Hartsfield-Jackson Atlanta International Airport,ATL,US,POINT (-84.42927118585675 33.63779875),1049,http://www.atlanta-airport.com/,KATL,,,
+CLT,America/New_York,Charlotte Douglas International Airport,CLT,US,POINT (-80.9457435226013 35.21074145),685,http://www.charlotteairport.com/,KCLT,,,
+IAH,America/Chicago,George Bush Intercontinental Airport,HOU,US,POINT (-95.33298595614491 29.9841416),88,http://www.fly2houston.com/iah,KIAH,,,
+LAS,America/Los_Angeles,McCarran International Airport,LAS,US,POINT (-115.16111989849915 36.0861034),2181,http://www.mccarran.com/,KLAS,,,
+SVQ,Europe/Madrid,Seville Airport,SVQ,ES,POINT (-5.900136 37.423477),144,,LEZL,,,
+VLC,Europe/Madrid,Valencia Airport,VLC,ES,POINT (-0.481209186098332 39.4878647),180,,LEVC,,,
+XRY,Europe/Madrid,Jerez Airport,XRY,ES,POINT (-6.064049514261415 36.74377795),93,,LEJR,,,
+AGP,Europe/Madrid,Malaga Airport,AGP,ES,POINT (-4.499980126161259 36.67876135),52,,LEMG,,,
+ALC,Europe/Madrid,Alicante-Elche Airport,ALC,ES,POINT (-0.5542897 38.2888263),72,http://www.aena.es/csee/Satellite?cid=1049437849176&pagename=subHome&Language=EN_GB&SiteName=ALC&c=Page,LEAL,,,
+BSL,Europe/Zurich,EuroAirport Swiss,EAP,CH,POINT (7.532604 47.59961),862,http://www.euroairport.com/,LFSB,,,
+CDG,Europe/Paris,Charles de Gaulle Airport,PAR,FR,POINT (2.5710819691019156 49.0068908),337,http://www.aeroportsdeparis.fr/,LFPG,,,
+SXB,Europe/Paris,Strasbourg Airport,SXB,FR,POINT (7.625009702296425 48.538652549999995),498,http://www.strasbourg.aeroport.fr/E/index.php,LFST,,,
+TLN,Europe/Paris,Hyeres Airport,TLN,FR,POINT (6.159303 43.09349),7,http://toulon-hyeres.aeroport.fr/,LFTH,,,
+AOK,Europe/Athens,Karpathos Airport,AOK,GR,POINT (27.145333449162123 35.42109615),29,,LGKP,Karpathos,Nomos Dodekanisou,South Aegean
+FOG,Europe/Rome,Gino Lisa,FOG,IT,POINT (15.544367 41.43399),269,,LIBF,,,
+PIX,Atlantic/Azores,Pico Island Airport,PIX,PT,POINT (-28.3 38.466667),2112,,LPPI,,,
+CVU,Atlantic/Azores,Corvo Island (Azores) Airport,CVU,PT,POINT (-31.1 39.7),1778,,LPCR,,,
+PED,Europe/Prague,Pardubice Airport,PED,CZ,POINT (15.738799963989463 50.01305945),711,http://www.airport-pardubice.cz/?lang=en,LKPD,,,
+ETM,Asia/Jerusalem,Ramon Airport,ETH,IL,POINT (35.011417 29.72369),269,,LLER,,,
+FAO,Europe/Lisbon,Faro Airport,FAO,PT,POINT (-7.973911065722614 37.017459599999995),29,http://www.ana.pt/en-US/Aeroportos/algarve/Faro/Pages/HomeFaro.aspx,LPFR,,,
+FLW,Atlantic/Azores,Santa Cruz Airport,FLW,PT,POINT (-31.15 39.466667),383,,LPFL,,,
+SZG,Europe/Vienna,W. A. Mozart Salzburg Airport,SZG,AT,POINT (12.997331 47.791225),1411,http://www.salzburg-airport.com/,LOWS,,,
+BBU,Europe/Bucharest,Baneasa,BUH,RO,POINT (26.090228324484794 44.50029205),278,http://www.baneasa-airport.ro/,LRBS,,,
+LUZ,Europe/Warsaw,Lublin Airport,LUZ,PL,POINT (22.706753771844266 51.2382497),629,,EPLB,,,
+KZR,Europe/Istanbul,Zafer Airport,KZR,TR,POINT (30.13712970523825 39.1090247),3327,,LTBZ,,,
+NOP,Europe/Istanbul,Sinop Airport - Turkey,NOP,TR,POINT (35.06889 42.0175),52,,LTCM,,,
+ADB,Europe/Istanbul,Izmir Adnan Menderes Airport,IZM,TR,POINT (27.15881973653169 38.289593249999996),337,http://www.adnanmenderesairport.com,LTBJ,,,
+AOE,Europe/Istanbul,Anadolu University,ESK,TR,POINT (30.519444 39.81),2595,,LTBY,,,
+GNY,Europe/Istanbul,Sanliurfa GAP Airport,GNY,TR,POINT (38.846943 37.094166),1450,http://gap.dhmi.gov.tr/havaalanlari/home.aspx?hv=36,LTCS,,,
+BTS,Europe/Bratislava,Bratislava Airport,BTS,SK,POINT (17.21349735712755 48.17229025),429,,LZIB,,,
+KIN,America/Jamaica,Norman Manley International Airport,KIN,JM,POINT (-76.78098090118962 17.93556065),10,,MKJP,,,
+NAS,America/Nassau,Lynden Pindling International Airport,NAS,BS,POINT (-77.47012287193701 25.03933675),39,http://www.nas.bs/,MYNN,,,
+SHJ,Asia/Dubai,Sharjah International Airport,SHJ,AE,POINT (55.5137442 25.3401476),49,,OMSJ,,,
+SLL,Asia/Muscat,Salalah International Airport,SLL,OM,POINT (54.088312622997904 17.04651015),114,http://www.dgcam.gov.om/str/airsalah.htm,OOSA,,,
+AUH,Asia/Dubai,Abu Dhabi International Airport,AUH,AE,POINT (54.641976680103 24.43189915),55,http://www.abudhabiairport.ae/,OMAA,,,
+DWC,Asia/Dubai,Dubai World Central - Al Maktoum International Airport,DXB,AE,POINT (55.175278 24.918056),104,,OMDW,,,
+DXB,Asia/Dubai,Dubai Airport,DXB,AE,POINT (55.352917 25.248665),39,http://www.dubaiairport.com/dia/english/home/,OMDB,,,
+ANC,America/Anchorage,Ted Stevens Anchorage International Airport,ANC,US,POINT (-149.99789189730433 61.18103525),62,,PANC,,,
+ICN,Asia/Seoul,Incheon International Airport,SEL,KR,POINT (126.44164409450852 37.4634169),55,,RKSI,,,
+MAO,America/Manaus,Eduardo Gomes International Airport,MAO,BR,POINT (-60.04575303314657 -3.03553825),259,https://www4.infraero.gov.br/aeroportos/aeroporto-internacional-de-manaus-eduardo-gomes/,SBEG,,,
+SCL,America/Santiago,Arturo Merino Benitez Airport,SCL,CL,POINT (-70.79382 -33.397175),1610,http://www.aeropuertosantiago.cl/ingles/index.php,SCEL,,,
+BGI,America/Barbados,Grantley Adams International Airport,BGI,BB,POINT (-59.48794597973022 13.077278799999998),167,http://www.gaia.bb/content/about-gaia-inc,TBPB,,,
+AUA,America/Aruba,Reina Beatrix International Airport,AUA,AW,POINT (-70.013885 12.502222),36,,TNCA,Oranjestad,,
+BDA,Atlantic/Bermuda,L.F. Wade International Airport,BDA,BM,POINT (-64.66575513844553 32.3616236),19,http://www.bermudaairport.com/,TXKF,,,
+AAQ,Europe/Moscow,Anapa Airport,AAQ,RU,POINT (37.34498313723325 45.00265265),137,http://basel.aero/en/anapa/,URKA,Anapa,,Krasnodarskiy
+ULV,Europe/Samara,Baratayevka,ULY,RU,POINT (48.22490186377723 54.269227099999995),463,,UWLL,,,
+HRI,Asia/Colombo,Mattala Rajapaksa International Airport,HRI,LK,POINT (81.1225232733857 6.28627825),137,http://www.mria.lk/,VCRI,,,
+KTM,Asia/Kathmandu,Tribhuvan International Airport,KTM,NP,POINT (85.3582197389141 27.6939119),4390,http://www.tiairport.com.np/index.php,VNKT,,,
+BKK,Asia/Bangkok,Suvarnabhumi Airport,BKK,TH,POINT (100.74858027718852 13.68187665),29,,VTBS,Lat Krabang,,Bangkok
+HKT,Asia/Bangkok,Phuket International Airport,HKT,TH,POINT (98.30581527719204 8.11013195),29,,VTSP,,,
+PEK,Asia/Shanghai,Beijing Capital International Airport,BJS,CN,POINT (116.5942601992765 40.079155549999996),55,http://en.bcia.com.cn/,ZBAA,,,
+CAN,Asia/Shanghai,Guangzhou Baiyun International Airport,CAN,CN,POINT (113.3015079267467 23.3931854),39,http://www.baiyunairport.com/english/index.jsp,ZGGG,,,
+CSX,Asia/Shanghai,Changsha Huanghua Airport,CSX,CN,POINT (113.21991433924589 28.190666049999997),45,,ZGHA,,,
+SYX,Asia/Shanghai,Sanya Phoenix International Airport,SYX,CN,POINT (109.4125578036077 18.30441145),92,,ZJSY,,,
+CGO,Asia/Shanghai,Zhengzhou Xinzheng Airport,CGO,CN,POINT (113.84801423633316 34.5270534),475,,ZHCC,,,
+HAK,Asia/Shanghai,Haikou Airport,HAK,CN,POINT (110.45927325175722 19.9442567),88,,ZJHK,,,
+WUH,Asia/Shanghai,Wuhan Tianhe International Airport,WUH,CN,POINT (114.21236810445089 30.77382425),78,http://www.whairport.com/,ZHHH,,,
+TAO,Asia/Shanghai,Qingdao Liuting International Airport,TAO,CN,POINT (120.37679264563059 36.26799135),33,,ZSQD,,,
+HGH,Asia/Shanghai,Hangzhou Xiaoshan International Airport,HGH,CN,POINT (120.42912444938366 30.2368729),26,http://www.hzairport.com/,ZSHC,,,
+URC,Asia/Shanghai,Urumqi Diwopu International Airport,URC,CN,POINT (87.46801888787405 43.903818349999995),2125,,ZWWW,,,
+MCO,America/New_York,Orlando International Airport,ORL,US,POINT (-81.30944309752753 28.412903550000003),82,http://www.orlandoairports.net/,KMCO,Taft,Orange County,Florida
+MJT,Europe/Athens,Mytilene International Airport,MJT,GR,POINT (26.599060222770895 39.057918),26,,LGMT,Vareia,Nomos Lesvou,North Aegean
+MJZ,Asia/Yakutsk,Mirnyj Airport,MJZ,RU,POINT (114.03333 62.533333),1243,,UERR,Mirny,,Sakha
+MLA,Europe/Malta,Malta International Airport,MLA,MT,POINT (14.492295178989536 35.84739655),183,http://www.maltairport.com/en/home.htm,LMML,Luqa,,Luqa
+MLX,Europe/Istanbul,Malatya Airport,MLX,TR,POINT (38.253613 38.354443),3008,,LTAT,Yesilyurt,,Malatya
+MQF,Asia/Yekaterinburg,Magnitogorsk Airport,MQF,RU,POINT (59.066666 53.45),1279,,USCM,Magnitogorsk,Gorod Magnitogorsk,Chelyabinsk
+MQM,Europe/Istanbul,Mardin Airport,MQM,TR,POINT (40.630733428599925 37.2224305),1643,,LTCR,Kiziltepe,,Mardin
+MQN,Europe/Oslo,Mo i Rana Airport,MQN,NO,POINT (14.301861576067283 66.36408109999999),173,https://avinor.no/en/airport/mo-i-rana-airport/,ENRA,Mo i Rana,Rana,Nordland
+MRS,Europe/Paris,Marseille Provence Airport,MRS,FR,POINT (5.222137 43.44178),55,http://www.marseille.aeroport.fr,LFML,Saint-Victoret,Departement des Bouches-du-Rhone,Provence-Alpes-Cote d'Azur
+MRU,Indian/Mauritius,Sir Seewoosagur Ramgoolam International Airport,MRU,MU,POINT (57.684949281775644 -20.4325615),104,http://aml.mru.aero/,FIMP,Plaine Magnien,,Grand Port
+MRV,Europe/Moscow,Mineralnye Vody Airport,MRV,RU,POINT (43.081651070827434 44.22621995),1059,,URMM,Andzhiyevskiy,,Stavropol'skiy
+MUH,Africa/Cairo,Mersa Matruh,MUH,EG,POINT (27.2265777423804 31.3168929),91,,HEMM,Mersa Matruh,,Muhafazat Matruh
+MTY,America/Monterrey,Gen Mariano Escobedo Airport,MTY,MX,POINT (-100.114395 25.77657),1286,,MMMY,Ladrillera (Entronque Pesqueria),Pesqueria,Nuevo Leon
+MUC,Europe/Berlin,Franz Josef Strauss Airport,MUC,DE,POINT (11.790143 48.353004),1486,http://www.munich-airport.com/,EDDM,Hallbergmoos,Upper Bavaria,Bavaria
+NAL,Europe/Moscow,Nalchik Airport,NAL,RU,POINT (43.7 43.533333),1210,,URMN,Nartan,,Kabardino-Balkariya
+NGB,Asia/Shanghai,Ningbo Airport,NGB,CN,POINT (121.45840490871828 29.8261878),32,,ZSNB,Gulin,,Zhejiang Sheng
+NGO,Asia/Tokyo,Chubu Centrair International Airport,NGO,JP,POINT (136.81136334974985 34.858719699999995),29,,RJGG,Tokoname,,Aichi
+NMA,Asia/Tashkent,Namangan Airport,NMA,UZ,POINT (71.56264283498558 40.98413205),1555,,UTFN,Namangan Shahri,,Namangan
+NKT,Europe/Istanbul,Shirnak,NKT,TR,POINT (42.06 37.363889),2030,,LTCV,Tililan,,Sirnak
+NKC,Africa/Nouakchott,Nouakchott International Airport,NKC,MR,POINT (-15.947778345835808 18.0960415),42,,GQNO,Nouakchott,,Nouakchott
+NNM,Europe/Moscow,Naryan-Mar Airport,NNM,RU,POINT (53.088479998003734 67.6366017),45,,ULAM,Iskateley,,Nenetskiy Avtonomnyy Okrug
+NOJ,Asia/Yekaterinburg,Nojabrxsk Airport,NOJ,RU,POINT (75.29459 63.17673),400,,USRO,Noyabrsk,,Yamalo-Nenetskiy Avtonomnyy Okrug
+NOZ,Asia/Novokuznetsk,Novokuznetsk Airport,NOZ,RU,POINT (87.166664 53.75),692,,UNWW,Novokuznetsk,,Kemerovo
+NSK,Asia/Krasnoyarsk,Noril'sk Airport,NSK,RU,POINT (87.31467521266606 69.3087924),547,,UOOO,Kayyerkan,,Krasnoyarskiy
+NUE,Europe/Berlin,Nuremberg Airport,NUE,DE,POINT (11.078106331160273 49.49826845),977,https://www.airport-nuernberg.de/english,EDDN,Nuernberg,Regierungsbezirk Mittelfranken,Bavaria
+NUM,Asia/Riyadh,Neom Airport,NUM,SA,POINT (35.29143328972205 27.92758955),22,,OENN,Duba,,Mintaqat Tabuk
+NUX,Asia/Yekaterinburg,Novy Urengoy Airport,NUX,RU,POINT (76.5260642832238 66.06984804999999),144,,USMU,Novyy Urengoy,,Yamalo-Nenetskiy Avtonomnyy Okrug
+NVI,Asia/Samarkand,Navoi Airport,NVI,UZ,POINT (65.159164 40.115),1099,,UTSA,Konimex,,Navoiy
+ODB,Europe/Madrid,Cordoba,ODB,ES,POINT (-4.84662521007113 37.84333905),295,http://www.aena.es/csee/Satellite?cid=1046972065602&pagename=subHome&Language=EN_GB&SiteName=ODB&c=Page,LEBA,Villarrubia,Province of Cordoba,Andalusia
+OER,Europe/Stockholm,Ornskoldsvik Airport,OER,SE,POINT (18.99366 63.4098521),357,,ESNO,Husum,OErnskoeldsviks Kommun,Vaesternorrland
+OPO,Europe/Lisbon,Porto Airport,OPO,PT,POINT (-8.681037254488 41.248830350000006),114,http://www.ana.pt/en-US/Aeroportos/porto/Porto/Pages/Homepage-Porto.aspx,LPPR,Santa Cruz do Bispo,Matosinhos,Porto
+ORB,Europe/Stockholm,Orebro-Bofors Airport,ORB,SE,POINT (15.047543 59.225758),173,,ESOE,Vintrosa,Orebro Kommun,OErebro
+ORD,America/Chicago,O'Hare International Airport,CHI,US,POINT (-87.90917584851792 41.97795725),639,https://www.flychicago.com/ohare/home/pages/default.aspx,KORD,Rosemont,Cook County,Illinois
+ORK,Europe/Dublin,Cork Airport,ORK,IE,POINT (-8.493798524458427 51.84173815),472,http://www.corkairport.com/,EICK,Cork,County Cork,Munster
+ORY,Europe/Paris,Paris Orly Airport,PAR,FR,POINT (2.35572229362018 48.748477050000005),301,http://www.adp.fr,LFPO,Paray-Vieille-Poste,Departement de l'Essonne,Ile-de-France
+OSW,Asia/Yekaterinburg,Orsk Airport,OSW,RU,POINT (58.566666 51.2),652,,UWOR,Orsk,,Orenburg
+OSY,Europe/Oslo,Namsos Airport,OSY,NO,POINT (11.577900229729934 64.47214034999999),19,https://avinor.no/en/airport/namsos-airport/,ENNM,Namsos,Namsos,Nord-Trondelag
+OTP,Europe/Bucharest,Bucharest Henri Coanda International Airport,BUH,RO,POINT (26.077063 44.571156),318,http://www.bucharestairports.ro/en/,LROP,Otopeni,Comuna Otopeni,Ilfov
+OXB,Africa/Bissau,Osvaldo Vieira Airport,OXB,GW,POINT (-15.657222 11.888889),127,,GGOV,Bissau,,Bissau
+PDV,Europe/Sofia,Plovdiv Airport,PDV,BG,POINT (24.716667 42.3),629,http://www.plovdivairport.com/,LBPD,Kaloyanovo,Obshtina Kaloyanovo,Plovdiv
+PEE,Asia/Yekaterinburg,Perm International Airport,PEE,RU,POINT (56.01918 57.920025),377,http://www.aviaperm.ru/,USPP,Kultayevo,,Perm
+PEG,Europe/Rome,Sant Egidio Airport,PEG,IT,POINT (12.366667 43.13333),1299,http://www.airport.umbria.it/,LIRZ,Perugia,Provincia di Perugia,Umbria
+PGF,Europe/Paris,Llabanere Airport,PGF,FR,POINT (2.868183 42.741016),124,,LFMP,Peyrestortes,Departement des Pyrenees-Orientales,Languedoc-Roussillon
+PIK,Europe/London,Glasgow Prestwick Airport,GLA,GB,POINT (-4.577596602973978 55.50230535),49,http://www.glasgowprestwick.com/,EGPK,Prestwick,South Ayrshire,Scotland
+PIT,America/New_York,Pittsburgh International Airport,PIT,US,POINT (-80.23702448873742 40.49178275),1125,http://www.pitairport.com,KPIT,Carnot-Moon,Allegheny County,Pennsylvania
+PIS,Europe/Paris,Poitiers-Biard Airport,PIS,FR,POINT (0.306389 46.58611),324,,LFBI,Biard,Departement de la Vienne,Poitou-Charentes
+PKV,Europe/Moscow,Pskov Airport,PKV,RU,POINT (28.3 57.816666),141,,ULOO,Pskov,,Pskov
+PKX,Asia/Shanghai,Beijing Daxing International Airport,BJS,CN,POINT (116.41231485294932 39.49734235),68,,ZBAD,Lixian,,Beijing
+PLQ,Europe/Vilnius,Palanga International Airport,PLQ,LT,POINT (21.094675861557334 55.972598899999994),32,http://www.palanga-airport.lt/,EYPA,Palanga,Klaipeda,Klaipedos apskritis
+PLX,Asia/Almaty,Semipalatinsk Airport,PLX,KZ,POINT (80.23222798253937 50.34996445),734,,UASS,Semey,,East Kazakhstan
+PMF,Europe/Rome,Parma Airport,MIL,IT,POINT (10.296814771033567 44.82609055),88,,LIMP,Parma,Provincia di Parma,Emilia-Romagna
+PMO,Europe/Rome,Falcone-Borsellino Airport,PMO,IT,POINT (13.104779 38.186523),39,http://www.gesap.it/index.php,LICJ,Cinisi,Palermo,Sicily
+PNA,Europe/Madrid,Pamplona Airport,PNA,ES,POINT (-1.6405366491380857 42.7684468),1459,,LEPP,Beriain,Provincia de Navarra,Navarre
+POP,America/Santo_Domingo,La Union Airport,POP,DO,POINT (-70.56315 19.754942),59,,MDPP,Puerto Plata,Puerto Plata,Puerto Plata
+PRG,Europe/Prague,Vaclav Havel Airport Prague,PRG,CZ,POINT (14.27056489323675 50.1020451),1181,http://www.prg.aero,LKPR,Hostivice,,Central Bohemia
+PRN,Europe/Belgrade,Pristina International Airport,PRN,XK,POINT (21.032371075473243 42.57643955),1758,http://www.airportpristina.com/,BKPR,Glanica,Komuna e Gracanices,Pristina
+PUY,Europe/Zagreb,Pula Airport,PUY,HR,POINT (13.918971947969927 44.89567215),154,,LDPL,Galizana,,Istarska
+QRO,America/Mexico_City,Queretaro Intercontinental Airport,QRO,MX,POINT (-100.38333 20.6),6023,http://www.aiq.com.mx/,MMQT,Santiago de Queretaro,Queretaro,Queretaro
+QSF,Africa/Algiers,Setif Airport,QSF,DZ,POINT (5.325335614861902 36.18053795),3297,http://www.egsa-constantine.dz/,DAAS,Ain Arnat,,Setif
+QSR,Europe/Rome,Pontecagnano,QSR,IT,POINT (14.911103145423613 40.61887125),98,http://www.aeroportosalerno.it/,LIRI,Pratole,Provincia di Salerno,Campania
+REG,Europe/Rome,Tito Menniti Airport,REG,IT,POINT (15.650833 38.07528),68,,LICR,Reggio Calabria,Provincia di Reggio Calabria,Calabria
+REN,Asia/Yekaterinburg,Orenburg Airport,REN,RU,POINT (55.45557495440096 51.7957696),390,http://www.airoport.orenair.ru/,UWOO,Nezhinka,,Orenburg
+RET,Europe/Oslo,Stolport Airport,RET,NO,POINT (12.083333 67.48333),0,https://avinor.no/en/airport/rost-airport/,ENRS,Rost,Rost,Nordland
+REU,Europe/Madrid,Reus Airport,REU,ES,POINT (1.1574354225597268 41.1464121),219,,LERS,Vila-seca,Provincia de Tarragona,Catalonia
+RIX,Europe/Riga,Riga International Airport,RIX,LV,POINT (23.97264338931523 56.922239649999995),39,http://www.riga-airport.com/,EVRA,Pinki,,Babite
+RMF,Africa/Cairo,Marsa Alam International Airport,RMF,EG,POINT (34.586226362149766 25.5566869),209,http://www.marsa-alam-airport.com,HEMA,Marsa Alam,,Red Sea
+RMU,Europe/Madrid,Corvera International,RMU,ES,POINT (-1.125 37.803),620,,LEMI,Fuente-Alamo de Murcia,Murcia,Murcia
+RSW,America/New_York,Southwest Florida International Airport,FMY,US,POINT (-81.75880562612211 26.53294975),32,http://www.flylcpa.com/,KRSW,Gateway,Lee County,Florida
+RTM,Europe/Amsterdam,Rotterdam The Hague Airport,RTM,NL,POINT (4.439731915265206 51.95633585),32,,EHRD,Delfshaven,Gemeente Rotterdam,South Holland
+SBZ,Europe/Bucharest,Sibiu Airport,SBZ,RO,POINT (24.08663457694282 45.787050300000004),1440,http://www.sibiuairport.ro/,LRSB,Sura Mica,Comuna Sura Mica,Sibiu
+SDN,Europe/Oslo,Sandane Airport,SDN,NO,POINT (6.216667 61.766666),200,https://avinor.no/en/airport/sandane-airport/,ENSD,Sandane,Gloppen,Sogn og Fjordane
+SFJ,America/Godthab,Kangerlussuaq Airport,SFJ,GL,POINT (-50.70745791678873 67.01133010000001),127,,BGSF,Qasigiannguit,,Qaasuitsup
+SFO,America/Los_Angeles,San Francisco International Airport,SFO,US,POINT (-122.38407160781362 37.622451999999996),26,http://www.flysfo.com/,KSFO,Millbrae,San Mateo County,California
+SFT,Europe/Stockholm,Skelleftea Airport,SFT,SE,POINT (21.0699419 64.6246447),118,,ESNS,Soedra Bergsbyn,Skelleftea Kommun,Vaesterbotten
+SHE,Asia/Shanghai,Shenyang Taoxian International Airport,SHE,CN,POINT (123.426926 41.861084),144,,ZYTX,Shenyang,Shenyang Shi,Liaoning
+SIP,Europe/Simferopol,Simferopol International Airport,SIP,KX,POINT (33.97007140630278 45.039428650000005),518,http://www.airport.crimea.ua/,,Rodnykove,Simferopol's'kyy Rayon,Crimea
+SJJ,Europe/Sarajevo,Sarajevo International Airport,SJJ,BA,POINT (18.333154918143215 43.8253475),1673,http://www.sarajevo-airport.ba/,LQSA,Sarajevo,Kanton Sarajevo,Federation of Bosnia and Herzegovina
+SJO,America/Costa_Rica,Juan Santamaria International Airport,SJO,CR,POINT (-84.21152052685673 9.993411550000001),2962,,MROC,Alajuela,,Alajuela
+SJD,America/Mazatlan,Los Cabos International Airport,SJD,MX,POINT (-109.71801287922258 23.1451694),295,http://loscabos.aeropuertosgap.com.mx/index.php?lang=eng,MMSD,Las Veredas,Los Cabos,Baja California Sur
+SLC,America/Denver,Salt Lake City International Airport,SLC,US,POINT (-111.97989846185591 40.790066100000004),4209,http://www.slcairport.com ,KSLC,Salt Lake City,Salt Lake County,Utah
+SLM,Europe/Madrid,Matacan Airport,SLM,ES,POINT (-5.65 40.966667),2614,,LESA,Salamanca,Provincia de Salamanca,Castille and Leon
+SNN,Europe/Dublin,Shannon Airport,SNN,IE,POINT (-8.920721565103284 52.69960575),19,http://www.shannonairport.com/,EINN,Shannon,An Clar,Munster
+SOU,Europe/London,Southampton Airport,SOU,GB,POINT (-1.361318 50.950726),55,http://www.southamptonairport.com/,EGHI,Eastleigh,Hampshire,England
+SPC,Atlantic/Canary,La Palma Airport,SPC,ES,POINT (-17.755484706917592 28.626975700000003),32,,GCLA,Mazo,Provincia de Santa Cruz de Tenerife,Canary Islands
+STI,America/Santo_Domingo,Cibao International Airport,STI,DO,POINT (-70.60372192260436 19.405476),554,,MDST,Licey al Medio,,Santiago
+SXM,America/Lower_Princes,Princess Juliana International Airport,SXM,SX,POINT (-63.11185168371077 18.04087385),16,,TNCM,Marigot,,
+SYY,Europe/London,Stornoway Airport,SYY,GB,POINT (-6.32651344733495 58.2143799),26,http://www.hial.co.uk/stornoway-airport.html,EGPO,Stornoway,Eilean Siar,Scotland
+SYZ,Asia/Tehran,Shiraz International Airport,SYZ,IR,POINT (52.580523125907916 29.5424396),4927,http://shirazairport.ir/,OISS,Shiraz,,Fars
+SZY,Europe/Warsaw,Olsztyn-Mazury Airport,SZY,PL,POINT (20.938334 52.43611),463,http://mazuryairport.pl/,EPSY,Michalow-Reginow,Powiat legionowski,Masovian Voivodeship
+TAT,Europe/Bratislava,Poprad/Tatry Airport,TAT,SK,POINT (20.24725741197063 49.07121425),2356,,LZTT,Svit,Okres Poprad,Presovsky
+TAS,Asia/Tashkent,Yuzhny Airport,TAS,UZ,POINT (69.28560672931962 41.25992855),1417,,UTTT,Tashkent,,Toshkent Shahri
+TAY,Europe/Tallinn,Tartu Airport,TAY,EE,POINT (26.69296862697855 58.30867755),219,,EETU,Ulenurme,UElenurme vald,Tartu
+TBW,Europe/Moscow,Tambov Donskoye Airport,TBW,RU,POINT (41.433334 52.716667),413,,UUOT,Tambov,,Tambov
+TEQ,Europe/Istanbul,Corlu,TEQ,TR,POINT (27.5 40.966667),574,,LTBU,Tekirdag,,Tekirdag
+TFN,Atlantic/Canary,Tenerife North Airport,TCI,ES,POINT (-16.34122474502233 28.48275745),2076,,GCXO,La Laguna,Provincia de Santa Cruz de Tenerife,Canary Islands
+TFS,Atlantic/Canary,Tenerife South Airport,TCI,ES,POINT (-16.57271529967347 28.046054650000002),209,,GCTS,San Isidro,Provincia de Santa Cruz de Tenerife,Canary Islands
+TGD,Europe/Podgorica,Podgorica Airport,TGD,ME,POINT (19.25007158353284 42.3605703),141,http://www.montenegroairports.com/?menu=2,LYPG,Mojanovici,,
+TGM,Europe/Bucharest,Transilvania,TGM,RO,POINT (24.533333 46.533333),963,,LRTM,Sancraiu de Mures,Comuna Sancraiu de Mures,Mures
+TFU,Asia/Chongqing,Chengdu Tianfu International Airport,TFU,CN,POINT (104.44626140754374 30.302939549999998),1444,,ZUTF,Jiancheng,,Sichuan
+TIA,Europe/Tirane,Tirana International Airport,TIA,AL,POINT (19.71328 41.419132),126,http://www.tirana-airport.com/,LATI,Preze,Rrethi i Tiranes,Tirane
+TIF,Asia/Riyadh,Taif Airport,TIF,SA,POINT (40.539456606786985 21.4854494),4848,,OETF,Ta'if,,Makkah
+TJU,Asia/Dushanbe,Kulyab Airport,TJU,TJ,POINT (69.80666 37.988335),2293,,UTDK,Kulob,,Khatlon
+TLL,Europe/Tallinn,Tallinn Airport,TLL,EE,POINT (24.836840478778107 59.414388),131,http://www.tallinn-airport.ee/eng,EETN,Tallinn,Tallinna linn,Harju
+TLS,Europe/Paris,Toulouse-Blagnac Airport,TLS,FR,POINT (1.3580811802322725 43.64332175),499,http://www.toulouse.aeroport.fr/,LFBO,Blagnac,Departement de la Haute-Garonne,Midi-Pyrenees
+TKU,Europe/Helsinki,Turku Airport,TKU,FI,POINT (22.26333725991195 60.5133902),161,https://www.finavia.fi/en/turku/,EFTU,Turku,Turku,Varsinais-Suomi
+TLM,Africa/Algiers,Zenata Airport,TLM,DZ,POINT (-1.4558047297278263 35.0127915),814,,DAON,Remchi,,Tlemcen
+TLV,Asia/Jerusalem,Ben Gurion International Airport,TLV,IL,POINT (34.88091934223253 32.0027142),135,http://www.iaa.gov.il/Rashat/en-US/Airports/BenGurion/,LLBG,Kefar Habad,,Central District
+TMJ,Asia/Samarkand,Termez Airport,TMJ,UZ,POINT (67.31165927426764 37.285766100000004),1027,,UTST,Tirmiz,,Surxondaryo
+TMP,Europe/Helsinki,Tampere-Pirkkala Airport,TMP,FI,POINT (23.608124582625788 61.41482),390,https://www.finavia.fi/en/tampere-pirkkala/,EFTP,Pirkkala,Tampere,Pirkanmaa
+TMS,Africa/Sao_Tome,Sao Tome Island Airport,TMS,ST,POINT (6.725 0.378333),33,,FPST,Sao Tome,,Sao Tome Island
+TOE,Africa/Tunis,Tozeur Airport,TOE,TN,POINT (8.098227764127163 33.93710375),287,,DTTZ,Tozeur,,Tawzar
+TNR,Indian/Antananarivo,Antananarivo Airport,TNR,MG,POINT (47.47503 -18.799631),4198,,FMMI,Antananarivo,,Analamanga
+TOF,Asia/Novokuznetsk,Tomsk Airport,TOF,RU,POINT (84.96667 56.5),597,http://www.tomskairport.ru,UNTT,Tomsk,Tomskiy Rayon,Tomsk
+TOS,Europe/Oslo,Tromso/Langnes Airport,TOS,NO,POINT (18.91540972267273 69.68179375),31,http://www.avinor.no/en/airport/tromso,ENTC,Tromso,Tromso,Troms
+TPA,America/New_York,Tampa International Airport,TPA,US,POINT (-82.5349276153517 27.9791649),26,http://www.tampaairport.com,KTPA,Egypt Lake-Leto,Hillsborough County,Florida
+TPE,Asia/Taipei,Taiwan Taoyuan International Airport,TPE,TW,POINT (121.23459767526805 25.079317449999998),106,http://www.taoyuan-airport.com/,RCTP,Taoyuan City,,Taiwan
+TPS,Europe/Rome,Trapani-Birgi Airport,TPS,IT,POINT (12.492621862041094 37.913008950000005),25,,LICT,Marsala,Trapani,Sicily
+TRE,Europe/London,Tiree Airport,TRE,GB,POINT (-6.871612898428247 56.500386899999995),38,http://www.hial.co.uk/tiree-airport.html,EGPU,Barra,Eilean Siar,Scotland
+TRF,Europe/Oslo,Torp Sandefjord Airport,OSL,NO,POINT (10.251807 59.178085),286,,ENTO,Sandefjord,Sandefjord,Vestfold
+TUF,Europe/Paris,Val de Loire Airport,TUF,FR,POINT (0.7275 47.428333),357,http://www.tours.aeroport.fr/index_en.php,LFOT,Parcay-Meslay,Departement d'Indre-et-Loire,Centre
+TZL,Europe/Sarajevo,Tuzla International Airport,TZL,BA,POINT (18.709167 44.40972),784,http://www.tuzla-airport.ba/,LQTZ,Svojat,,
+UAK,America/Godthab,Narsarsuaq Airport,UAK,GL,POINT (-45.316666 61.166668),112,,BGBW,Narsaq,,Kujalleq
+UBN,Asia/Ulaanbaatar,New Ulaanbaatar International Airport,UBN,MN,POINT (106.818889 47.65),4482,,ZMCK,Zuunmod,,Central Aimak
+UCT,Europe/Moscow,Ukhta Airport,UCT,RU,POINT (53.80787502884279 63.56549785),482,,UUYH,Sosnogorsk,,Komi Republic
+UIO,America/Guayaquil,Mariscal Sucre International Airport,UIO,EC,POINT (-78.49053 -0.145528),7841,,SEQM,Quito,,Pichincha
+URA,Asia/Oral,Uralsk Airport,URA,KZ,POINT (51.541522050576205 51.15188705),125,,UARR,Oral,,Batys Qazaqstan
+URE,Europe/Tallinn,Kuressaare Airport,URE,EE,POINT (22.50913324606583 58.2345785),14,http://www.eeke.ee/,EEKE,Kuressaare,Kuressaare linn,Saare
+UUS,Asia/Srednekolymsk,Yuzhno-Sakhalinsk Airport,UUS,RU,POINT (142.75 46.966667),239,http://www.airportus.ru/,UHSS,Yuzhno-Sakhalinsk,,Sakhalin
+USK,Europe/Moscow,Usinsk Airport,USK,RU,POINT (57.4 65.95),262,,UUYS,Usinsk,,Komi Republic
+UUA,Europe/Moscow,Bugulma Airport,UUA,RU,POINT (52.79764179905476 54.63757215),991,,UWKB,Bugul'ma,Bugul'minskiy Rayon,Tatarstan
+UUD,Asia/Irkutsk,Ulan-Ude Airport,UUD,RU,POINT (107.44900751452916 51.80990495),1690,,UIUU,Zarechnyy,,Respublika Buryatiya
+VAA,Europe/Helsinki,Vaasa Airport,VAA,FI,POINT (21.7641844 63.0449579),29,http://www.finavia.fi/en/vaasa/,EFVA,Ristinummi,Vaasa,Ostrobothnia
+VLO,America/Los_Angeles,Stolport,VLO,US,POINT (-122.23333 38.11667),88,,,Vallejo,Solano County,California
+VRA,America/Havana,Juan Gualberto Gomez Airport,VRA,CU,POINT (-81.43694 23.039896),200,,MUVR,Matanzas,,Matanzas
+VRY,Europe/Oslo,Stolport (Not operational),VRY,NO,POINT (12.683333 67.666664),16,,,Sorland,Vaeroy,Nordland
+WAW,Europe/Warsaw,Frederic Chopin Airport,WAW,PL,POINT (20.97329 52.170906),396,http://www.lotnisko-chopina.pl/?lang=en,EPWA,Wlochy,Warszawa,Masovian Voivodeship
+WNZ,Asia/Shanghai,Wenzhou Longwan International Airport,WNZ,CN,POINT (120.84686367619172 27.908789300000002),32,,ZSWZ,Qidu,,Zhejiang Sheng
+XCR,Europe/Paris,Chalons Vatry Airport,PAR,FR,POINT (4.201111 48.767776),538,,LFOK,Mailly-le-Camp,Departement de l'Aube,Champagne-Ardenne
+XPL,America/Tegucigalpa,Coronel Enrique Soto Cano AB,XPL,HN,POINT (-87.61667 14.416667),2024,,MHSC,Comayagua,,Comayagua
+YEI,Europe/Istanbul,Yenisehir Airport,YEI,TR,POINT (29.56209181082114 40.25584005),764,,LTBR,Hamzabey,,Bursa
+YEG,America/Edmonton,Edmonton International Airport,YEA,CA,POINT (-113.5838087 53.3072596),2373,http://www.edmontonairports.com/,CYEG,Leduc,,Alberta
+YHZ,America/Halifax,Halifax Stanfield International Airport,YHZ,CA,POINT (-63.512633 44.8767923),477,http://www.hiaa.ca/,CYHZ,Cole Harbour,,Nova Scotia
+YIN,Asia/Shanghai,Yining Airport,YIN,CN,POINT (81.32869644640027 43.9564347),0,,ZWYN,Dadamtu,,Xinjiang Uygur Zizhiqu
+YKO,Europe/Istanbul,Hakkari–Yüksekova Airport,YKO,TR,POINT (44.23310235139638 37.551828900000004),6400,,LTCW,Yuksekova,,Hakkari
+YKS,Asia/Yakutsk,Yakutsk Airport,YKS,RU,POINT (129.76969577334057 62.091462500000006),325,,UEEE,Markha,,Sakha
+YNB,Asia/Riyadh,Yanbu Airport,YNB,SA,POINT (38.0626738365901 24.148030149999997),26,https://gaca.gov.sa/web/en-gb/airport/prince-abdulmohsin-bin-abdulaziz-airport,OEYN,Yanbu` al Bahr,,Al Madinah al Munawwarah
+YQB,America/Montreal,Quebec City Jean Lesage International Airport,YQB,CA,POINT (-71.38577821056776 46.792174849999995),244,http://www.aeroportdequebec.com/,CYQB,L'Ancienne-Lorette,,Quebec
+YUL,America/Montreal,Montreal-Pierre Elliott Trudeau International Airport,YMQ,CA,POINT (-73.74257166095532 45.46873715),118,http://www.admtl.com/passager/Home.aspx,CYUL,Dorval,,Quebec
+YVR,America/Vancouver,Vancouver International Airport,YVR,CA,POINT (-123.17986424460963 49.193044),14,http://www.yvr.ca/,CYVR,Richmond,,British Columbia
+YYC,America/Edmonton,Calgary International Airport,YYC,CA,POINT (-114.01057234296194 51.120751),3557,http://www.calgaryairport.com/,CYYC,Calgary,,Alberta
+YYZ,America/Toronto,Pearson International Airport,YTO,CA,POINT (-79.61146 43.681583),569,http://www.gtaa.com/,CYYZ,Etobicoke,,Ontario
+YYT,America/St_Johns,St. John's International Airport,YYT,CA,POINT (-52.74791992027517 47.619738299999995),461,http://www.stjohnsairport.com/,CYYT,Torbay,,Newfoundland and Labrador
+ZAZ,Europe/Madrid,Zaragoza Airport,ZAZ,ES,POINT (-1.0437423279666378 41.6676807),863,,LEZG,Utebo,Provincia de Zaragoza,Aragon
+ZIA,Europe/Moscow,Zhukovsky International Airport,MOW,RU,POINT (38.14866077990443 55.5527354),377,http://zia.aero/,UUBW,Zhukovskiy,,Moskovskaya
+ZNZ,Africa/Dar_es_Salaam,Zanzibar International Airport,ZNZ,TZ,POINT (39.224891924186615 -6.22659875),54,,HTZA,Zanzibar,,Zanzibar Urban/West
+ZTH,Europe/Athens,Zakinthos Airport,ZTH,GR,POINT (20.888332 37.755833),15,https://www.zth-airport.gr,LGZA,Ambelokipoi,Nomos Zakynthou,Ionian Islands
+ZRH,Europe/Zurich,Zurich Airport,ZRH,CH,POINT (8.553204683227131 47.4635489),1416,http://www.zurich-airport.com/,LSZH,Glattbrugg / Rohr/Platten-Balsberg,Bezirk Buelach,Zurich
+ZSA,America/Nassau,San Salvador Airport,ZSA,BS,POINT (-74.53177411551994 24.06595985),24,,MYSM,Cockburn Town,,San Salvador
+ZYL,Asia/Dhaka,Civil Airport,ZYL,BD,POINT (91.870476 24.957598),50,,VGSY,Sylhet,,Sylhet
+RZV,Europe/Istanbul,Rize–Artvin Airport,RZV,TR,POINT (40.828889 41.169167),0,,LTFO,,,
+GOX,Asia/Kolkata,Mopa Airport,GOX,IN,POINT (73.8631 15.7302),518,,VOGA,Mopa,,Goa
