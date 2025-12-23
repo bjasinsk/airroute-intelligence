@@ -11,6 +11,7 @@
   * [Struktura projektu](#struktura-projektu)
   * [Uruchomienie projektu](#uruchomienie-projektu)
     * [Proces przygotowania (łączenia) danych](#proces-przygotowania-łączenia-danych)
+    * [Załadowanie danych do bazy Neo4j](#załadowanie-danych-do-bazy-neo4j)
     * [Proces wizualizacji danych](#proces-wizualizacji-danych)
   * [Praca nad kodem](#praca-nad-kodem)
     * [Formatowanie kodu](#formatowanie-kodu)
@@ -60,10 +61,12 @@ Skład zespołu:
 ├── scripts - skrypty
 │   └── download_data.py
 ├── tass - kod
-│   ├── config.py - konfiguracja
-│   ├── db - baza danych (neo4j)
-│   ├── modeling - modelowanie danych (przygotowanie, złączenia, modelowanie)
-│   └── visuzalization - wizualizacja danych (statystyki, mapy, wykresy, raporty)
+│   ├── app - aplikacja webowa
+│   ├── config.py - konfiguracja
+│   ├── domain - modele domenowe (Airport, Route, Review, Airline)
+│   ├── database - kod do obsługi bazy danych i skrypty pomocnicze
+│   ├── modeling - modelowanie danych (przygotowanie, złączenia, modelowanie)
+│   └── visuzalization - wizualizacja danych (statystyki, mapy, wykresy, raporty)
 ├── tests - testy jednostkowe
 └── uv.lock - lockfile
 ```
@@ -135,6 +138,16 @@ uv run tass/modeling/airports/datconvert.py
 ```bash
 uv run tass/modeling/mapowanie.py
 ```
+
+### Załadowanie danych do bazy Neo4j
+
+Aby załadować przetworzone dane (lotniska, linie lotnicze, trasy, oceny) do bazy Neo4j, należy uruchomić skrypt:
+
+```bash
+uv run tass/database/setup_db.py
+```
+
+Upewnij się, że zmienne środowiskowe `NEO4J_*` są poprawnie ustawione w pliku `.env`.
 
 ### Proces wizualizacji danych
 
