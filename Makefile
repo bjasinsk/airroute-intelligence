@@ -66,6 +66,14 @@ create_environment:
 test:
 	uv run pytest tests
 
+.PHONY: start-frontend
+start-frontend:
+	uv run streamlit run tass/app/frontend/app.py
+
+.PHONY: start-backend
+start-backend:
+	uv run uvicorn tass.app.backend.main:app --reload
+
 #################################################################################
 # PROJECT RULES                                                                 #
 #################################################################################
