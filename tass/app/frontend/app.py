@@ -1,7 +1,10 @@
 from datetime import date, timedelta
+import os
 
 import requests
 import streamlit as st
+
+API_URL = os.getenv("API_URL", "http://localhost:8000/search-flights/")
 
 
 # pomocnicza
@@ -69,7 +72,7 @@ if submitted:
         }
 
         response = requests.get(
-            "http://localhost:8000/search-flights/",
+            API_URL,
             params=params,
         )
 
@@ -95,6 +98,8 @@ if submitted:
                         }
                     )
 
-                st.dataframe(output_data, use_container_width=True)
+                st.dataframe(output_data, width="stretch")
             else:
                 st.info("Brak połączeń spełniających kryteria.")
+        elif response.status_code == 404:
+            st.error("Nie znaleziono takich połączeń.")
