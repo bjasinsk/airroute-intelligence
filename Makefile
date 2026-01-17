@@ -20,6 +20,21 @@ requirements:
 	uv tool install ruff
 
 
+## Run tests
+.PHONY: test
+test:
+	uv run pytest tests
+
+## Start frontend locally
+.PHONY: start-frontend
+start-frontend:
+	uv run streamlit run tass/app/frontend/SkyFinder.py
+
+## Start backend locally
+.PHONY: start-backend
+start-backend:
+	uv run uvicorn tass.app.backend.main:app --reload
+
 ## Delete all compiled Python files
 .PHONY: clean
 clean:
@@ -60,11 +75,33 @@ create_environment:
 	@echo ">>> New uv virtual environment created. Activate with:"
 	@echo ">>> Windows: .\\\\.venv\\\\Scripts\\\\activate"
 	@echo ">>> Unix/macOS: source ./.venv/bin/activate"
-	
 
-.PHONY: test
-test:
-	uv run pytest tests
+#################################################################################
+# DOCKER COMMANDS                                                               #
+#################################################################################
+
+## Build all Docker images
+.PHONY: docker-build
+docker-build:
+	@echo "Building Docker images..."
+	docker-compose build
+
+## Build Docker images without cache
+.PHONY: docker-build-no-cache
+docker-build-no-cache:
+	@echo "Building Docker images (no cache)..."
+	docker-compose build --no-cache
+
+## Start all Docker services
+.PHONY: docker-up
+docker-up:
+	@echo "Starting services..."
+	docker-compose up -d
+	@echo ""
+	@echo "Services started!"
+	@echo "Frontend: http://localhost:8501"
+	@echo "Backend API: http://localhost:8000/docs"
+
 
 #################################################################################
 # PROJECT RULES                                                                 #

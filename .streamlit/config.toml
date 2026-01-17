@@ -1,0 +1,55 @@
+# Streamlit configuration for Docker deployment
+
+[server]
+# Port to run the server on
+port = 8501
+
+# Address to bind to (0.0.0.0 for Docker)
+address = "0.0.0.0"
+
+# Enable CORS for external access
+enableCORS = true
+
+# Enable XSRF protection
+enableXsrfProtection = true
+
+# Max upload size in MB
+maxUploadSize = 200
+
+# Enable websocket compression
+enableWebsocketCompression = true
+
+[browser]
+# Don't automatically open browser (for Docker)
+gatherUsageStats = false
+serverAddress = "localhost"
+serverPort = 8501
+
+[theme]
+# Optional: Define custom theme
+# primaryColor = "#007BFF"
+# backgroundColor = "#0E1117"
+# secondaryBackgroundColor = "#1E2129"
+# textColor = "#FAFAFA"
+# font = "sans serif"
+
+[runner]
+# Enable fast reruns
+fastReruns = true
+
+# Magic commands enabled
+magicEnabled = true
+
+[client]
+# Show error details
+showErrorDetails = true
+
+# Toolbar mode (minimal in production)
+toolbarMode = "auto"
+
+[logger]
+# Log level
+level = "info"
+
+# Message format
+messageFormat = "%(asctime)s %(levelname)s: %(message)s"
