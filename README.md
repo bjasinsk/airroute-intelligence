@@ -10,8 +10,10 @@
   * [Opis projektu](#opis-projektu)
   * [Struktura projektu](#struktura-projektu)
   * [Uruchomienie projektu](#uruchomienie-projektu)
-    * [Proces przygotowania (łączenia) danych](#proces-przygotowania-łączenia-danych)
+    * [Opcja 1: Docker (Rekomendowane)](#opcja-1-docker-rekomendowane-dla-szybkiego-startu)
+    * [Opcja 2: Lokalne uruchomienie (Development)](#opcja-2-lokalne-uruchomienie-development)
     * [Załadowanie danych do bazy Neo4j](#załadowanie-danych-do-bazy-neo4j)
+    * [Proces przygotowania (łączenia) danych](#proces-przygotowania-łączenia-danych)
     * [Proces wizualizacji danych](#proces-wizualizacji-danych)
   * [Praca nad kodem](#praca-nad-kodem)
     * [Formatowanie kodu](#formatowanie-kodu)
@@ -48,27 +50,33 @@ Skład zespołu:
 
 ```bash
 ├── data
-│   ├── external
-│   ├── interim
-│   ├── processed - dane przetworzone
-│   └── raw - dane surowe
-├── docs - dokumentacja
+│   ├── interim
+│   ├── processed - dane przetworzone
+│   └── raw - dane surowe
+├── docker-compose.yml
+├── Dockerfile
+├── docs
+│   └── database_description.md
+├── LICENSE
 ├── Makefile
 ├── pyproject.toml
 ├── README.md
-├── reports - raporty
-│   ├── figures - rysunki
-├── scripts - skrypty
-│   └── download_data.py
-├── tass - kod
-│   ├── app - aplikacja webowa
-│   ├── config.py - konfiguracja
-│   ├── domain - modele domenowe (Airport, Route, Review, Airline)
+├── reports
+│   ├── figures
+│   └── zbiorcze_statystyki_loty_lotniska.csv
+├── scripts
+│   └── download_data.py
+├── tass
+│   ├── app
+│   ├── config.py
 │   ├── database - kod do obsługi bazy danych i skrypty pomocnicze
+│   ├── dataset.py
+│   ├── domain - modele domenowe (Airport, Route, Review, Airline)
 │   ├── modeling - modelowanie danych (przygotowanie, złączenia, modelowanie)
 │   └── visuzalization - wizualizacja danych (statystyki, mapy, wykresy, raporty)
-├── tests - testy jednostkowe
-└── uv.lock - lockfile
+├── tests
+│   └── test_backend.py
+└── uv.lock
 ```
 
 ## Uruchomienie projektu
@@ -104,20 +112,55 @@ Ustawienie zmiennych środowiskowych:
 make setup-env
 ```
 
-Dostępne zmienne środowiskowe:
-
-- `NEO4J_URI` - URI bazy danych neo4j
-- `NEO4J_USERNAME` - użytkownik bazy danych neo4j
-- `NEO4J_PASSWORD` - hasło bazy danych neo4j
-- `NEO4J_DATABASE` - nazwa bazy danych neo4j
-
 Pobranie danych:
 
 ```bash
 uv run download-data
 ```
 
-Uruchomienie aplikacji: **TODO**
+Uruchomienie aplikacji:
+
+### Opcja 1: Docker (Rekomendowane dla szybkiego startu)
+
+Najszybszy sposób uruchomienia aplikacji z wszystkimi zależnościami:
+
+```bash
+# Konfiguracja
+cp .env.example .env
+
+# Uruchomienie (automatyczne budowanie + uruchomienie wszystkich serwisów)
+make docker-quickstart
+```
+
+Po uruchomieniu:
+- **Frontend**: http://localhost:8501
+- **Backend API**: http://localhost:8000/docs
+
+📚 **Szczegółowa dokumentacja Docker**: Zobacz [DOCKER.md](DOCKER.md) dla pełnej instrukcji deployment, konfiguracji produkcyjnej, troubleshooting i zaawansowanego użycia.
+
+### Opcja 2: Lokalne uruchomienie (Development)
+
+Aby uruchomić aplikacje lokalnie z poziomu głównego katalogu projektu:
+
+1. Uruchomić backend:
+```bash
+make start-backend
+```
+
+2. Uruchomić frontend:
+```bash
+make start-frontend
+```
+
+### Załadowanie danych do bazy Neo4j
+
+Aby załadować przetworzone dane (lotniska, linie lotnicze, trasy, oceny) do bazy Neo4j, należy uruchomić skrypt:
+
+```bash
+uv run tass/database/setup_db.py
+```
+
+Upewnij się, że zmienne środowiskowe `NEO4J_*` są poprawnie ustawione w pliku `.env`.
 
 ### Proces przygotowania (łączenia) danych
 
@@ -138,16 +181,6 @@ uv run tass/modeling/airports/datconvert.py
 ```bash
 uv run tass/modeling/mapowanie.py
 ```
-
-### Załadowanie danych do bazy Neo4j
-
-Aby załadować przetworzone dane (lotniska, linie lotnicze, trasy, oceny) do bazy Neo4j, należy uruchomić skrypt:
-
-```bash
-uv run tass/database/setup_db.py
-```
-
-Upewnij się, że zmienne środowiskowe `NEO4J_*` są poprawnie ustawione w pliku `.env`.
 
 ### Proces wizualizacji danych
 
